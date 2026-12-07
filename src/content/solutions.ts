@@ -1,6 +1,5 @@
 import { renderCmsMarkdown } from "@/lib/cms";
-import pakendimaht from "@/assets/uus_pakendimaht.pdf.asset.json";
-
+const pakendimaht = { url: "/assets/uus_pakendimaht.pdf" } as const;
 /**
  * Solutions (lahendused): one page per construction, linking both ways with the products that suit it.
  * Body text is the Estplast application copy with ET/EN/RU/LV translations; products are those the copy names.

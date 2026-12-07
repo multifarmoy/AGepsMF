@@ -5,7 +5,7 @@ export const ADMIN_PUBLIC_ORIGIN = "https://estplast.ee";
 const PUBLIC_ONLY_HOSTS: ReadonlySet<string> = new Set([
   "estplast.ee",
   "www.estplast.ee",
-  "estplastdemo.lovable.app",
+  "estplast.ee",
 ]);
 
 const bareHost = (host: string) => host.toLowerCase().split(":")[0]!;

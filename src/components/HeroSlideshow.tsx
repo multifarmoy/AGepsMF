@@ -1,15 +1,15 @@
 import { useEffect, useMemo, useState } from "react";
 import { useQuery, type QueryClient } from "@tanstack/react-query";
-import s0 from "@/assets/hero-slides/building.png.asset.json";
-import s1 from "@/assets/hero-slides/wt1_kood_made_work.jpg.asset.json";
-import s2 from "@/assets/hero-slides/wt2_kood_made_work.jpg.asset.json";
-import s3 from "@/assets/hero-slides/wt3_kood_made_work.jpg.asset.json";
-import s4 from "@/assets/hero-slides/FF1_kood_made_work.jpg.asset.json";
-import s5 from "@/assets/hero-slides/ffUUSxPS_kood_made_work.jpg.asset.json";
-import s6 from "@/assets/hero-slides/MFRAME_PROFILIAI_2160x800_kood_made_work.jpg.asset.json";
-import s7 from "@/assets/hero-slides/Multilayernaujas_5_kood_made_work.jpg.asset.json";
-import s8 from "@/assets/hero-slides/ProSYSTEM_PROFILIS_GELT_kood_made_work.jpg.asset.json";
-import s9 from "@/assets/hero-slides/factory.png.asset.json";
+const s0 = { url: "/assets/hero-slides/building.png" } as const;
+const s1 = { url: "/assets/hero-slides/wt1_kood_made_work.jpg" } as const;
+const s2 = { url: "/assets/hero-slides/wt2_kood_made_work.jpg" } as const;
+const s3 = { url: "/assets/hero-slides/wt3_kood_made_work.jpg" } as const;
+const s4 = { url: "/assets/hero-slides/FF1_kood_made_work.jpg" } as const;
+const s5 = { url: "/assets/hero-slides/ffUUSxPS_kood_made_work.jpg" } as const;
+const s6 = { url: "/assets/hero-slides/MFRAME_PROFILIAI_2160x800_kood_made_work.jpg" } as const;
+const s7 = { url: "/assets/hero-slides/Multilayernaujas_5_kood_made_work.jpg" } as const;
+const s8 = { url: "/assets/hero-slides/ProSYSTEM_PROFILIS_GELT_kood_made_work.jpg" } as const;
+const s9 = { url: "/assets/hero-slides/factory.png" } as const;
 import { getHeroConfig } from "@/lib/hero.functions";
 import { activeSlides, clampSeconds, playOrder, type HeroConfig, type HeroSlide } from "@/lib/hero";
 

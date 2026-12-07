@@ -1,1 +1,0 @@
-- The MCP server at `/mcp` is public (no login) and read-only by the owner's choice; tools only wrap `src/lib/public-api/` answers, so they must never read staff, sales or per-user data.

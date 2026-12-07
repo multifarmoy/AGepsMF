@@ -1,0 +1,974 @@
+[
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/2dc2b412-7322-4a8a-8a6f-366bddca5f96/TOIMIVUSDEKLARATSIOON_001_EPS_50.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_001_EPS_50.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_001_EPS_50.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_001_EPS_50.pdf",
+    "expectedSize": 318051,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/9935edcb-5cbf-4d40-b665-7ba72af183c9/TOIMIVUSDEKLARATSIOON_002_EPS_60.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_002_EPS_60.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_002_EPS_60.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_002_EPS_60.pdf",
+    "expectedSize": 382633,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/0888a9e2-a69e-4fd0-87d1-7032703ea9f3/TOIMIVUSDEKLARATSIOON_003_EPS_60_FASSAAD.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_003_EPS_60_FASSAAD.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_003_EPS_60_FASSAAD.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_003_EPS_60_FASSAAD.pdf",
+    "expectedSize": 383944,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/2f8b8ab4-7571-45ed-bddb-2bb827ccc577/TOIMIVUSDEKLARATSIOON_004_EPS_70_FASSAAD.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_004_EPS_70_FASSAAD.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_004_EPS_70_FASSAAD.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_004_EPS_70_FASSAAD.pdf",
+    "expectedSize": 319575,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/2c6327a8-e102-4496-b5c1-4e7e42056f1b/TOIMIVUSDEKLARATSIOON_005_EPS_80.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_005_EPS_80.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_005_EPS_80.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_005_EPS_80.pdf",
+    "expectedSize": 318099,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/ae8b195f-288b-4802-a5f4-eea4135f7953/TOIMIVUSDEKLARATSIOON_006_EPS_100.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_006_EPS_100.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_006_EPS_100.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_006_EPS_100.pdf",
+    "expectedSize": 318186,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/acc09a48-067a-4fc1-80e2-b4d5759463bf/TOIMIVUSDEKLARATSIOON_007_EPS_100_FASSAAD.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_007_EPS_100_FASSAAD.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_007_EPS_100_FASSAAD.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_007_EPS_100_FASSAAD.pdf",
+    "expectedSize": 318311,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/5cb5a1ef-550f-4d0b-a0d4-2b33df490bd7/TOIMIVUSDEKLARATSIOON_008_EPS_120_PERIMEETER.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_008_EPS_120_PERIMEETER.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_008_EPS_120_PERIMEETER.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_008_EPS_120_PERIMEETER.pdf",
+    "expectedSize": 319725,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/26e1fa9a-8238-4539-96ad-73293d110cca/TOIMIVUSDEKLARATSIOON_009_EPS_200.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_009_EPS_200.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_009_EPS_200.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_009_EPS_200.pdf",
+    "expectedSize": 318153,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/43704520-0478-45ee-93d6-b9a3791e7c9f/TOIMIVUSDEKLARATSIOON_010_EPS_60_SILVER.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_010_EPS_60_SILVER.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_010_EPS_60_SILVER.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_010_EPS_60_SILVER.pdf",
+    "expectedSize": 382633,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/638b05de-5e95-4ec1-9105-8e508c550af5/TOIMIVUSDEKLARATSIOON_011_EPS_100_SILVER.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_011_EPS_100_SILVER.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_011_EPS_100_SILVER.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_011_EPS_100_SILVER.pdf",
+    "expectedSize": 315747,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/9b9d68a4-6941-4a25-b6d9-4224b7d325ba/TOIMIVUSDEKLARATSIOON_012_EPS_120_PERIMEETER_PLUSS.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_012_EPS_120_PERIMEETER_PLUSS.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_012_EPS_120_PERIMEETER_PLUSS.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_012_EPS_120_PERIMEETER_PLUSS.pdf",
+    "expectedSize": 317867,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/88898514-94ae-4121-9371-0c001dfb7853/TOIMIVUSDEKLARATSIOON_013_EPS_150_PERIMEETER_PLUSS.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_013_EPS_150_PERIMEETER_PLUSS.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_013_EPS_150_PERIMEETER_PLUSS.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_013_EPS_150_PERIMEETER_PLUSS.pdf",
+    "expectedSize": 320159,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/758a63c9-31bd-44d8-9046-fd1055b04d76/TOIMIVUSDEKLARATSIOON_014_EPS_200_PERIMEETER_PLUSS.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_014_EPS_200_PERIMEETER_PLUSS.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_014_EPS_200_PERIMEETER_PLUSS.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_014_EPS_200_PERIMEETER_PLUSS.pdf",
+    "expectedSize": 317840,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/47471c9d-2f10-4ba7-8158-ecbd48991962/TOIMIVUSDEKLARATSIOON_EPS_250_PERIMEETER_PLUSS.pdf",
+    "originalPath": "src/assets/dop/TOIMIVUSDEKLARATSIOON_EPS_250_PERIMEETER_PLUSS.pdf.asset.json",
+    "targetPath": "public/assets/dop/TOIMIVUSDEKLARATSIOON_EPS_250_PERIMEETER_PLUSS.pdf",
+    "publicUrl": "/assets/dop/TOIMIVUSDEKLARATSIOON_EPS_250_PERIMEETER_PLUSS.pdf",
+    "expectedSize": 383880,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/2c6c8d62-3974-490d-9802-c24a182e3df8/Toimivusdeklaratsioon-EPS-100-Silver.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-100-Silver.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-100-Silver.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-100-Silver.pdf",
+    "expectedSize": 315747,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/98a1df52-e8bb-4f6d-9329-ef82a9f9274e/Toimivusdeklaratsioon-EPS-100.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-100.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-100.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-100.pdf",
+    "expectedSize": 318186,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/a2dc9ef8-4dc4-4560-9392-2da320c119bb/Toimivusdeklaratsioon-EPS-120-Perimeeter-Pluss.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-120-Perimeeter-Pluss.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-120-Perimeeter-Pluss.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-120-Perimeeter-Pluss.pdf",
+    "expectedSize": 248855,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/0e598803-13e6-4d7c-9acd-e92794bd5fe5/Toimivusdeklaratsioon-EPS-120-Perimeeter-W.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-120-Perimeeter-W.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-120-Perimeeter-W.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-120-Perimeeter-W.pdf",
+    "expectedSize": 2804470,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/38a6c136-73d1-46dd-95cb-452c5ca38898/Toimivusdeklaratsioon-EPS-150-Perimeeter-Pluss.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-150-Perimeeter-Pluss.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-150-Perimeeter-Pluss.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-150-Perimeeter-Pluss.pdf",
+    "expectedSize": 320159,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/58cd8bda-f6e4-4589-a551-f686a676d1da/Toimivusdeklaratsioon-EPS-200-Perimeeter-Pluss.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-200-Perimeeter-Pluss.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-200-Perimeeter-Pluss.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-200-Perimeeter-Pluss.pdf",
+    "expectedSize": 317840,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/bb19348c-55cf-4695-89a4-6aa3a1e271a8/Toimivusdeklaratsioon-EPS-200-Perimeeter-W.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-200-Perimeeter-W.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-200-Perimeeter-W.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-200-Perimeeter-W.pdf",
+    "expectedSize": 317840,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/b9f19bd5-5a6e-4d3e-8fa2-9a632f143bf3/Toimivusdeklaratsioon-EPS-250-Perimeeter-Pluss.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-250-Perimeeter-Pluss.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-250-Perimeeter-Pluss.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-250-Perimeeter-Pluss.pdf",
+    "expectedSize": 383880,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/8a2f24dc-7ec9-4d7e-a4c7-3eda35c81d9f/Toimivusdeklaratsioon-EPS-60-Fassaad.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-60-Fassaad.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-60-Fassaad.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-60-Fassaad.pdf",
+    "expectedSize": 383944,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/87f733d4-8965-411a-b96c-175136e68b81/Toimivusdeklaratsioon-EPS-60-Silver-Fassaad.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-60-Silver-Fassaad.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-60-Silver-Fassaad.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-60-Silver-Fassaad.pdf",
+    "expectedSize": 382644,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/6a1e69bd-cf6c-4565-8ecf-e4404276717d/Toimivusdeklaratsioon-EPS-60-Silver.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-60-Silver.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-60-Silver.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-60-Silver.pdf",
+    "expectedSize": 382633,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/baa58444-1df4-46c4-b5b2-83a1b928acf3/Toimivusdeklaratsioon-EPS-60.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-60.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-60.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-60.pdf",
+    "expectedSize": 318017,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/03b9e397-daa1-4384-aae4-d0989fd8ba72/Toimivusdeklaratsioon-EPS-80.pdf",
+    "originalPath": "src/assets/dop/Toimivusdeklaratsioon-EPS-80.pdf.asset.json",
+    "targetPath": "public/assets/dop/Toimivusdeklaratsioon-EPS-80.pdf",
+    "publicUrl": "/assets/dop/Toimivusdeklaratsioon-EPS-80.pdf",
+    "expectedSize": 318099,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/3b7af70e-1e83-4619-b5cf-e7eec9224785/eps-valge-hall-pir.jpg",
+    "originalPath": "src/assets/eps-valge-hall-pir.jpg.asset.json",
+    "targetPath": "public/assets/eps-valge-hall-pir.jpg",
+    "publicUrl": "/assets/eps-valge-hall-pir.jpg",
+    "expectedSize": 44050,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/02207915-be0b-45cd-912c-e2ba0e9dfd21/estplast-logo-fullwidth.png",
+    "originalPath": "src/assets/estplast-logo-fullwidth.png.asset.json",
+    "targetPath": "public/assets/estplast-logo-fullwidth.png",
+    "publicUrl": "/assets/estplast-logo-fullwidth.png",
+    "expectedSize": 166733,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/45f479bd-81b5-4431-a442-15f2d66e17e9/estplast-vundamendi-soojustamine.jpg",
+    "originalPath": "src/assets/estplast-vundamendi-soojustamine.jpg.asset.json",
+    "targetPath": "public/assets/estplast-vundamendi-soojustamine.jpg",
+    "publicUrl": "/assets/estplast-vundamendi-soojustamine.jpg",
+    "expectedSize": 71650,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/c0ccb7d6-1afa-4bdf-9523-7bb55c3c2b78/ff-floor-paigaldus.png",
+    "originalPath": "src/assets/ff-floor/ff-floor-paigaldus.png.asset.json",
+    "targetPath": "public/assets/ff-floor/ff-floor-paigaldus.png",
+    "publicUrl": "/assets/ff-floor/ff-floor-paigaldus.png",
+    "expectedSize": 260714,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/ffb1f7b5-8431-4784-a962-6f6a04033b2f/finnfoam-eps-pir-plaadid.png",
+    "originalPath": "src/assets/finnfoam-eps-pir-plaadid.png.asset.json",
+    "targetPath": "public/assets/finnfoam-eps-pir-plaadid.png",
+    "publicUrl": "/assets/finnfoam-eps-pir-plaadid.png",
+    "expectedSize": 213565,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/84e04b9f-511b-43d2-a0f7-34a599f42e98/finnfoam-group-logo.jpg",
+    "originalPath": "src/assets/finnfoam-group-logo.jpg.asset.json",
+    "targetPath": "public/assets/finnfoam-group-logo.jpg",
+    "publicUrl": "/assets/finnfoam-group-logo.jpg",
+    "expectedSize": 119476,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/9ef6449e-bbac-4ff0-99a3-e9c63a7aa1ee/finnfoam-kontsern-kaart.jpg",
+    "originalPath": "src/assets/finnfoam-kontsern-kaart.jpg.asset.json",
+    "targetPath": "public/assets/finnfoam-kontsern-kaart.jpg",
+    "publicUrl": "/assets/finnfoam-kontsern-kaart.jpg",
+    "expectedSize": 99455,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/1241c241-74b4-4f5a-9dcd-abe15c6dbb7f/finnfoam-logo.png",
+    "originalPath": "src/assets/finnfoam-logo.png.asset.json",
+    "targetPath": "public/assets/finnfoam-logo.png",
+    "publicUrl": "/assets/finnfoam-logo.png",
+    "expectedSize": 66737,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/90a68098-426d-40ef-a24b-82d3edd3be01/finnfoam-plaadid-kaes.png",
+    "originalPath": "src/assets/finnfoam-plaadid-kaes.png.asset.json",
+    "targetPath": "public/assets/finnfoam-plaadid-kaes.png",
+    "publicUrl": "/assets/finnfoam-plaadid-kaes.png",
+    "expectedSize": 824280,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/b6985e4e-d7f9-436c-a098-bf1f3c6076a7/pir-alk.png",
+    "originalPath": "src/assets/finnfoam-products/pir-alk.png.asset.json",
+    "targetPath": "public/assets/finnfoam-products/pir-alk.png",
+    "publicUrl": "/assets/finnfoam-products/pir-alk.png",
+    "expectedSize": 447804,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/1cbf6dc0-d5bf-4f8e-af82-cddc6c89fd5d/pir-bi.jpg",
+    "originalPath": "src/assets/finnfoam-products/pir-bi.jpg.asset.json",
+    "targetPath": "public/assets/finnfoam-products/pir-bi.jpg",
+    "publicUrl": "/assets/finnfoam-products/pir-bi.jpg",
+    "expectedSize": 95207,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/c306c40a-17ad-4937-b77b-ce041cc37851/pir-fr.png",
+    "originalPath": "src/assets/finnfoam-products/pir-fr.png.asset.json",
+    "targetPath": "public/assets/finnfoam-products/pir-fr.png",
+    "publicUrl": "/assets/finnfoam-products/pir-fr.png",
+    "expectedSize": 380649,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/f77abe1b-9a1b-4848-8a89-6a1ccfd47e63/pir-gyl.png",
+    "originalPath": "src/assets/finnfoam-products/pir-gyl.png.asset.json",
+    "targetPath": "public/assets/finnfoam-products/pir-gyl.png",
+    "publicUrl": "/assets/finnfoam-products/pir-gyl.png",
+    "expectedSize": 214173,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/d938234f-aa19-41be-a756-026e905dd889/pir-plk.png",
+    "originalPath": "src/assets/finnfoam-products/pir-plk.png.asset.json",
+    "targetPath": "public/assets/finnfoam-products/pir-plk.png",
+    "publicUrl": "/assets/finnfoam-products/pir-plk.png",
+    "expectedSize": 292891,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/4dbb0ab1-1ef1-40d1-9ec9-5cfa1f7d3a98/pir-sauna.png",
+    "originalPath": "src/assets/finnfoam-products/pir-sauna.png.asset.json",
+    "targetPath": "public/assets/finnfoam-products/pir-sauna.png",
+    "publicUrl": "/assets/finnfoam-products/pir-sauna.png",
+    "expectedSize": 160303,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/a16d92e3-c21c-467f-b952-634358844659/xps-cw.jpg",
+    "originalPath": "src/assets/finnfoam-products/xps-cw.jpg.asset.json",
+    "targetPath": "public/assets/finnfoam-products/xps-cw.jpg",
+    "publicUrl": "/assets/finnfoam-products/xps-cw.jpg",
+    "expectedSize": 109480,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/d13fca57-eeda-4c54-8406-6f3b9e589bee/xps-fi.jpg",
+    "originalPath": "src/assets/finnfoam-products/xps-fi.jpg.asset.json",
+    "targetPath": "public/assets/finnfoam-products/xps-fi.jpg",
+    "publicUrl": "/assets/finnfoam-products/xps-fi.jpg",
+    "expectedSize": 14391,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/853e9456-382c-4d27-942b-3ad51fdebd37/xps-fk.jpg",
+    "originalPath": "src/assets/finnfoam-products/xps-fk.jpg.asset.json",
+    "targetPath": "public/assets/finnfoam-products/xps-fk.jpg",
+    "publicUrl": "/assets/finnfoam-products/xps-fk.jpg",
+    "expectedSize": 21059,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/81bb3171-9a4a-437e-91cb-3c5eeecf4137/xps-fl.jpg",
+    "originalPath": "src/assets/finnfoam-products/xps-fl.jpg.asset.json",
+    "targetPath": "public/assets/finnfoam-products/xps-fl.jpg",
+    "publicUrl": "/assets/finnfoam-products/xps-fl.jpg",
+    "expectedSize": 18686,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/9ad2bf4d-6d3c-4941-81e1-1896dc1fcd94/xps-k600.jpg",
+    "originalPath": "src/assets/finnfoam-products/xps-k600.jpg.asset.json",
+    "targetPath": "public/assets/finnfoam-products/xps-k600.jpg",
+    "publicUrl": "/assets/finnfoam-products/xps-k600.jpg",
+    "expectedSize": 27651,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/75459ca4-069f-45c4-b0a8-cb8b603ad2c9/xps-lb-ls.jpg",
+    "originalPath": "src/assets/finnfoam-products/xps-lb-ls.jpg.asset.json",
+    "targetPath": "public/assets/finnfoam-products/xps-lb-ls.jpg",
+    "publicUrl": "/assets/finnfoam-products/xps-lb-ls.jpg",
+    "expectedSize": 24669,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/aeb1f306-705f-4788-b243-5a89da1fd6a4/xps-ura.png",
+    "originalPath": "src/assets/finnfoam-products/xps-ura.png.asset.json",
+    "targetPath": "public/assets/finnfoam-products/xps-ura.png",
+    "publicUrl": "/assets/finnfoam-products/xps-ura.png",
+    "expectedSize": 273930,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/60a40448-f309-4ae2-ab73-cf240016fd2b/xps-vundamendivorm.jpg",
+    "originalPath": "src/assets/finnfoam-products/xps-vundamendivorm.jpg.asset.json",
+    "targetPath": "public/assets/finnfoam-products/xps-vundamendivorm.jpg",
+    "publicUrl": "/assets/finnfoam-products/xps-vundamendivorm.jpg",
+    "expectedSize": 49091,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/ce0d3058-116f-4bbc-9258-e8b3baddc9c8/FF1_kood.made.work.jpg",
+    "originalPath": "src/assets/hero-slides/FF1_kood_made_work.jpg.asset.json",
+    "targetPath": "public/assets/hero-slides/FF1_kood_made_work.jpg",
+    "publicUrl": "/assets/hero-slides/FF1_kood_made_work.jpg",
+    "expectedSize": 19596,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/6243ed5f-1837-4ca8-9354-9dbdf62e2735/MFRAME_PROFILIAI_2160x800_kood.made.work.jpg",
+    "originalPath": "src/assets/hero-slides/MFRAME_PROFILIAI_2160x800_kood_made_work.jpg.asset.json",
+    "targetPath": "public/assets/hero-slides/MFRAME_PROFILIAI_2160x800_kood_made_work.jpg",
+    "publicUrl": "/assets/hero-slides/MFRAME_PROFILIAI_2160x800_kood_made_work.jpg",
+    "expectedSize": 30751,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/2490c08b-0ced-47fc-be6a-fe5bead1b54f/Multilayernaujas_5_kood.made.work.jpg",
+    "originalPath": "src/assets/hero-slides/Multilayernaujas_5_kood_made_work.jpg.asset.json",
+    "targetPath": "public/assets/hero-slides/Multilayernaujas_5_kood_made_work.jpg",
+    "publicUrl": "/assets/hero-slides/Multilayernaujas_5_kood_made_work.jpg",
+    "expectedSize": 47132,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/f14c0873-e8bd-4433-8b1a-f033f391fc00/ProSYSTEM_PROFILIS_GELT_kood.made.work.jpg",
+    "originalPath": "src/assets/hero-slides/ProSYSTEM_PROFILIS_GELT_kood_made_work.jpg.asset.json",
+    "targetPath": "public/assets/hero-slides/ProSYSTEM_PROFILIS_GELT_kood_made_work.jpg",
+    "publicUrl": "/assets/hero-slides/ProSYSTEM_PROFILIS_GELT_kood_made_work.jpg",
+    "expectedSize": 20031,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/484d8888-1c2c-4f97-a879-2cf485e633fe/building.png",
+    "originalPath": "src/assets/hero-slides/building.png.asset.json",
+    "targetPath": "public/assets/hero-slides/building.png",
+    "publicUrl": "/assets/hero-slides/building.png",
+    "expectedSize": 1670538,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/379d8de7-e6bd-4d14-a427-c9fb51f80cb9/factory.png",
+    "originalPath": "src/assets/hero-slides/factory.png.asset.json",
+    "targetPath": "public/assets/hero-slides/factory.png",
+    "publicUrl": "/assets/hero-slides/factory.png",
+    "expectedSize": 2005952,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/6d90b737-8fc9-4cd4-b3ef-c02945aaa293/ffUUSxPS_kood.made.work.jpg",
+    "originalPath": "src/assets/hero-slides/ffUUSxPS_kood_made_work.jpg.asset.json",
+    "targetPath": "public/assets/hero-slides/ffUUSxPS_kood_made_work.jpg",
+    "publicUrl": "/assets/hero-slides/ffUUSxPS_kood_made_work.jpg",
+    "expectedSize": 54146,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/e43a2869-8bef-41b3-9e67-cc786f1f42b0/wt1_kood.made.work.jpg",
+    "originalPath": "src/assets/hero-slides/wt1_kood_made_work.jpg.asset.json",
+    "targetPath": "public/assets/hero-slides/wt1_kood_made_work.jpg",
+    "publicUrl": "/assets/hero-slides/wt1_kood_made_work.jpg",
+    "expectedSize": 60371,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/669497e1-2cce-46c9-8ffa-225fd6d9fcf5/wt2_kood.made.work.jpg",
+    "originalPath": "src/assets/hero-slides/wt2_kood_made_work.jpg.asset.json",
+    "targetPath": "public/assets/hero-slides/wt2_kood_made_work.jpg",
+    "publicUrl": "/assets/hero-slides/wt2_kood_made_work.jpg",
+    "expectedSize": 51856,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/56e61217-8f42-4d72-84f1-54391e3d0834/wt3_kood.made.work.jpg",
+    "originalPath": "src/assets/hero-slides/wt3_kood_made_work.jpg.asset.json",
+    "targetPath": "public/assets/hero-slides/wt3_kood_made_work.jpg",
+    "publicUrl": "/assets/hero-slides/wt3_kood_made_work.jpg",
+    "expectedSize": 27218,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/1d1b7d88-c06d-44fe-aff3-2a39fe01c3d6/avavuuk.jpg",
+    "originalPath": "src/assets/pir/avavuuk.jpg.asset.json",
+    "targetPath": "public/assets/pir/avavuuk.jpg",
+    "publicUrl": "/assets/pir/avavuuk.jpg",
+    "expectedSize": 19193,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/866a83a8-39a8-4ba6-8b8f-ae01169ef5b1/ff-pir-betoonelemendi-paigaldusjuhend.pdf",
+    "originalPath": "src/assets/pir/ff-pir-paigaldusjuhend.pdf.asset.json",
+    "targetPath": "public/assets/pir/ff-pir-paigaldusjuhend.pdf",
+    "publicUrl": "/assets/pir/ff-pir-paigaldusjuhend.pdf",
+    "expectedSize": 6967691,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/2ab24696-5d70-4859-a78b-aad42b2e0e40/ff-pir-plaat.jpg",
+    "originalPath": "src/assets/pir/ff-pir-plaat.jpg.asset.json",
+    "targetPath": "public/assets/pir/ff-pir-plaat.jpg",
+    "publicUrl": "/assets/pir/ff-pir-plaat.jpg",
+    "expectedSize": 59392,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/05ec8eda-7902-459f-b874-0cf697b29207/fr-nurk.jpg",
+    "originalPath": "src/assets/pir/fr-nurk.jpg.asset.json",
+    "targetPath": "public/assets/pir/fr-nurk.jpg",
+    "publicUrl": "/assets/pir/fr-nurk.jpg",
+    "expectedSize": 41183,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/2a36ca39-5264-44f5-b8d8-452f79f6ef94/labiviik-sandwich.jpg",
+    "originalPath": "src/assets/pir/labiviik-sandwich.jpg.asset.json",
+    "targetPath": "public/assets/pir/labiviik-sandwich.jpg",
+    "publicUrl": "/assets/pir/labiviik-sandwich.jpg",
+    "expectedSize": 56701,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/19276d65-6629-4d6b-901d-d631980b4dc8/labiviik-tuulutus.jpg",
+    "originalPath": "src/assets/pir/labiviik-tuulutus.jpg.asset.json",
+    "targetPath": "public/assets/pir/labiviik-tuulutus.jpg",
+    "publicUrl": "/assets/pir/labiviik-tuulutus.jpg",
+    "expectedSize": 63759,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/73ecaf6f-02c6-4deb-bf89-42744543c1e0/oonessein-paigaldus.jpg",
+    "originalPath": "src/assets/pir/oonessein-paigaldus.jpg.asset.json",
+    "targetPath": "public/assets/pir/oonessein-paigaldus.jpg",
+    "publicUrl": "/assets/pir/oonessein-paigaldus.jpg",
+    "expectedSize": 69028,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/2e42a8d8-8d5e-496c-9fd7-fd0f10add3a5/redelid.jpg",
+    "originalPath": "src/assets/pir/redelid.jpg.asset.json",
+    "targetPath": "public/assets/pir/redelid.jpg",
+    "publicUrl": "/assets/pir/redelid.jpg",
+    "expectedSize": 20206,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/257793bc-0d14-4f6f-86f5-1577a182113e/sandwich-abilengid.jpg",
+    "originalPath": "src/assets/pir/sandwich-abilengid.jpg.asset.json",
+    "targetPath": "public/assets/pir/sandwich-abilengid.jpg",
+    "publicUrl": "/assets/pir/sandwich-abilengid.jpg",
+    "expectedSize": 23280,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/02232478-ea20-4eb6-a61e-1dd16cd8f2da/sirge-ja-poolsulund.jpg",
+    "originalPath": "src/assets/pir/sirge-ja-poolsulund.jpg.asset.json",
+    "targetPath": "public/assets/pir/sirge-ja-poolsulund.jpg",
+    "publicUrl": "/assets/pir/sirge-ja-poolsulund.jpg",
+    "expectedSize": 68797,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/3a33cb5a-8245-4d50-9ca2-d6cb0588dd26/sisekoorik-abilengid.jpg",
+    "originalPath": "src/assets/pir/sisekoorik-abilengid.jpg.asset.json",
+    "targetPath": "public/assets/pir/sisekoorik-abilengid.jpg",
+    "publicUrl": "/assets/pir/sisekoorik-abilengid.jpg",
+    "expectedSize": 21812,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/6f01de6a-6d4a-40d8-adc8-5968afec787c/vuugid.jpg",
+    "originalPath": "src/assets/pir/vuugid.jpg.asset.json",
+    "targetPath": "public/assets/pir/vuugid.jpg",
+    "publicUrl": "/assets/pir/vuugid.jpg",
+    "expectedSize": 24590,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/dff0228e-c700-4c70-9380-276170c90552/armeerimine-ja-betoneerimine-vundament.webp",
+    "originalPath": "src/assets/plaatvundament/armeerimine-ja-betoneerimine-vundament.webp.asset.json",
+    "targetPath": "public/assets/plaatvundament/armeerimine-ja-betoneerimine-vundament.webp",
+    "publicUrl": "/assets/plaatvundament/armeerimine-ja-betoneerimine-vundament.webp",
+    "expectedSize": 31316,
+    "contentType": "image/webp"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/5f52f3af-3240-4dc1-8674-c3376f0637e1/servaelemendid-paigaldus.webp",
+    "originalPath": "src/assets/plaatvundament/servaelemendid-paigaldus.webp.asset.json",
+    "targetPath": "public/assets/plaatvundament/servaelemendid-paigaldus.webp",
+    "publicUrl": "/assets/plaatvundament/servaelemendid-paigaldus.webp",
+    "expectedSize": 59228,
+    "contentType": "image/webp"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/51bc9235-f5ab-4e3d-a89e-f72e02ff135f/tugevdatud-servaga-plaat-vundament.webp",
+    "originalPath": "src/assets/plaatvundament/tugevdatud-servaga-plaat-vundament.webp.asset.json",
+    "targetPath": "public/assets/plaatvundament/tugevdatud-servaga-plaat-vundament.webp",
+    "publicUrl": "/assets/plaatvundament/tugevdatud-servaga-plaat-vundament.webp",
+    "expectedSize": 18744,
+    "contentType": "image/webp"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/95bf75f6-55cb-4ea0-98c4-38aa0520e8e4/polystyrene-molecule.png",
+    "originalPath": "src/assets/polystyrene-molecule.png.asset.json",
+    "targetPath": "public/assets/polystyrene-molecule.png",
+    "publicUrl": "/assets/polystyrene-molecule.png",
+    "expectedSize": 3811,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/9545536d-7be4-4b4a-957c-c086b5e4e23b/estplast-eps-100-silver-pack.jpg",
+    "originalPath": "src/assets/products/estplast-eps-100-silver-pack.jpg.asset.json",
+    "targetPath": "public/assets/products/estplast-eps-100-silver-pack.jpg",
+    "publicUrl": "/assets/products/estplast-eps-100-silver-pack.jpg",
+    "expectedSize": 445764,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/fc183d65-c7e7-48f1-bb6a-1fa1fa7dea3e/eps100_closeup.jpg",
+    "originalPath": "src/assets/solutions/eps100_closeup.jpg.asset.json",
+    "targetPath": "public/assets/solutions/eps100_closeup.jpg",
+    "publicUrl": "/assets/solutions/eps100_closeup.jpg",
+    "expectedSize": 85856,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/3e870ca2-7319-4f7c-bc95-bd3571c0744a/eps200_closeup.jpg",
+    "originalPath": "src/assets/solutions/eps200_closeup.jpg.asset.json",
+    "targetPath": "public/assets/solutions/eps200_closeup.jpg",
+    "publicUrl": "/assets/solutions/eps200_closeup.jpg",
+    "expectedSize": 90794,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/35b1224e-c3b1-4e24-a082-6f1e21482f9f/eps60_closeup.jpg",
+    "originalPath": "src/assets/solutions/eps60_closeup.jpg.asset.json",
+    "targetPath": "public/assets/solutions/eps60_closeup.jpg",
+    "publicUrl": "/assets/solutions/eps60_closeup.jpg",
+    "expectedSize": 94115,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/df0dfeb4-422c-47bb-ada2-d579eec69588/facade_thick_silver_eps.jpg",
+    "originalPath": "src/assets/solutions/facade_thick_silver_eps.jpg.asset.json",
+    "targetPath": "public/assets/solutions/facade_thick_silver_eps.jpg",
+    "publicUrl": "/assets/solutions/facade_thick_silver_eps.jpg",
+    "expectedSize": 155056,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/45e25a8f-fbaa-4ec9-9401-8f628084ef14/floor_silver_eps.jpg",
+    "originalPath": "src/assets/solutions/floor_silver_eps.jpg.asset.json",
+    "targetPath": "public/assets/solutions/floor_silver_eps.jpg",
+    "publicUrl": "/assets/solutions/floor_silver_eps.jpg",
+    "expectedSize": 154229,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/a555242e-6563-4648-92fd-b41310cd5844/plinth_shiplap_perimeeter_eps.jpg",
+    "originalPath": "src/assets/solutions/plinth_shiplap_perimeeter_eps.jpg.asset.json",
+    "targetPath": "public/assets/solutions/plinth_shiplap_perimeeter_eps.jpg",
+    "publicUrl": "/assets/solutions/plinth_shiplap_perimeeter_eps.jpg",
+    "expectedSize": 611815,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/7c128d90-1c36-49d0-b183-019f54420453/roof_between_rafters_silver_eps.jpg",
+    "originalPath": "src/assets/solutions/roof_between_rafters_silver_eps.jpg.asset.json",
+    "targetPath": "public/assets/solutions/roof_between_rafters_silver_eps.jpg",
+    "publicUrl": "/assets/solutions/roof_between_rafters_silver_eps.jpg",
+    "expectedSize": 197416,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/b15f71e2-b812-4f59-96d4-987ffca0749b/silver_closeup.jpg",
+    "originalPath": "src/assets/solutions/silver_closeup.jpg.asset.json",
+    "targetPath": "public/assets/solutions/silver_closeup.jpg",
+    "publicUrl": "/assets/solutions/silver_closeup.jpg",
+    "expectedSize": 164674,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/929a2102-931f-498f-9fa5-3aca0041dd18/slab_foundation_silver_eps.jpg",
+    "originalPath": "src/assets/solutions/slab_foundation_silver_eps.jpg.asset.json",
+    "targetPath": "public/assets/solutions/slab_foundation_silver_eps.jpg",
+    "publicUrl": "/assets/solutions/slab_foundation_silver_eps.jpg",
+    "expectedSize": 193425,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/695086e9-8ae7-4868-a4b8-59a785e10a54/timber_frame_silver_eps.jpg",
+    "originalPath": "src/assets/solutions/timber_frame_silver_eps.jpg.asset.json",
+    "targetPath": "public/assets/solutions/timber_frame_silver_eps.jpg",
+    "publicUrl": "/assets/solutions/timber_frame_silver_eps.jpg",
+    "expectedSize": 145710,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/74c3085d-fcff-406a-b4d8-b4f12a218572/utility_pipe_eps.jpg",
+    "originalPath": "src/assets/solutions/utility_pipe_eps.jpg.asset.json",
+    "targetPath": "public/assets/solutions/utility_pipe_eps.jpg",
+    "publicUrl": "/assets/solutions/utility_pipe_eps.jpg",
+    "expectedSize": 165737,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/b93cbc08-1758-4560-a42a-28f27f73f09c/tehnovorgud-loige.png",
+    "originalPath": "src/assets/tehnovorgud-loige.png.asset.json",
+    "targetPath": "public/assets/tehnovorgud-loige.png",
+    "publicUrl": "/assets/tehnovorgud-loige.png",
+    "expectedSize": 2395519,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/061010c8-f8bb-4320-8f0c-89b94d344b84/uus_pakendimaht.pdf",
+    "originalPath": "src/assets/uus_pakendimaht.pdf.asset.json",
+    "targetPath": "public/assets/uus_pakendimaht.pdf",
+    "publicUrl": "/assets/uus_pakendimaht.pdf",
+    "expectedSize": 521970,
+    "contentType": "application/pdf"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/c4dfc653-bf2a-4071-a340-8be7c9c8abe6/eps_beads_macro_v2.jpg",
+    "originalPath": "src/assets/v2/eps_beads_macro_v2.jpg.asset.json",
+    "targetPath": "public/assets/v2/eps_beads_macro_v2.jpg",
+    "publicUrl": "/assets/v2/eps_beads_macro_v2.jpg",
+    "expectedSize": 53149,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/67acbe9e-fd9f-4117-b924-4d376ad43e4d/factory_blocks_v2.jpg",
+    "originalPath": "src/assets/v2/factory_blocks_v2.jpg.asset.json",
+    "targetPath": "public/assets/v2/factory_blocks_v2.jpg",
+    "publicUrl": "/assets/v2/factory_blocks_v2.jpg",
+    "expectedSize": 33119,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/45b7d979-f70a-41c3-845e-6707e4cd053e/steam_autoclave_v2.jpg",
+    "originalPath": "src/assets/v2/steam_autoclave_v2.jpg.asset.json",
+    "targetPath": "public/assets/v2/steam_autoclave_v2.jpg",
+    "publicUrl": "/assets/v2/steam_autoclave_v2.jpg",
+    "expectedSize": 41928,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/bcde6497-e5e4-46d0-9bd7-90f7b0f4a372/truck_loading.jpg",
+    "originalPath": "src/assets/v2/truck_loading.jpg.asset.json",
+    "targetPath": "public/assets/v2/truck_loading.jpg",
+    "publicUrl": "/assets/v2/truck_loading.jpg",
+    "expectedSize": 112432,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/75a893de-2c70-49da-b98c-5bd5876875ac/eko-vorm-3d.jpg",
+    "originalPath": "src/assets/vundamendivormid/eko-vorm-3d.jpg.asset.json",
+    "targetPath": "public/assets/vundamendivormid/eko-vorm-3d.jpg",
+    "publicUrl": "/assets/vundamendivormid/eko-vorm-3d.jpg",
+    "expectedSize": 379361,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/2cc3dd97-bda7-42b4-a342-f12d5960ce5f/eko-vorm-kokkupanek.png",
+    "originalPath": "src/assets/vundamendivormid/eko-vorm-kokkupanek.png.asset.json",
+    "targetPath": "public/assets/vundamendivormid/eko-vorm-kokkupanek.png",
+    "publicUrl": "/assets/vundamendivormid/eko-vorm-kokkupanek.png",
+    "expectedSize": 60084,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/7644a402-39cd-4333-8835-7de2218f6c73/eko-vorm-objektil.png",
+    "originalPath": "src/assets/vundamendivormid/eko-vorm-objektil.png.asset.json",
+    "targetPath": "public/assets/vundamendivormid/eko-vorm-objektil.png",
+    "publicUrl": "/assets/vundamendivormid/eko-vorm-objektil.png",
+    "expectedSize": 514351,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/6fff99ec-2dae-484e-983a-21a93ebb72f4/postivorm-1000-vaiapead.jpg",
+    "originalPath": "src/assets/vundamendivormid/postivorm-1000-vaiapead.jpg.asset.json",
+    "targetPath": "public/assets/vundamendivormid/postivorm-1000-vaiapead.jpg",
+    "publicUrl": "/assets/vundamendivormid/postivorm-1000-vaiapead.jpg",
+    "expectedSize": 125246,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/317b2399-b570-4df6-952b-e0d60cac24a2/postivorm-1000.jpg",
+    "originalPath": "src/assets/vundamendivormid/postivorm-1000.jpg.asset.json",
+    "targetPath": "public/assets/vundamendivormid/postivorm-1000.jpg",
+    "publicUrl": "/assets/vundamendivormid/postivorm-1000.jpg",
+    "expectedSize": 207947,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/d1c233a7-0cd3-4bb1-b201-c50ad3c98884/postivorm.png",
+    "originalPath": "src/assets/vundamendivormid/postivorm.png.asset.json",
+    "targetPath": "public/assets/vundamendivormid/postivorm.png",
+    "publicUrl": "/assets/vundamendivormid/postivorm.png",
+    "expectedSize": 693932,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/cefc1270-81c5-4b3d-8dd6-6e5075d6424b/valuvormid.jpg",
+    "originalPath": "src/assets/vundamendivormid/valuvormid.jpg.asset.json",
+    "targetPath": "public/assets/vundamendivormid/valuvormid.jpg",
+    "publicUrl": "/assets/vundamendivormid/valuvormid.jpg",
+    "expectedSize": 204079,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/35e29038-73aa-4ac9-850e-6fe5b89c4ae5/vundamendivorm-70mm.png",
+    "originalPath": "src/assets/vundamendivormid/vundamendivorm-70mm.png.asset.json",
+    "targetPath": "public/assets/vundamendivormid/vundamendivorm-70mm.png",
+    "publicUrl": "/assets/vundamendivormid/vundamendivorm-70mm.png",
+    "expectedSize": 511326,
+    "contentType": "image/png"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/66ab6043-1f8d-49c3-81f4-f6ce721aefe9/warmotech-kood.made.work.jpg",
+    "originalPath": "src/assets/warmotech-kood.made.work.jpg.asset.json",
+    "targetPath": "public/assets/warmotech-kood.made.work.jpg",
+    "publicUrl": "/assets/warmotech-kood.made.work.jpg",
+    "expectedSize": 47132,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/e0cbd4e8-7413-461f-bc4d-5f7a20e0c04e/warmotech-mframe-profiliai-2160x800-kood.made.work.jpg",
+    "originalPath": "src/assets/warmotech-mframe-profiliai-2160x800-kood.made.work.jpg.asset.json",
+    "targetPath": "public/assets/warmotech-mframe-profiliai-2160x800-kood.made.work.jpg",
+    "publicUrl": "/assets/warmotech-mframe-profiliai-2160x800-kood.made.work.jpg",
+    "expectedSize": 30751,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/78f8dc0f-e348-46b1-b959-d172e8ef213a/warmotech-prosystem-profilis-gelt-kood.made.work.jpg",
+    "originalPath": "src/assets/warmotech-prosystem-profilis-gelt-kood.made.work.jpg.asset.json",
+    "targetPath": "public/assets/warmotech-prosystem-profilis-gelt-kood.made.work.jpg",
+    "publicUrl": "/assets/warmotech-prosystem-profilis-gelt-kood.made.work.jpg",
+    "expectedSize": 20031,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/1e2b364c-d736-4f89-b4cd-6eeb9d7f5287/warmotech-wt2-kood.made.work.jpg",
+    "originalPath": "src/assets/warmotech-wt2-kood.made.work.jpg.asset.json",
+    "targetPath": "public/assets/warmotech-wt2-kood.made.work.jpg",
+    "publicUrl": "/assets/warmotech-wt2-kood.made.work.jpg",
+    "expectedSize": 51856,
+    "contentType": "image/jpeg"
+  },
+  {
+    "kind": "lovable-asset",
+    "sourceUrl": "https://estplastdemo.lovable.app/__l5e/assets-v1/37315c85-abc2-4dcb-aada-d1abf9ba9372/wt1-kood.made.wwarmotech-ork.jpg",
+    "originalPath": "src/assets/wt1-kood.made.wwarmotech-ork.jpg.asset.json",
+    "targetPath": "public/assets/wt1-kood.made.wwarmotech-ork.jpg",
+    "publicUrl": "/assets/wt1-kood.made.wwarmotech-ork.jpg",
+    "expectedSize": 60371,
+    "contentType": "image/jpeg"
+  }
+]

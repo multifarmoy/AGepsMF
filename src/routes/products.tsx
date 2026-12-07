@@ -2,12 +2,14 @@ import { seoMeta } from "@/lib/lang-path";
 import { EpsDataLink } from "@/components/EpsDataLink";
 import { BRAND_SHARE_META } from "@/lib/share-image";
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { useQuery } from "@tanstack/react-query";
 import { useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { useT, useTr } from "@/lib/i18n";
-import { products } from "@/content/content";
+import { products as staticProducts } from "@/content/content";
 import { PageHero, heroButton } from "@/components/PageHero";
-import { EPS_THICKNESSES, filterByThickness } from "@/content/product-specs";
+import { EPS_THICKNESSES } from "@/content/product-specs";
+import { productsQueryOptions, toEpsView } from "@/lib/products.pb";
 
 export const Route = createFileRoute("/products")({
   head: ({ match }) => ({
@@ -56,12 +58,17 @@ function linkedCategoryTarget(id: string) {
 function ProductsPage() {
   const { t } = useT();
   const tr = useTr();
-  const [active, setActive] = useState<string>("all");
+  const { data: managed } = useQuery(productsQueryOptions);
+  const epsProducts = managed
+    ? managed.filter((p) => p.brand === "eps").map(toEpsView)
+    : staticProducts.map((p) => ({ ...p, thicknesses: EPS_THICKNESSES }));
+  const allThicknesses = [...new Set(epsProducts.flatMap((p) => p.thicknesses))].sort((a, b) => a - b);
 
+  const [active, setActive] = useState<string>("all");
   const [thick, setThick] = useState<number[]>([]);
-  const byCategory = active === "all" ? products : products.filter((p) => p.category === active);
-  const filtered = filterByThickness(byCategory, thick);
-  const toggleThick = (mm: number) => setThick((t) => (t.includes(mm) ? t.filter((x) => x !== mm) : [...t, mm]));
+  const byCategory = active === "all" ? epsProducts : epsProducts.filter((p) => p.category === active);
+  const filtered = thick.length === 0 ? byCategory : byCategory.filter((p) => p.thicknesses.some((mm) => thick.includes(mm)));
+  const toggleThick = (mm: number) => setThick((prev) => (prev.includes(mm) ? prev.filter((x) => x !== mm) : [...prev, mm]));
 
   return (
     <SiteLayout>
@@ -94,7 +101,7 @@ function ProductsPage() {
 
             <div className="mt-2 flex items-center gap-x-4 gap-y-1 overflow-x-auto border-t border-border pt-2">
               <span className="shrink-0 text-xs font-bold uppercase tracking-wider">{tr({ et: "Paksus", en: "Thickness", ru: "Толщина", lv: "Biezums" })}</span>
-              {EPS_THICKNESSES.map((mm) => (
+              {allThicknesses.map((mm) => (
                 <label key={mm} className="flex shrink-0 cursor-pointer items-center gap-1.5 whitespace-nowrap text-sm font-semibold">
                   <input type="checkbox" className="h-4 w-4 accent-[var(--accent)]" checked={thick.includes(mm)} onChange={() => toggleThick(mm)} />
                   {mm} mm

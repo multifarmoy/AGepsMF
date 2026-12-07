@@ -4,9 +4,8 @@ import { finnfoamXpsSpecs } from "@/content/finnfoam-xps-specs";
 import { finnfoamPir } from "@/content/finnfoam-pir";
 import { useT, useTr } from "@/lib/i18n";
 import { productIntro } from "@/content/product-extra";
-import finnfoamLogo from "@/assets/finnfoam-group-logo.jpg.asset.json";
-import ffFloorInstall from "@/assets/ff-floor/ff-floor-paigaldus.png.asset.json";
-
+const finnfoamLogo = { url: "/assets/finnfoam-group-logo.jpg" } as const;
+const ffFloorInstall = { url: "/assets/ff-floor/ff-floor-paigaldus.png" } as const;
 export function FinnfoamLogo() {
   return <img src={finnfoamLogo.url} alt="FF · Part of Finnfoam Group" width={1920} height={382} className="h-auto w-64 max-w-full shrink-0 object-contain" />;
 }

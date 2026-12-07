@@ -1,0 +1,1830 @@
+{
+  "products": [
+    {
+      "brand": "eps",
+      "slug": "eps-60",
+      "name": "EPS 60",
+      "category": "karkass",
+      "use": "Karkass & üldsoojustus",
+      "use_i18n": {
+        "en": "Frame & general insulation",
+        "ru": "Каркас и общее утепление",
+        "lv": "Karkass un vispārēja siltināšana"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.039",
+      "compression_kpa": 60,
+      "dimensions": "1000 × 1200",
+      "thicknesses": [
+        25,
+        50,
+        100,
+        150
+      ],
+      "thicknesses_text": "25 / 50 / 100 / 150 mm",
+      "packages": [
+        {
+          "thicknessMm": 25,
+          "boards": 24,
+          "areaM2": 28.8,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 50,
+          "boards": 12,
+          "areaM2": 14.4,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": 6,
+          "areaM2": 7.2,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 150,
+          "boards": 4,
+          "areaM2": 4.8,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        }
+      ],
+      "note": "",
+      "image_url": "https://estplast.ee/wp-content/uploads/2021/02/EPS-60.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%2060.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 1
+    },
+    {
+      "brand": "eps",
+      "slug": "eps-60-fassaad",
+      "name": "EPS 60 Fassaad",
+      "category": "fassaad",
+      "use": "Krohvitav fassaad",
+      "use_i18n": {
+        "en": "Plastered façade",
+        "ru": "Штукатурный фасад",
+        "lv": "Apmetamā fasāde"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.039",
+      "compression_kpa": 60,
+      "dimensions": "600 × 1000",
+      "thicknesses": [
+        50,
+        100,
+        150,
+        200
+      ],
+      "thicknesses_text": "50 / 100 / 150 / 200 mm",
+      "packages": [
+        {
+          "thicknessMm": 50,
+          "boards": 24,
+          "areaM2": 14.4,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": 12,
+          "areaM2": 7.2,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 150,
+          "boards": 8,
+          "areaM2": 4.8,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 200,
+          "boards": 6,
+          "areaM2": 3.6,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        }
+      ],
+      "note": "",
+      "image_url": "https://estplast.ee/wp-content/uploads/2021/02/EPS-60.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%2060%20Fassaad.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 2
+    },
+    {
+      "brand": "eps",
+      "slug": "eps-60-silver",
+      "name": "EPS 60 Silver",
+      "category": "karkass",
+      "use": "Grafiit-tugevdatud EPS",
+      "use_i18n": {
+        "en": "Graphite-enhanced EPS",
+        "ru": "EPS с графитом",
+        "lv": "Ar grafītu uzlabots EPS"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.032",
+      "compression_kpa": 60,
+      "dimensions": "1000 × 1200",
+      "thicknesses": [
+        50,
+        100,
+        150
+      ],
+      "thicknesses_text": "50 / 100 / 150 mm",
+      "packages": [
+        {
+          "thicknessMm": 50,
+          "boards": 12,
+          "areaM2": 14.4,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": 6,
+          "areaM2": 7.2,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 150,
+          "boards": 4,
+          "areaM2": 4.8,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        }
+      ],
+      "note": "",
+      "image_url": "https://estplast.ee/wp-content/uploads/2021/02/EPS-60-Silver.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%2060%20Silver.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 3
+    },
+    {
+      "brand": "eps",
+      "slug": "eps-60-silver-fassaad",
+      "name": "EPS 60 Silver Fassaad",
+      "category": "fassaad",
+      "use": "Silver-fassaad",
+      "use_i18n": {
+        "en": "Silver façade",
+        "ru": "Фасад Silver",
+        "lv": "Silver fasāde"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.032",
+      "compression_kpa": 60,
+      "dimensions": "600 × 1000",
+      "thicknesses": [
+        50,
+        100,
+        150,
+        200
+      ],
+      "thicknesses_text": "50 / 100 / 150 / 200 mm",
+      "packages": [
+        {
+          "thicknessMm": 50,
+          "boards": 24,
+          "areaM2": 14.4,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": 12,
+          "areaM2": 7.2,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 150,
+          "boards": 8,
+          "areaM2": 4.8,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 200,
+          "boards": 6,
+          "areaM2": 3.6,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        }
+      ],
+      "note": "",
+      "image_url": "https://estplast.ee/wp-content/uploads/2021/02/EPS-60-Silver.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%2060%20Silver%20Fassaad.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 4
+    },
+    {
+      "brand": "eps",
+      "slug": "eps-80",
+      "name": "EPS 80",
+      "category": "katus",
+      "use": "Katus & karkass",
+      "use_i18n": {
+        "en": "Roof & frame",
+        "ru": "Крыша и каркас",
+        "lv": "Jumts un karkass"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.038",
+      "compression_kpa": 80,
+      "dimensions": "1000 × 1200",
+      "thicknesses": [
+        25,
+        50,
+        100,
+        150
+      ],
+      "thicknesses_text": "25 / 50 / 100 / 150 mm",
+      "packages": [
+        {
+          "thicknessMm": 25,
+          "boards": 24,
+          "areaM2": 28.8,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 50,
+          "boards": 12,
+          "areaM2": 14.4,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": 6,
+          "areaM2": 7.2,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 150,
+          "boards": 4,
+          "areaM2": 4.8,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        }
+      ],
+      "note": "",
+      "image_url": "https://estplast.ee/wp-content/uploads/2021/02/EPS-80.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%2080.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 5
+    },
+    {
+      "brand": "eps",
+      "slug": "eps-100",
+      "name": "EPS 100",
+      "category": "porand",
+      "use": "Põrand & katus",
+      "use_i18n": {
+        "en": "Floor & roof",
+        "ru": "Пол и крыша",
+        "lv": "Grīda un jumts"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.037",
+      "compression_kpa": 100,
+      "dimensions": "1000 × 1200",
+      "thicknesses": [
+        25,
+        50,
+        100,
+        150
+      ],
+      "thicknesses_text": "25 / 50 / 100 / 150 mm",
+      "packages": [
+        {
+          "thicknessMm": 25,
+          "boards": 24,
+          "areaM2": 28.8,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 50,
+          "boards": 12,
+          "areaM2": 14.4,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": 6,
+          "areaM2": 7.2,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 150,
+          "boards": 4,
+          "areaM2": 4.8,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        }
+      ],
+      "note": "",
+      "image_url": "https://estplast.ee/wp-content/uploads/2021/02/EPS-100.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%20100.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 6
+    },
+    {
+      "brand": "eps",
+      "slug": "eps-100-silver",
+      "name": "EPS 100 Silver",
+      "category": "porand",
+      "use": "Põrand, Silver",
+      "use_i18n": {
+        "en": "Floor, Silver",
+        "ru": "Пол, Silver",
+        "lv": "Grīda, Silver"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.031",
+      "compression_kpa": 100,
+      "dimensions": "1000 × 1200",
+      "thicknesses": [
+        25,
+        50,
+        100,
+        150
+      ],
+      "thicknesses_text": "25 / 50 / 100 / 150 mm",
+      "packages": [
+        {
+          "thicknessMm": 25,
+          "boards": 24,
+          "areaM2": 28.8,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 50,
+          "boards": 12,
+          "areaM2": 14.4,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": 6,
+          "areaM2": 7.2,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 150,
+          "boards": 4,
+          "areaM2": 4.8,
+          "declaredVolumeM3": 0.72,
+          "weightKg": null
+        }
+      ],
+      "note": "",
+      "image_url": "/assets/products/estplast-eps-100-silver-pack.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%20100%20Silver.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 7
+    },
+    {
+      "brand": "eps",
+      "slug": "eps-120-perimeeter-pluss",
+      "name": "EPS 120 Perimeeter Pluss",
+      "category": "vundament",
+      "use": "Vundament, poolpunnsoon",
+      "use_i18n": {
+        "en": "Foundation, shiplap",
+        "ru": "Фундамент, четверть",
+        "lv": "Pamati, pusspundis"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.035",
+      "compression_kpa": 120,
+      "dimensions": "1015 × 1215",
+      "thicknesses": [
+        50,
+        100,
+        150
+      ],
+      "thicknesses_text": "50 / 100 / 150 mm",
+      "packages": [
+        {
+          "thicknessMm": 50,
+          "boards": 10,
+          "areaM2": 12,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": 5,
+          "areaM2": 6,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 150,
+          "boards": 3,
+          "areaM2": 3.6,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        }
+      ],
+      "note": "",
+      "image_url": "https://estplast.ee/wp-content/uploads/2021/02/EPS-120-Perimeeter-Pluss.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%20120%20Perimeeter%20Pluss.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 8
+    },
+    {
+      "brand": "eps",
+      "slug": "eps-120-perimeeter-w",
+      "name": "EPS 120 Perimeeter W",
+      "category": "vundament",
+      "use": "Vundament, sirge serv",
+      "use_i18n": {
+        "en": "Foundation, straight edge",
+        "ru": "Фундамент, прямая кромка",
+        "lv": "Pamati, taisna mala"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.035",
+      "compression_kpa": 120,
+      "dimensions": "1000 × 1200",
+      "thicknesses": [
+        50,
+        100
+      ],
+      "thicknesses_text": "50 / 100 mm",
+      "packages": [
+        {
+          "thicknessMm": 50,
+          "boards": null,
+          "areaM2": 12,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": null,
+          "areaM2": 6,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        }
+      ],
+      "note": "Tehniline leht trükib 50 / 100 mm paksuste juures plaatide arvuks „5 / 10”, kuid pindaladeks „12 / 6 m²”. Vastuolu tõttu vajab plaatide arv müüja kinnitust.",
+      "image_url": "https://estplast.ee/wp-content/uploads/2021/02/EPS-120-Perimeeter-W.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%20120%20Perimeeter%20W.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 9
+    },
+    {
+      "brand": "eps",
+      "slug": "eps-150-perimeeter-pluss",
+      "name": "EPS 150 Perimeeter Pluss",
+      "category": "vundament",
+      "use": "Vundament, poolpunnsoon",
+      "use_i18n": {
+        "en": "Foundation, shiplap",
+        "ru": "Фундамент, четверть",
+        "lv": "Pamati, pusspundis"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.034",
+      "compression_kpa": 150,
+      "dimensions": "1015 × 1215",
+      "thicknesses": [
+        50,
+        100,
+        150
+      ],
+      "thicknesses_text": "50 / 100 / 150 mm",
+      "packages": [
+        {
+          "thicknessMm": 50,
+          "boards": 10,
+          "areaM2": 12,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": 5,
+          "areaM2": 6,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 150,
+          "boards": 3,
+          "areaM2": 3.6,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        }
+      ],
+      "note": "",
+      "image_url": "https://estplast.ee/wp-content/uploads/2021/02/EPS-150-Perimeeter-Pluss.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%20150%20Perimeeter%20Pluss.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 10
+    },
+    {
+      "brand": "eps",
+      "slug": "eps-200-perimeeter-pluss",
+      "name": "EPS 200 Perimeeter Pluss",
+      "category": "vundament",
+      "use": "Vundament, poolpunnsoon",
+      "use_i18n": {
+        "en": "Foundation, shiplap",
+        "ru": "Фундамент, четверть",
+        "lv": "Pamati, pusspundis"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.033",
+      "compression_kpa": 200,
+      "dimensions": "1015 × 1215",
+      "thicknesses": [
+        50,
+        100,
+        150
+      ],
+      "thicknesses_text": "50 / 100 / 150 mm",
+      "packages": [
+        {
+          "thicknessMm": 50,
+          "boards": 10,
+          "areaM2": 12,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": 5,
+          "areaM2": 6,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 150,
+          "boards": 3,
+          "areaM2": 3.6,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        }
+      ],
+      "note": "",
+      "image_url": "https://estplast.ee/wp-content/uploads/2021/02/EPS-200-Perimeeter-Pluss.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%20200%20Perimeeter%20Pluss.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 11
+    },
+    {
+      "brand": "eps",
+      "slug": "eps-200-perimeeter-w",
+      "name": "EPS 200 Perimeeter W",
+      "category": "vundament",
+      "use": "Vundament, sirge serv",
+      "use_i18n": {
+        "en": "Foundation, straight edge",
+        "ru": "Фундамент, прямая кромка",
+        "lv": "Pamati, taisna mala"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.033",
+      "compression_kpa": 200,
+      "dimensions": "1000 × 1200",
+      "thicknesses": [
+        50,
+        100
+      ],
+      "thicknesses_text": "50 / 100 mm",
+      "packages": [
+        {
+          "thicknessMm": 50,
+          "boards": 10,
+          "areaM2": 12,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": 5,
+          "areaM2": 6,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        }
+      ],
+      "note": "",
+      "image_url": "https://estplast.ee/wp-content/uploads/2021/02/EPS-200-Perimeeter-W.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%20200%20Perimeeter%20W.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 12
+    },
+    {
+      "brand": "eps",
+      "slug": "eps-250-perimeeter-pluss",
+      "name": "EPS 250 Perimeeter Pluss",
+      "category": "vundament",
+      "use": "Vundament, kõrge survetugevus",
+      "use_i18n": {
+        "en": "Foundation, high compressive strength",
+        "ru": "Фундамент, высокая прочность",
+        "lv": "Pamati, augsta spiedes izturība"
+      },
+      "edge": "",
+      "edge_i18n": {},
+      "variants": [],
+      "lambda_d": "0.032",
+      "compression_kpa": 250,
+      "dimensions": "1015 × 1215",
+      "thicknesses": [
+        50,
+        100,
+        150
+      ],
+      "thicknesses_text": "50 / 100 / 150 mm",
+      "packages": [
+        {
+          "thicknessMm": 50,
+          "boards": 10,
+          "areaM2": 12,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 100,
+          "boards": 5,
+          "areaM2": 6,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        },
+        {
+          "thicknessMm": 150,
+          "boards": 3,
+          "areaM2": 3.6,
+          "declaredVolumeM3": 0.6,
+          "weightKg": null
+        }
+      ],
+      "note": "",
+      "image_url": "https://estplast.ee/wp-content/uploads/2021/02/EPS-250-Perimeeter-Pluss.jpg",
+      "technical_pdf_url": "https://estplast.ee/pdf/EPS%20250%20Perimeeter%20Pluss.pdf?rand=9255",
+      "source_url": "",
+      "verified_at": "2026-10-18",
+      "sort_order": 13
+    },
+    {
+      "brand": "finnfoam_xps",
+      "slug": "sirge-servaga",
+      "name": "Finnfoam FI",
+      "category": "finnfoam",
+      "use": "Külmatõke, aluspõrand, seinad, laed, pööratud katus",
+      "use_i18n": {
+        "en": "Frost barrier, sub-floor, walls, ceilings, inverted roof",
+        "ru": "Защита от промерзания, основание пола, стены, потолки, инверсионная кровля",
+        "lv": "Aizsardzība pret salu, grīdas pamatne, sienas, griesti, inversais jumts"
+      },
+      "edge": "Sirge serv",
+      "edge_i18n": {
+        "en": "Straight edge",
+        "ru": "Прямая кромка",
+        "lv": "Taisna mala"
+      },
+      "variants": [
+        "FI-300",
+        "FI-400",
+        "FI-500",
+        "FI-700"
+      ],
+      "lambda_d": "0,034–0,038",
+      "compression_kpa": null,
+      "dimensions": "2500 × 600",
+      "thicknesses": [],
+      "thicknesses_text": "20–300 mm (sõltub klassist)",
+      "packages": [],
+      "note": "",
+      "image_url": "/assets/finnfoam-products/xps-fi.jpg",
+      "technical_pdf_url": "",
+      "source_url": "https://finnfoam.ee/tooted/finnfoam-soojustusplaadid/sirge-servaga/",
+      "verified_at": "2026-10-26",
+      "sort_order": 101
+    },
+    {
+      "brand": "finnfoam_xps",
+      "slug": "poolsulundiga",
+      "name": "Finnfoam FL",
+      "category": "finnfoam",
+      "use": "Pinnasel aluspõrand, terrass, pööratud ja rohekatus",
+      "use_i18n": {
+        "en": "Floor on soil, terrace, inverted and green roof",
+        "ru": "Пол по грунту, терраса, инверсионная и зелёная кровля",
+        "lv": "Grīda uz grunts, terase, inversais un zaļais jumts"
+      },
+      "edge": "Poolsulund",
+      "edge_i18n": {
+        "en": "Half-lap edge",
+        "ru": "Четверть",
+        "lv": "Pusspunde"
+      },
+      "variants": [
+        "FL-200",
+        "FL-300",
+        "FL-400"
+      ],
+      "lambda_d": "",
+      "compression_kpa": null,
+      "dimensions": "2485 × 585 (kasulik)",
+      "thicknesses": [],
+      "thicknesses_text": "50–300 mm",
+      "packages": [],
+      "note": "",
+      "image_url": "/assets/finnfoam-products/xps-fl.jpg",
+      "technical_pdf_url": "",
+      "source_url": "https://finnfoam.ee/tooted/finnfoam-soojustusplaadid/poolsulundiga/",
+      "verified_at": "2026-10-26",
+      "sort_order": 102
+    },
+    {
+      "brand": "finnfoam_xps",
+      "slug": "sulundiga-fk",
+      "name": "Finnfoam FK",
+      "category": "finnfoam",
+      "use": "Seinte ja lagede soojustus",
+      "use_i18n": {
+        "en": "Insulating walls and ceilings",
+        "ru": "Утепление стен и потолков",
+        "lv": "Sienu un griestu siltināšana"
+      },
+      "edge": "Sulund",
+      "edge_i18n": {
+        "en": "Tongue and groove",
+        "ru": "Шпунт",
+        "lv": "Spunde"
+      },
+      "variants": [
+        "FK-300"
+      ],
+      "lambda_d": "0,034–0,038",
+      "compression_kpa": 250,
+      "dimensions": "2600 × 600",
+      "thicknesses": [],
+      "thicknesses_text": "30 mm",
+      "packages": [],
+      "note": "",
+      "image_url": "/assets/finnfoam-products/xps-fk.jpg",
+      "technical_pdf_url": "",
+      "source_url": "https://finnfoam.ee/tooted/finnfoam-soojustusplaadid/sulundiga-fk/",
+      "verified_at": "2026-10-26",
+      "sort_order": 103
+    },
+    {
+      "brand": "finnfoam_xps",
+      "slug": "soonestatud-plaat-ura",
+      "name": "Finnfoam FI-400 URA",
+      "category": "finnfoam",
+      "use": "Katus ja keldrisein",
+      "use_i18n": {
+        "en": "Roof and basement wall",
+        "ru": "Кровля и стена подвала",
+        "lv": "Jumts un pagraba siena"
+      },
+      "edge": "Soonestatud",
+      "edge_i18n": {
+        "en": "Grooved",
+        "ru": "С канавками",
+        "lv": "Rievota"
+      },
+      "variants": [
+        "FI-400 URA"
+      ],
+      "lambda_d": "0,035–0,038",
+      "compression_kpa": null,
+      "dimensions": "2500 × 600",
+      "thicknesses": [],
+      "thicknesses_text": "50–100, 220 mm",
+      "packages": [],
+      "note": "",
+      "image_url": "/assets/finnfoam-products/xps-ura.png",
+      "technical_pdf_url": "",
+      "source_url": "https://finnfoam.ee/tooted/finnfoam-soojustusplaadid/soonestatud-plaat-ura/",
+      "verified_at": "2026-10-26",
+      "sort_order": 104
+    },
+    {
+      "brand": "finnfoam_xps",
+      "slug": "keldrisein",
+      "name": "Finnfoam CW-300",
+      "category": "finnfoam",
+      "use": "Sokkel ja keldrisein",
+      "use_i18n": {
+        "en": "Plinth and basement wall",
+        "ru": "Цоколь и стена подвала",
+        "lv": "Cokols un pagraba siena"
+      },
+      "edge": "Sulund, sooned",
+      "edge_i18n": {
+        "en": "Tongue and groove, grooves",
+        "ru": "Шпунт, канавки",
+        "lv": "Spunde, rievas"
+      },
+      "variants": [
+        "CW-300"
+      ],
+      "lambda_d": "0,037",
+      "compression_kpa": 250,
+      "dimensions": "2500 × 600",
+      "thicknesses": [],
+      "thicknesses_text": "100 mm",
+      "packages": [],
+      "note": "",
+      "image_url": "/assets/finnfoam-products/xps-cw.jpg",
+      "technical_pdf_url": "",
+      "source_url": "https://finnfoam.ee/tooted/finnfoam-soojustusplaadid/keldrisein/",
+      "verified_at": "2026-10-26",
+      "sort_order": 105
+    },
+    {
+      "brand": "finnfoam_xps",
+      "slug": "seina-ja-laeplaadid",
+      "name": "Finnfoam K600",
+      "category": "finnfoam",
+      "use": "Seinad ja laed, talasamm 600 mm",
+      "use_i18n": {
+        "en": "Walls and ceilings, 600 mm joist spacing",
+        "ru": "Стены и потолки, шаг балок 600 мм",
+        "lv": "Sienas un griesti, siju solis 600 mm"
+      },
+      "edge": "Talade vahele",
+      "edge_i18n": {
+        "en": "Between joists",
+        "ru": "Между балками",
+        "lv": "Starp sijām"
+      },
+      "variants": [
+        "FL-K600",
+        "FI-K600"
+      ],
+      "lambda_d": "0,035",
+      "compression_kpa": 250,
+      "dimensions": "2600 × 600",
+      "thicknesses": [],
+      "thicknesses_text": "140–370 mm",
+      "packages": [],
+      "note": "",
+      "image_url": "/assets/finnfoam-products/xps-k600.jpg",
+      "technical_pdf_url": "",
+      "source_url": "https://finnfoam.ee/tooted/finnfoam-soojustusplaadid/seina-ja-laeplaadid/",
+      "verified_at": "2026-10-26",
+      "sort_order": 106
+    },
+    {
+      "brand": "finnfoam_xps",
+      "slug": "l-plokk-lbs-plaatvundamendile",
+      "name": "Finnfoam L-plokk LBS",
+      "category": "finnfoam",
+      "use": "Külmasildadeta plaatvundament",
+      "use_i18n": {
+        "en": "Slab foundation without thermal bridges",
+        "ru": "Плитный фундамент без мостиков холода",
+        "lv": "Plātņu pamats bez termiskajiem tiltiem"
+      },
+      "edge": "L-profiil",
+      "edge_i18n": {
+        "en": "L-profile",
+        "ru": "L-профиль",
+        "lv": "L profils"
+      },
+      "variants": [
+        "LB300",
+        "LS300"
+      ],
+      "lambda_d": "",
+      "compression_kpa": null,
+      "dimensions": "Vt tootelehte",
+      "thicknesses": [],
+      "thicknesses_text": "100 mm (LB300)",
+      "packages": [],
+      "note": "",
+      "image_url": "/assets/finnfoam-products/xps-lb-ls.jpg",
+      "technical_pdf_url": "",
+      "source_url": "https://finnfoam.ee/tooted/finnfoam-soojustusplaadid/l-plokk-lbs-plaatvundamendile/",
+      "verified_at": "2026-10-26",
+      "sort_order": 107
+    },
+    {
+      "brand": "finnfoam_xps",
+      "slug": "vundamendivormid",
+      "name": "Finnfoam vundamendivormid",
+      "category": "finnfoam",
+      "use": "Soojustatud vundament",
+      "use_i18n": {
+        "en": "Insulated foundation",
+        "ru": "Утеплённый фундамент",
+        "lv": "Siltināti pamati"
+      },
+      "edge": "Vorm",
+      "edge_i18n": {
+        "en": "Formwork",
+        "ru": "Опалубка",
+        "lv": "Veidņi"
+      },
+      "variants": [
+        "F-400"
+      ],
+      "lambda_d": "",
+      "compression_kpa": null,
+      "dimensions": "Vt tootelehte",
+      "thicknesses": [],
+      "thicknesses_text": "Vt tootelehte",
+      "packages": [],
+      "note": "",
+      "image_url": "/assets/finnfoam-products/xps-vundamendivorm.jpg",
+      "technical_pdf_url": "",
+      "source_url": "https://finnfoam.ee/tooted/finnfoam-soojustusplaadid/vundamendivormid/",
+      "verified_at": "2026-10-26",
+      "sort_order": 108
+    }
+  ],
+  "inventory_files": [
+    {
+      "group": "Sõlmjoonised",
+      "code": "01",
+      "title": "Vundamendi perimeetri horisontaalne soojustus",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/01-vundamendi-perimeetri-horisontaalne-soojustus.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/01-vundamendi-perimeetri-horisontaalne-soojustus.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/01-vundamendi-perimeetri-horisontaalne-soojustus.svg"
+        }
+      ],
+      "sort_order": 1
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "02",
+      "title": "Välimise soojusisolatsiooniga seina ühendus lintvundamendi ja põrandaga",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/02-valimise-soojusisolatsiooniga-seina-uhendus-lintvundamendi-ja-porandaga.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/02-valimise-soojusisolatsiooniga-seina-uhendus-lintvundamendi-ja-porandaga.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/02-valimise-soojusisolatsiooniga-seina-uhendus-lintvundamendi-ja-porandaga.svg"
+        }
+      ],
+      "sort_order": 2
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "03",
+      "title": "Kihilise vundamendi ühendus seina soojustusega",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/03-kihilise-vundamendi-uhendus-seina-soojustusega.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/03-kihilise-vundamendi-uhendus-seina-soojustusega.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/03-kihilise-vundamendi-uhendus-seina-soojustusega.svg"
+        }
+      ],
+      "sort_order": 3
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "04",
+      "title": "Keldri seina (vundamendi) soojustus",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/04-keldri-seina-vundamendi-soojustus.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/04-keldri-seina-vundamendi-soojustus.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/04-keldri-seina-vundamendi-soojustus.svg"
+        }
+      ],
+      "sort_order": 4
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "05",
+      "title": "Renoveeritavate paneelmajade keldriga sokli soojusisolatsioon",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/05-renoveeritavate-paneelmajade-keldriga-sokli-soojusisolatsioon.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/05-renoveeritavate-paneelmajade-keldriga-sokli-soojusisolatsioon.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/05-renoveeritavate-paneelmajade-keldriga-sokli-soojusisolatsioon.svg"
+        }
+      ],
+      "sort_order": 5
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "06",
+      "title": "Pinnasel paikneva põranda, sokli ja välisseina soojustus",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/06-pinnasel-paikneva-poranda-sokli-ja-valisseina-soojustus.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/06-pinnasel-paikneva-poranda-sokli-ja-valisseina-soojustus.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/06-pinnasel-paikneva-poranda-sokli-ja-valisseina-soojustus.svg"
+        }
+      ],
+      "sort_order": 6
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "07",
+      "title": "Akna paiknemine soojustuse tasapinnas (tuulduv fassaad, horisontaallõige)",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/07-akna-paiknemine-soojustuse-tasapinnas-tuulduv-fassaad-horisontaalloige.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/07-akna-paiknemine-soojustuse-tasapinnas-tuulduv-fassaad-horisontaalloige.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/07-akna-paiknemine-soojustuse-tasapinnas-tuulduv-fassaad-horisontaalloige.svg"
+        }
+      ],
+      "sort_order": 7
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "08",
+      "title": "Akna paiknemine soojustuse tasapinnas (tuulduv fassaad, vertikaallõige)",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/08-akna-paiknemine-soojustuse-tasapinnas-tuulduv-fassaad-vertikaalloige.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/08-akna-paiknemine-soojustuse-tasapinnas-tuulduv-fassaad-vertikaalloige.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/08-akna-paiknemine-soojustuse-tasapinnas-tuulduv-fassaad-vertikaalloige.svg"
+        }
+      ],
+      "sort_order": 8
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "09",
+      "title": "Akna paiknemine soojustuse tasapinnas (mittetuulduv fassaad)",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/09-akna-paiknemine-soojustuse-tasapinnas-mittetuulduv-fassaad.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/09-akna-paiknemine-soojustuse-tasapinnas-mittetuulduv-fassaad.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/09-akna-paiknemine-soojustuse-tasapinnas-mittetuulduv-fassaad.svg"
+        }
+      ],
+      "sort_order": 9
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "10",
+      "title": "Vihmaveetoru kinnitus soojustatud seinale",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/10-vihmaveetoru-kinnitus-soojustatud-seinale.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/10-vihmaveetoru-kinnitus-soojustatud-seinale.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/10-vihmaveetoru-kinnitus-soojustatud-seinale.svg"
+        }
+      ],
+      "sort_order": 10
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "12",
+      "title": "Soojusisolatsioon teraskonstruktsioonist hoone seintes ja katusel (katuse ja seina lõige)",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/12-soojusisolatsioon-teraskonstruktsioonist-hoone-seintes-ja-katusel-katuse-ja-sein.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/12-soojusisolatsioon-teraskonstruktsioonist-hoone-seintes-ja-katusel-katuse-ja-sein.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/12-soojusisolatsioon-teraskonstruktsioonist-hoone-seintes-ja-katusel-katuse-ja-sein.svg"
+        }
+      ],
+      "sort_order": 11
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "13",
+      "title": "Soojusisolatsioon teraskonstruktsioonist hoone seintes ja katusel (karniisi sõlm)",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/13-soojusisolatsioon-teraskonstruktsioonist-hoone-seintes-ja-katusel-karniisi-solm.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/13-soojusisolatsioon-teraskonstruktsioonist-hoone-seintes-ja-katusel-karniisi-solm.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/13-soojusisolatsioon-teraskonstruktsioonist-hoone-seintes-ja-katusel-karniisi-solm.svg"
+        }
+      ],
+      "sort_order": 12
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "14",
+      "title": "Sarikatevahelise soojusisolatsiooniga viilkatuse ühendus seinaga (räästas)",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/14-sarikatevahelise-soojusisolatsiooniga-viilkatuse-uhendus-seinaga-raastas.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/14-sarikatevahelise-soojusisolatsiooniga-viilkatuse-uhendus-seinaga-raastas.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/14-sarikatevahelise-soojusisolatsiooniga-viilkatuse-uhendus-seinaga-raastas.svg"
+        }
+      ],
+      "sort_order": 13
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "15",
+      "title": "Sarikate kohal oleva soojusisolatsiooniga viilkatuse ühendus seinaga",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/15-sarikate-kohal-oleva-soojusisolatsiooniga-viilkatuse-uhendus-seinaga.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/15-sarikate-kohal-oleva-soojusisolatsiooniga-viilkatuse-uhendus-seinaga.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/15-sarikate-kohal-oleva-soojusisolatsiooniga-viilkatuse-uhendus-seinaga.svg"
+        }
+      ],
+      "sort_order": 14
+    },
+    {
+      "group": "Sõlmjoonised",
+      "code": "16",
+      "title": "Lamekatusega hoone katuse, parapeti ja fassaadi soojustamine",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "/kasulikku/joonised/16-lamekatusega-hoone-katuse-parapeti-ja-fassaadi-soojustamine.pdf"
+        },
+        {
+          "label": "DWG",
+          "url": "/kasulikku/joonised/16-lamekatusega-hoone-katuse-parapeti-ja-fassaadi-soojustamine.dwg"
+        },
+        {
+          "label": "SVG",
+          "url": "/kasulikku/joonised/16-lamekatusega-hoone-katuse-parapeti-ja-fassaadi-soojustamine.svg"
+        }
+      ],
+      "sort_order": 15
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-60",
+      "title": "EPS 60 · λD 0.039 · 60 kPa · 25/50/100/150 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-60"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%2060.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 16
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-60-fassaad",
+      "title": "EPS 60 Fassaad · λD 0.039 · 60 kPa · 50/100/150/200 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-60-fassaad"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%2060%20Fassaad.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 17
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-60-silver",
+      "title": "EPS 60 Silver · λD 0.032 · 60 kPa · 50/100/150 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-60-silver"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%2060%20Silver.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 18
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-60-silver-fassaad",
+      "title": "EPS 60 Silver Fassaad · λD 0.032 · 60 kPa · 50/100/150/200 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-60-silver-fassaad"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%2060%20Silver%20Fassaad.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 19
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-80",
+      "title": "EPS 80 · λD 0.038 · 80 kPa · 25/50/100/150 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-80"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%2080.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 20
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-100",
+      "title": "EPS 100 · λD 0.037 · 100 kPa · 25/50/100/150 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-100"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%20100.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 21
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-100-silver",
+      "title": "EPS 100 Silver · λD 0.031 · 100 kPa · 25/50/100/150 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-100-silver"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%20100%20Silver.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 22
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-120-perimeeter-pluss",
+      "title": "EPS 120 Perimeeter Pluss · λD 0.035 · 120 kPa · 50/100/150 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-120-perimeeter-pluss"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%20120%20Perimeeter%20Pluss.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 23
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-120-perimeeter-w",
+      "title": "EPS 120 Perimeeter W · λD 0.035 · 120 kPa · 50/100 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-120-perimeeter-w"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%20120%20Perimeeter%20W.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 24
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-150-perimeeter-pluss",
+      "title": "EPS 150 Perimeeter Pluss · λD 0.034 · 150 kPa · 50/100/150 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-150-perimeeter-pluss"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%20150%20Perimeeter%20Pluss.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 25
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-200-perimeeter-pluss",
+      "title": "EPS 200 Perimeeter Pluss · λD 0.033 · 200 kPa · 50/100/150 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-200-perimeeter-pluss"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%20200%20Perimeeter%20Pluss.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 26
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-200-perimeeter-w",
+      "title": "EPS 200 Perimeeter W · λD 0.033 · 200 kPa · 50/100 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-200-perimeeter-w"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%20200%20Perimeeter%20W.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 27
+    },
+    {
+      "group": "EPS andmelehed",
+      "code": "eps-250-perimeeter-pluss",
+      "title": "EPS 250 Perimeeter Pluss · λD 0.032 · 250 kPa · 50/100/150 mm",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Tootelehekülg",
+          "url": "/products/eps-250-perimeeter-pluss"
+        },
+        {
+          "label": "PDF",
+          "url": "https://estplast.ee/pdf/EPS%20250%20Perimeeter%20Pluss.pdf?rand=9255"
+        }
+      ],
+      "sort_order": 28
+    },
+    {
+      "group": "Juhendid ja infolehed",
+      "code": "G01",
+      "title": "Fassaadide soojustus- ja renoveerimistööde abimaterjalid korteriühistutele",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Veebis",
+          "url": "/kasulikku/fassaadide-renoveerimise-abimaterjal"
+        },
+        {
+          "label": "MD",
+          "url": "/kasulikku/fassaadide-renoveerimise-abimaterjal.md"
+        }
+      ],
+      "sort_order": 29
+    },
+    {
+      "group": "Juhendid ja infolehed",
+      "code": "G02",
+      "title": "Fassaadide hingamise arvutus",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Veebis",
+          "url": "/kasulikku/fassaadide-hingamise-arvutus"
+        },
+        {
+          "label": "MD",
+          "url": "/kasulikku/fassaadide-hingamise-arvutus.md"
+        }
+      ],
+      "sort_order": 30
+    },
+    {
+      "group": "Juhendid ja infolehed",
+      "code": "G03",
+      "title": "Elamute ehitusfüüsikaline uuring",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Veebis",
+          "url": "/kasulikku/elamute-ehitusfuusikaline-uuring"
+        },
+        {
+          "label": "MD",
+          "url": "/kasulikku/elamute-ehitusfuusikaline-uuring.md"
+        }
+      ],
+      "sort_order": 31
+    },
+    {
+      "group": "Juhendid ja infolehed",
+      "code": "G04",
+      "title": "Suurpaneelelamute uuringu lõppraport",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Veebis",
+          "url": "/kasulikku/suurpaneelelamute-uuringu-loppraport"
+        },
+        {
+          "label": "MD",
+          "url": "/kasulikku/suurpaneelelamute-uuringu-loppraport.md"
+        }
+      ],
+      "sort_order": 32
+    },
+    {
+      "group": "Juhendid ja infolehed",
+      "code": "G05",
+      "title": "Tulekindel ehitus EPS-ga",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Veebis",
+          "url": "/kasulikku/tulekindel-ehitus-eps-ga"
+        },
+        {
+          "label": "MD",
+          "url": "/kasulikku/tulekindel-ehitus-eps-ga.md"
+        }
+      ],
+      "sort_order": 33
+    },
+    {
+      "group": "Juhendid ja infolehed",
+      "code": "G06",
+      "title": "Jääkide kogumise juhend",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Veebis",
+          "url": "/kasulikku/jaakide-kogumise-juhend"
+        },
+        {
+          "label": "MD",
+          "url": "/kasulikku/jaakide-kogumise-juhend.md"
+        }
+      ],
+      "sort_order": 34
+    },
+    {
+      "group": "Juhendid ja infolehed",
+      "code": "G07",
+      "title": "Keskkonnadeklaratsioon (EPD)",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Veebis",
+          "url": "/kasulikku/keskkonnadeklaratsioon"
+        },
+        {
+          "label": "MD",
+          "url": "/kasulikku/keskkonnadeklaratsioon.md"
+        },
+        {
+          "label": "PDF",
+          "url": "/kasulikku/keskkonnadeklaratsioon.pdf"
+        }
+      ],
+      "sort_order": 35
+    },
+    {
+      "group": "Juhendid ja infolehed",
+      "code": "P01",
+      "title": "Akende paigaldus nurgikutega on ajalugu",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Veebis",
+          "url": "/kasulikku/akende-paigaldus-nurgikutega-on-ajalugu"
+        },
+        {
+          "label": "MD",
+          "url": "/kasulikku/akende-paigaldus-nurgikutega-on-ajalugu.md"
+        }
+      ],
+      "sort_order": 36
+    },
+    {
+      "group": "Juhendid ja infolehed",
+      "code": "P02",
+      "title": "Soojusta tõhusalt, säästa energialt",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Veebis",
+          "url": "/kasulikku/estplast-soojusta-tohusalt-saasta-energialt"
+        },
+        {
+          "label": "MD",
+          "url": "/kasulikku/estplast-soojusta-tohusalt-saasta-energialt.md"
+        }
+      ],
+      "sort_order": 37
+    },
+    {
+      "group": "Juhendid ja infolehed",
+      "code": "P03",
+      "title": "Mis on EPS?",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "Veebis",
+          "url": "/kasulikku/mis-on-eps"
+        },
+        {
+          "label": "MD",
+          "url": "/kasulikku/mis-on-eps.md"
+        }
+      ],
+      "sort_order": 38
+    },
+    {
+      "group": "Andmefailid",
+      "code": "estplast-eps.md",
+      "title": "Estplast EPS tooted, näitajad, pakendid",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "MD",
+          "url": "/data/estplast-eps.md"
+        }
+      ],
+      "sort_order": 39
+    },
+    {
+      "group": "Andmefailid",
+      "code": "finnfoam.md",
+      "title": "Finnfoam XPS tooted",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "MD",
+          "url": "/data/finnfoam.md"
+        }
+      ],
+      "sort_order": 40
+    },
+    {
+      "group": "Andmefailid",
+      "code": "warmotech.md",
+      "title": "Warmotech termoprofiilid",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "MD",
+          "url": "/data/warmotech.md"
+        }
+      ],
+      "sort_order": 41
+    },
+    {
+      "group": "Andmefailid",
+      "code": "llms.txt",
+      "title": "Masinloetav kokkuvõte otsingumootoritele",
+      "status": "kontrollimisel",
+      "note": "",
+      "links": [
+        {
+          "label": "TXT",
+          "url": "/llms.txt"
+        }
+      ],
+      "sort_order": 42
+    }
+  ],
+  "hero_slides": {
+    "key": "hero",
+    "mode": "slideshow",
+    "seconds": 6,
+    "single_index": 0,
+    "slides": [
+      {
+        "type": "image",
+        "url": "/assets/hero-slides/building.png",
+        "title": "Hoone soojustamine"
+      },
+      {
+        "type": "image",
+        "url": "/assets/hero-slides/wt1_kood_made_work.jpg",
+        "title": "Warmotech profiilid"
+      },
+      {
+        "type": "image",
+        "url": "/assets/hero-slides/FF1_kood_made_work.jpg",
+        "title": "Finnfoam XPS"
+      },
+      {
+        "type": "image",
+        "url": "/assets/hero-slides/factory.png",
+        "title": "Estplast tehas Maardus"
+      }
+    ]
+  }
+}

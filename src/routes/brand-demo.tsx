@@ -4,8 +4,7 @@ import { SiteLayout } from "@/components/SiteLayout";
 import { useT } from "@/lib/i18n";
 import { HeroSlideshow, loadHero } from "@/components/HeroSlideshow";
 import { WarmotechLogo } from "@/components/WarmotechLogo";
-import finnfoamLogo from "@/assets/finnfoam-logo.png.asset.json";
-
+const finnfoamLogo = { url: "/assets/finnfoam-logo.png" } as const;
 export const Route = createFileRoute("/brand-demo")({
   head: () => ({
     meta: [

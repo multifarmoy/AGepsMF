@@ -5,11 +5,10 @@ import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero, heroButton } from "@/components/PageHero";
 import { FinnfoamSubnav, FfFloorCard } from "@/components/FinnfoamSections";
 import { useTr } from "@/lib/i18n";
-import pirBoard from "@/assets/pir/ff-pir-plaat.jpg.asset.json";
-import handPhoto from "@/assets/finnfoam-plaadid-kaes.png.asset.json";
-import rangePhoto from "@/assets/finnfoam-eps-pir-plaadid.png.asset.json";
-import kontsernMap from "@/assets/finnfoam-kontsern-kaart.jpg.asset.json";
-
+const pirBoard = { url: "/assets/pir/ff-pir-plaat.jpg" } as const;
+const handPhoto = { url: "/assets/finnfoam-plaadid-kaes.png" } as const;
+const rangePhoto = { url: "/assets/finnfoam-eps-pir-plaadid.png" } as const;
+const kontsernMap = { url: "/assets/finnfoam-kontsern-kaart.jpg" } as const;
 export const Route = createFileRoute("/tooted/finnfoam")({
   head: ({ match }) => ({ meta: [
     ...seoMeta(match.context.lang, { et: ["Finnfoam soojustus: XPS ja FF-PIR — Estplast", "Finnfoami XPS- ja FF-PIR-soojustusplaadid ning Finnfoam kontserni tutvustus. Estplast kuulub Finnfoam kontserni."], en: ["Finnfoam insulation: XPS and FF-PIR — Estplast", "Finnfoam XPS and FF-PIR insulation boards and an introduction to the Finnfoam group. Estplast is part of the Finnfoam group."], ru: ["Утеплитель Finnfoam: XPS и FF-PIR — Estplast", "Плиты Finnfoam XPS и FF-PIR и концерн Finnfoam. Estplast входит в концерн Finnfoam."], lv: ["Finnfoam siltumizolācija: XPS un FF-PIR — Estplast", "Finnfoam XPS un FF-PIR siltumizolācijas plātnes un Finnfoam koncerna apraksts. Estplast ir daļa no Finnfoam koncerna."] }),

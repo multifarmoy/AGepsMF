@@ -8,9 +8,8 @@ import { FinnfoamCardActions, FinnfoamProductImage } from "@/components/Finnfoam
 import { finnfoamPir, PIR_FACING } from "@/content/finnfoam-pir";
 import { FINNFOAM_PIR_IMAGES } from "@/content/finnfoam-product-images";
 import { useTr } from "@/lib/i18n";
-import pirBoard from "@/assets/pir/ff-pir-plaat.jpg.asset.json";
-import pirWall from "@/assets/pir/oonessein-paigaldus.jpg.asset.json";
-
+const pirBoard = { url: "/assets/pir/ff-pir-plaat.jpg" } as const;
+const pirWall = { url: "/assets/pir/oonessein-paigaldus.jpg" } as const;
 export const Route = createFileRoute("/tooted/finnfoam_/pir")({
   head: ({ match }) => ({ meta: [
     ...seoMeta(match.context.lang, { et: ["Finnfoam FF-PIR soojustusplaadid — Estplast", "FF-PIR plaadid λD 0,022 W/(m·K): alumiinium-, plast-, kips- ja bituumenpinnaga ning tuletõkkeplaadid. Mõõdud, tuleklassid, DoP ja paigaldusjuhend."], en: ["Finnfoam FF-PIR insulation boards — Estplast", "FF-PIR boards λD 0.022 W/(m·K): aluminium, plastic, gypsum and bitumen faced, and fire-protection boards. Sizes, fire classes, DoPs and installation guide."], ru: ["Плиты Finnfoam FF-PIR — Estplast", "Плиты FF-PIR λD 0,022 Вт/(м·К): с алюминиевой, пластиковой, гипсовой и битумной облицовкой, огнезащитные плиты. Размеры, классы, декларации и инструкция."], lv: ["Finnfoam FF-PIR siltumizolācijas plātnes — Estplast", "FF-PIR plātnes λD 0,022 W/(m·K): ar alumīnija, plastmasas, ģipša un bitumena virsmu, ugunsdrošās plātnes. Izmēri, ugunsdrošības klases, DoP un montāžas instrukcija."] }),

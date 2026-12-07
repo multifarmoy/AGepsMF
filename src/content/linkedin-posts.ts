@@ -1,6 +1,5 @@
 import type { NewsArticle } from "./news";
-import foundationImage from "@/assets/estplast-vundamendi-soojustamine.jpg.asset.json";
-
+const foundationImage = { url: "/assets/estplast-vundamendi-soojustamine.jpg" } as const;
 /**
  * Posts copied from the public Estplast LinkedIn company page (guest view).
  * Images use local files or hosted asset pointers because LinkedIn media links expire.

@@ -1,6 +1,6 @@
-import a from "@/assets/plaatvundament/servaelemendid-paigaldus.webp.asset.json";
-import s1 from "@/assets/plaatvundament/tugevdatud-servaga-plaat-vundament.webp.asset.json";
-import s2 from "@/assets/plaatvundament/armeerimine-ja-betoneerimine-vundament.webp.asset.json";
+const a = { url: "/assets/plaatvundament/servaelemendid-paigaldus.webp" } as const;
+const s1 = { url: "/assets/plaatvundament/tugevdatud-servaga-plaat-vundament.webp" } as const;
+const s2 = { url: "/assets/plaatvundament/armeerimine-ja-betoneerimine-vundament.webp" } as const;
 import { useTr } from "@/lib/i18n";
 
 /** Illustrations from the Astro prototype (AI-enhanced, imageStatus needs-client-check): Finnfoam L-plokk LBS edge elements. */

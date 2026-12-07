@@ -1,8 +1,8 @@
 import { Link } from "@tanstack/react-router";
-import eps60 from "@/assets/solutions/eps60_closeup.jpg.asset.json";
-import eps100 from "@/assets/solutions/eps100_closeup.jpg.asset.json";
-import eps200 from "@/assets/solutions/eps200_closeup.jpg.asset.json";
-import silver from "@/assets/solutions/silver_closeup.jpg.asset.json";
+const eps60 = { url: "/assets/solutions/eps60_closeup.jpg" } as const;
+const eps100 = { url: "/assets/solutions/eps100_closeup.jpg" } as const;
+const eps200 = { url: "/assets/solutions/eps200_closeup.jpg" } as const;
+const silver = { url: "/assets/solutions/silver_closeup.jpg" } as const;
 import { useTr } from "@/lib/i18n";
 
 /** AI close-up illustrations of EPS bead structure per grade — captioned as illustrations, no density claims. */

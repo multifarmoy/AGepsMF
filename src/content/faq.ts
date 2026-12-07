@@ -88,10 +88,10 @@ const MD_HEAD: Record<FaqLang, { title: string; source: string }> = {
 
 /** Markdown version of the FAQ (listed in llms.txt). */
 export function faqMarkdown(items: FaqItem[] = faqItems, lang: FaqLang = "et") {
-  const body = items.map((i) => `## ${i.q}\n\n${i.a}${i.more ? `\n\n[${i.more.label}](https://estplastdemo.lovable.app${i.more.href})` : ""}`).join("\n\n");
+  const body = items.map((i) => `## ${i.q}\n\n${i.a}${i.more ? `\n\n[${i.more.label}](https://estplast.ee${i.more.href})` : ""}`).join("\n\n");
   const h = MD_HEAD[lang];
-  const others = (["et", "en", "ru"] as FaqLang[]).filter((l) => l !== lang).map((l) => `[${l.toUpperCase()}](https://estplastdemo.lovable.app${faqMarkdownPath(l)})`).join(" · ");
-  return `# ${h.title}\n\n${h.source}: https://estplastdemo.lovable.app${faqPagePath(lang)}\n\n${others}\n\n${body}\n`;
+  const others = (["et", "en", "ru"] as FaqLang[]).filter((l) => l !== lang).map((l) => `[${l.toUpperCase()}](https://estplast.ee${faqMarkdownPath(l)})`).join(" · ");
+  return `# ${h.title}\n\n${h.source}: https://estplast.ee${faqPagePath(lang)}\n\n${others}\n\n${body}\n`;
 }
 
 /** Shared response for the plain-text FAQ routes. */
@@ -102,7 +102,7 @@ export function faqMarkdownResponse(lang: FaqLang) {
       "Content-Language": lang,
       "Content-Disposition": `inline; filename="kkk${lang === "et" ? "" : `.${lang}`}.md"`,
       "Cache-Control": "public, max-age=3600",
-      Link: `<https://estplastdemo.lovable.app${faqPagePath(lang)}>; rel="canonical"`,
+      Link: `<https://estplast.ee${faqPagePath(lang)}>; rel="canonical"`,
     },
   });
 }

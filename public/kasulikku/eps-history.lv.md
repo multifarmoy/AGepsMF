@@ -38,7 +38,7 @@ EPS vajadzībām ražo uzputojamas granulas, kas satur uzputošanas vielu, paras
 Stirola formula ir **C₈H₈**, bet struktūrformula — **C₆H₅–CH=CH₂**. Polistirola atkārtojošā vienība ir **[–CH₂–CH(C₆H₅)–]ₙ**. Burts *n* apzīmē atkārtojošos vienību skaitu ķēdē.
 
 <figure>
-<img src="/__l5e/assets-v1/95bf75f6-55cb-4ea0-98c4-38aa0520e8e4/polystyrene-molecule.png" alt="Polistirola atkārtojošā vienība: oglekļa ķēde un fenilgrupa" width="262" height="381" loading="lazy" />
+<img src="/assets/polystyrene-molecule.png" alt="Polistirola atkārtojošā vienība: oglekļa ķēde un fenilgrupa" width="262" height="381" loading="lazy" />
 <figcaption>Polistirola molekulu ķēdes atkārtojošā vienība. Ķēdei pievienotās fenilgrupas ierobežo tās kustību.</figcaption>
 </figure>
 

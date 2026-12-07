@@ -7,7 +7,7 @@ import { content } from "@/content/content";
 import factoryImg from "@/assets/factory.jpg";
 import { Eyebrow, PageHero } from "@/components/PageHero";
 
-const HERO = "https://estplastdemo.lovable.app/images/hero/screenshot-13.jpg";
+const HERO = "https://estplast.ee/images/hero/screenshot-13.jpg";
 
 export const Route = createFileRoute("/factory")({
   head: ({ match }) => ({

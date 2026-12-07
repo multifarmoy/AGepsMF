@@ -38,7 +38,7 @@ For EPS, expandable beads are produced containing a blowing agent, usually penta
 The formula of styrene is **C₈H₈**, with the structural formula **C₆H₅–CH=CH₂**. The repeating unit of polystyrene is **[–CH₂–CH(C₆H₅)–]ₙ**. The letter *n* denotes the number of repeating units in the chain.
 
 <figure>
-<img src="/__l5e/assets-v1/95bf75f6-55cb-4ea0-98c4-38aa0520e8e4/polystyrene-molecule.png" alt="Polystyrene repeating unit: carbon chain and phenyl group" width="262" height="381" loading="lazy" />
+<img src="/assets/polystyrene-molecule.png" alt="Polystyrene repeating unit: carbon chain and phenyl group" width="262" height="381" loading="lazy" />
 <figcaption>The repeating unit of a polystyrene molecular chain. The attached phenyl groups restrict the chain's movement.</figcaption>
 </figure>
 

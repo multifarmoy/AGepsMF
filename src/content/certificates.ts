@@ -3,12 +3,7 @@ import { declarationCopy } from "./declaration-copy";
 import type { SiteLang } from "@/lib/lang-path";
 
 /** Declarations of performance (DoP / toimivusdeklaratsioonid). Original PDFs remain unchanged. */
-const files = import.meta.glob<{ url: string }>("../assets/dop/*.asset.json", { eager: true, import: "default" });
-const url = (file: string) => {
-  const hit = Object.entries(files).find(([p]) => p.endsWith(`/${file}.asset.json`));
-  if (!hit) throw new Error(`Missing DoP file: ${file}`);
-  return hit[1].url;
-};
+const url = (file: string) => `/assets/dop/${file}`;
 
 /** Product-named declarations, one per current Estplast EPS product page. */
 export const PRODUCT_DOP: { slug: string; name: string; url: string }[] = [

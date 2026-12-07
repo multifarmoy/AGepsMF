@@ -19,11 +19,11 @@ describe("staff dashboard host", () => {
 
   it("does not expose the dashboard on the production visitor host", () => {
     expect(adminHostDecision("www.estplast.ee", "/admin")).toEqual({ notFound: true });
-    expect(adminHostDecision("estplastdemo.lovable.app", "/admin/paringud")).toEqual({ notFound: true });
+    expect(adminHostDecision("estplast.ee", "/admin/paringud")).toEqual({ notFound: true });
   });
 
-  it("leaves preview and localhost dashboard testing unchanged", () => {
-    expect(adminHostDecision("id-preview--example.lovable.app", "/admin")).toBeNull();
+  it("leaves staging and localhost dashboard testing unchanged", () => {
+    expect(adminHostDecision("staging.estplast.ee", "/admin")).toBeNull();
     expect(adminHostDecision("localhost:8080", "/admin")).toBeNull();
   });
 });

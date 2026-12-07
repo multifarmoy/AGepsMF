@@ -1,10 +1,9 @@
 // Source-backed Warmotech frame systems (warmotech.com/et, read 2026-11-12). Unknown values stay out.
 import type { Tri } from "@/lib/i18n";
-import proProfile from "@/assets/warmotech-prosystem-profilis-gelt-kood.made.work.jpg.asset.json";
-import mframeProfile from "@/assets/warmotech-mframe-profiliai-2160x800-kood.made.work.jpg.asset.json";
-import samples from "@/assets/warmotech-kood.made.work.jpg.asset.json";
-import bracket from "@/assets/hero-slides/wt3_kood_made_work.jpg.asset.json";
-
+const proProfile = { url: "/assets/warmotech-prosystem-profilis-gelt-kood.made.work.jpg" } as const;
+const mframeProfile = { url: "/assets/warmotech-mframe-profiliai-2160x800-kood.made.work.jpg" } as const;
+const samples = { url: "/assets/warmotech-kood.made.work.jpg" } as const;
+const bracket = { url: "/assets/hero-slides/wt3_kood_made_work.jpg" } as const;
 export type WarmotechProduct = {
   slug: string; name: string; tagline: Tri; intro: Tri[]; specs: [Tri, Tri][];
   certs: Tri[]; docs: { label: Tri; url: string }[]; photos: { src: string; alt: Tri }[];

@@ -25,7 +25,7 @@ describe("language addresses", () => {
   it("indexes solutions and Finnfoam products in ET, LV, RU and EN", () => {
     for (const path of ["/lahendused/fassaadid", "/lahendused/tehnovorgud", "/lahendused/plaatvundament", "/tooted/finnfoam", "/tooted/finnfoam/l-plokk-lbs-plaatvundamendile", "/products/eps-100-silver"]) {
       expect(pageLangs(path)).toEqual(["et", "ru", "lv", "en"]);
-      expect(langHead(path, "lv").links).toContainEqual({ rel: "canonical", href: `https://estplastdemo.lovable.app/lv${path}` });
+      expect(langHead(path, "lv").links).toContainEqual({ rel: "canonical", href: `https://estplast.ee/lv${path}` });
     }
   });
 
@@ -33,7 +33,7 @@ describe("language addresses", () => {
     expect(pageLangs("/kasulikku/mis-on-eps")).toEqual(["et", "ru", "en"]);
     expect(pageLangs("/kasulikku/mis-on-finnfoam")).toEqual(["et", "ru"]);
     expect(pageLangs("/kasulikku/fassaadide-hingamise-arvutus")).toEqual(["et"]);
-    expect(langHead("/kasulikku/fassaadide-hingamise-arvutus", "ru").links).toEqual([{ rel: "canonical", href: "https://estplastdemo.lovable.app/kasulikku/fassaadide-hingamise-arvutus" }]);
+    expect(langHead("/kasulikku/fassaadide-hingamise-arvutus", "ru").links).toEqual([{ rel: "canonical", href: "https://estplast.ee/kasulikku/fassaadide-hingamise-arvutus" }]);
   });
 
   it("keeps staff tools and salesperson cards out of the language versions", () => {
@@ -43,9 +43,9 @@ describe("language addresses", () => {
   });
 
   it("lists the other-language addresses in the language sitemap", () => {
-    const xml = languageSitemap("<loc>https://estplastdemo.lovable.app/kkk</loc><loc>https://estplastdemo.lovable.app/kert</loc>");
-    expect(xml).toContain("<loc>https://estplastdemo.lovable.app/ru/kkk</loc>");
-    expect(xml).toContain("<loc>https://estplastdemo.lovable.app/en/kkk</loc>");
+    const xml = languageSitemap("<loc>https://estplast.ee/kkk</loc><loc>https://estplast.ee/kert</loc>");
+    expect(xml).toContain("<loc>https://estplast.ee/ru/kkk</loc>");
+    expect(xml).toContain("<loc>https://estplast.ee/en/kkk</loc>");
     expect(xml).not.toContain("/lv/kkk");
     expect(xml).not.toContain("/kert</loc>");
   });

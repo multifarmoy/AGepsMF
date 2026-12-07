@@ -2,13 +2,15 @@ import { createFileRoute, notFound } from "@tanstack/react-router";
 import { queryOptions, useSuspenseQuery } from "@tanstack/react-query";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero } from "@/components/PageHero";
+import { PageSectionsRenderer } from "@/components/PageSectionsRenderer";
 import { BRAND_SHARE_META } from "@/lib/share-image";
 import { useT } from "@/lib/i18n";
 import { getCmsPage } from "@/lib/cms.functions";
 import { pickCms, slugProblem } from "@/lib/cms";
+import { SITE } from "@/lib/lang-path";
 
-const SITE = "https://estplastdemo.lovable.app";
-const pageQuery = (slug: string) => queryOptions({ queryKey: ["cms-page", slug], queryFn: () => getCmsPage({ data: { slug } }), staleTime: 60_000 });
+const pageQuery = (slug: string) =>
+  queryOptions({ queryKey: ["cms-page", slug], queryFn: () => getCmsPage({ slug }), staleTime: 60_000 });
 
 /** Pages staff create in the dashboard (Töölaud → Lehed), at estplast.ee/<address>. */
 export const Route = createFileRoute("/$slug")({
@@ -47,6 +49,8 @@ function CmsPage() {
   if (!page) return null;
   const { text, lang: shown } = pickCms(page.content, lang);
   const html = page.html[shown] ?? "";
+  const sections = page.sections[shown] ?? text.sections ?? [];
+
   return (
     <SiteLayout>
       <PageHero
@@ -56,8 +60,14 @@ function CmsPage() {
         lede={text.lede || undefined}
         image={page.heroImage ? { src: page.heroImage, alt: text.title } : undefined}
       />
-      <section className="container-editorial py-14 md:py-20">
-        <article lang={shown} className="data-doc guide-article mx-auto max-w-3xl" dangerouslySetInnerHTML={{ __html: html }} />
+      <section lang={shown} className="container-editorial space-y-12 py-14 md:py-20">
+        {sections.length > 0 && <PageSectionsRenderer sections={sections} />}
+        {html && (
+          <article
+            className={`data-doc guide-article ${sections.length ? "mx-auto max-w-4xl" : "mx-auto max-w-3xl"}`}
+            dangerouslySetInnerHTML={{ __html: html }}
+          />
+        )}
       </section>
     </SiteLayout>
   );

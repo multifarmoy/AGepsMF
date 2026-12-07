@@ -1,10 +1,14 @@
 // Language in the address: Estonian pages live at the plain path, other languages under /lv, /ru and /en.
 // The router strips the prefix before matching routes and adds it back to every link, so one route file serves
 // all four languages and crawlers get each language as its own server-rendered URL.
-import { GUIDES } from "@/lib/guides.functions";
-import { isLvPath } from "@/lib/lv-paths";
+import { GUIDES } from "../content/guides-meta";
+import { isLvPath } from "./lv-paths";
 
-export const SITE = "https://estplastdemo.lovable.app";
+const envSite =
+  (typeof import.meta !== "undefined" && (import.meta as { env?: Record<string, string | undefined> }).env?.VITE_SITE_URL) ||
+  (typeof process !== "undefined" ? process.env?.VITE_SITE_URL : undefined);
+
+export const SITE = (envSite || "https://estplast.ee").replace(/\/+$/, "");
 /** Site language order everywhere (switchers, builtLangs too): ET, RU, LV, EN. */
 export const SITE_LANGS = ["et", "ru", "lv", "en"] as const;
 export type SiteLang = (typeof SITE_LANGS)[number];

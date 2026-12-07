@@ -4,18 +4,17 @@ import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero, heroButton } from "@/components/PageHero";
 import { EtOnlyNotice } from "@/components/EtOnlyNotice";
 import { FinnfoamSubnav } from "@/components/FinnfoamSections";
-import pdf from "@/assets/pir/ff-pir-paigaldusjuhend.pdf.asset.json";
-import sirge from "@/assets/pir/sirge-ja-poolsulund.jpg.asset.json";
-import redelid from "@/assets/pir/redelid.jpg.asset.json";
-import avavuuk from "@/assets/pir/avavuuk.jpg.asset.json";
-import vuugid from "@/assets/pir/vuugid.jpg.asset.json";
-import sandwichJamb from "@/assets/pir/sandwich-abilengid.jpg.asset.json";
-import oones from "@/assets/pir/oonessein-paigaldus.jpg.asset.json";
-import innerJamb from "@/assets/pir/sisekoorik-abilengid.jpg.asset.json";
-import corner from "@/assets/pir/fr-nurk.jpg.asset.json";
-import passVent from "@/assets/pir/labiviik-tuulutus.jpg.asset.json";
-import passSandwich from "@/assets/pir/labiviik-sandwich.jpg.asset.json";
-
+const pdf = { url: "/assets/pir/ff-pir-paigaldusjuhend.pdf" } as const;
+const sirge = { url: "/assets/pir/sirge-ja-poolsulund.jpg" } as const;
+const redelid = { url: "/assets/pir/redelid.jpg" } as const;
+const avavuuk = { url: "/assets/pir/avavuuk.jpg" } as const;
+const vuugid = { url: "/assets/pir/vuugid.jpg" } as const;
+const sandwichJamb = { url: "/assets/pir/sandwich-abilengid.jpg" } as const;
+const oones = { url: "/assets/pir/oonessein-paigaldus.jpg" } as const;
+const innerJamb = { url: "/assets/pir/sisekoorik-abilengid.jpg" } as const;
+const corner = { url: "/assets/pir/fr-nurk.jpg" } as const;
+const passVent = { url: "/assets/pir/labiviik-tuulutus.jpg" } as const;
+const passSandwich = { url: "/assets/pir/labiviik-sandwich.jpg" } as const;
 export const Route = createFileRoute("/tooted/finnfoam_/pir_/paigaldusjuhend")({
   head: ({ match }) => ({ meta: [
     ...seoMeta(match.context.lang, { et: ["FF-PIR betoonelementide paigaldusjuhend — Estplast", "FF-PIR plaatide paigaldus sandwich- ja õõnesseina elementidesse: lõikamine, ladustamine, vuugid, abilengid, nurgad, läbiviigud ja U-väärtused."], en: ["FF-PIR installation guide for concrete elements — Estplast", "Installing FF-PIR boards in sandwich and cavity-wall elements (in Estonian)."], ru: ["Инструкция по монтажу FF-PIR в бетонных элементах — Estplast", "Монтаж плит FF-PIR в сэндвич-элементы и элементы с полостью (на эстонском)."], lv: ["FF-PIR montāžas instrukcija betona elementiem — Estplast", "FF-PIR plātņu montāža sendvičelementos (igauņu valodā)."] }),

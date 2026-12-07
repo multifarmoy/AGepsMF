@@ -3,7 +3,7 @@ import { langPath, seoMeta, type SiteLang } from "@/lib/lang-path";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { BRAND_SHARE_META } from "@/lib/share-image";
 import { SiteLayout } from "@/components/SiteLayout";
-import boardsWide from "@/assets/eps-valge-hall-pir.jpg.asset.json";
+const boardsWide = { url: "/assets/eps-valge-hall-pir.jpg" } as const;
 import productIntros from "@/content/product-intros.json";
 import { PageHero } from "@/components/PageHero";
 import { FaqList } from "@/components/FaqList";

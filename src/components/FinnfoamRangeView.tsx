@@ -1,19 +1,25 @@
 import { Link } from "@tanstack/react-router";
+import { useQuery } from "@tanstack/react-query";
 import { SiteLayout } from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
 import { PageHero, heroButton } from "@/components/PageHero";
-import { finnfoamXps, finnfoamXpsI18n } from "@/content/finnfoam-xps";
+import { finnfoamXps as staticFinnfoamXps, finnfoamXpsI18n } from "@/content/finnfoam-xps";
 import { productIntro } from "@/content/product-extra";
 import { useT, useTr } from "@/lib/i18n";
 import { FinnfoamSubnav, XpsGuidesAndDocs } from "@/components/FinnfoamSections";
 import { FinnfoamCardActions, FinnfoamProductImage } from "@/components/FinnfoamProductCard";
 import { FINNFOAM_XPS_IMAGES } from "@/content/finnfoam-product-images";
 import { finnfoamXpsSpecs } from "@/content/finnfoam-xps-specs";
+import { productsQueryOptions, toXpsView } from "@/lib/products.pb";
 
 /** The Finnfoam XPS range; the language comes from the address (/tooted/finnfoam, /ru/tooted/finnfoam, …). */
 export function FinnfoamRangeView() {
   const tr = useTr();
   const { lang } = useT();
+  const { data: managed } = useQuery(productsQueryOptions);
+  const finnfoamXps = managed
+    ? managed.filter((p) => p.brand === "finnfoam_xps").map(toXpsView)
+    : staticFinnfoamXps.map((p) => ({ ...p, imageUrl: FINNFOAM_XPS_IMAGES[p.slug] ?? "" }));
   const loc = (slug: string, et: { edge: string; use: string }) => (lang === "et" ? et : finnfoamXpsI18n[slug]?.[lang === "fi" ? "en" : lang] ?? et);
   return <SiteLayout>
     <div className="[&_[data-hero]>.container-editorial]:py-8 desktop:[&_[data-hero]>.container-editorial]:py-5 [&_h1]:mt-3 [&_h1]:!text-3xl desktop:[&_h1]:!text-xl [&_[data-hero]_p]:mt-4 [&_[data-hero]_p]:text-sm [&_[data-hero]_.fade-up-delay-2.flex]:mt-5">
@@ -42,7 +48,7 @@ export function FinnfoamRangeView() {
     <div className="container-editorial py-8 md:py-10">
       <div className="grid items-stretch gap-4 md:grid-cols-2 xl:grid-cols-3">
         {finnfoamXps.map((p) => <article key={p.slug} className="flex h-full min-w-0 flex-col rounded-sm border-2 border-border bg-card p-3 transition-colors hover:border-accent">
-          <FinnfoamProductImage src={FINNFOAM_XPS_IMAGES[p.slug] ?? "/images/kasulikku/finnfoam-xps-plaadid.jpg"} name={p.name} />
+          <FinnfoamProductImage src={p.imageUrl || FINNFOAM_XPS_IMAGES[p.slug] || "/images/kasulikku/finnfoam-xps-plaadid.jpg"} name={p.name} />
           <p className="text-sm font-bold uppercase text-accent">{loc(p.slug, p).edge}</p>
           <h2 className="mt-1 font-display text-lg uppercase leading-tight sm:text-xl"><Link to="/tooted/finnfoam/$slug" params={{ slug: p.slug }} className="hover:underline">{p.name}</Link></h2>
           <p className="mt-2 text-sm">{loc(p.slug, p).use}</p>

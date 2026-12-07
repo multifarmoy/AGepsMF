@@ -1,0 +1,23 @@
+FROM alpine:3.21
+
+ARG PB_VERSION=0.26.2
+
+RUN apk add --no-cache ca-certificates curl unzip tzdata \
+ && ARCH=$(uname -m) \
+ && case "$ARCH" in \
+      x86_64) PB_ARCH="amd64" ;; \
+      aarch64) PB_ARCH="arm64" ;; \
+      *) echo "Unsupported arch: $ARCH" && exit 1 ;; \
+    esac \
+ && curl -fsSL "https://github.com/pocketbase/pocketbase/releases/download/v${PB_VERSION}/pocketbase_${PB_VERSION}_linux_${PB_ARCH}.zip" -o /tmp/pb.zip \
+ && unzip /tmp/pb.zip -d /pb/ \
+ && rm /tmp/pb.zip \
+ && chmod +x /pb/pocketbase
+
+COPY pocketbase/pb_migrations /pb/pb_migrations
+COPY pocketbase/pb_hooks /pb/pb_hooks
+
+EXPOSE 8090
+
+ENTRYPOINT ["/pb/pocketbase"]
+CMD ["serve", "--http=0.0.0.0:8090", "--dir=/pb/pb_data", "--migrationsDir=/pb/pb_migrations", "--hooksDir=/pb/pb_hooks"]

@@ -7,8 +7,7 @@ import { finnfoamPir, PIR_FACING } from "@/content/finnfoam-pir";
 import { finnfoamPirSpecs } from "@/content/finnfoam-pir-specs";
 import { useTr, useT } from "@/lib/i18n";
 import { PIR_SPEC_RU, PIR_UNIT_RU, pirValueRu } from "@/content/finnfoam-pir-spec-labels";
-import pirBoard from "@/assets/pir/ff-pir-plaat.jpg.asset.json";
-
+const pirBoard = { url: "/assets/pir/ff-pir-plaat.jpg" } as const;
 export const Route = createFileRoute("/tooted/finnfoam_/pir_/$id")({
   loader: ({ params }) => { const p = finnfoamPir.find((x) => x.id === params.id); if (!p) throw notFound(); return p; },
   head: ({ loaderData: p, match }) => {

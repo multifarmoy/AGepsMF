@@ -6,7 +6,9 @@ export const CMS_LANGS = ["et", "en", "ru", "lv"] as const;
 export type CmsLang = (typeof CMS_LANGS)[number];
 export const CMS_LANG_LABEL: Record<CmsLang, string> = { et: "Eesti", en: "English", ru: "Русский", lv: "Latviešu" };
 
-export type CmsText = { title: string; lede: string; description: string; body: string };
+import { hasSectionContent, pageSectionsSchema, type PageRow } from "./page-builder";
+
+export type CmsText = { title: string; lede: string; description: string; body: string; sections?: PageRow[] };
 export type CmsContent = Partial<Record<CmsLang, CmsText>> & { et: CmsText };
 
 /**
@@ -15,10 +17,10 @@ export type CmsContent = Partial<Record<CmsLang, CmsText>> & { et: CmsText };
  */
 export const RESERVED_SLUGS = new Set([
   "admin", "andmed", "api", "artis", "auth", "brand", "brand-demo", "demofable", "demoanthropicskill", "documentation",
-  "avaleht-v2", "factory", "fable", "vordlus", "finnfoam", "hinnakiri", "kalkulaator", "kasulikku", "kert", "kkk", "kontakt", "lahendused", "privaatsuspoliitika", "sertifikaadid",
+  "factory", "fable", "finnfoam", "kasulikku", "kert", "kkk", "kontakt", "lahendused", "privaatsuspoliitika", "sertifikaadid",
   "products", "resellers", "sales", "sellers", "sooja-maja-pakett", "tehas", "testhero", "tooted", "uudised",
   "uudised-kiirpost", "warmotech", "images", "assets", "media", "favicon", "robots", "sitemap", "sitemap-lehed",
-  "llms", "mcp", "est", "rus", "et", "en", "ru", "lv", "fi", "lk", "wp-content", "wp-admin", "feed",
+  "llms", "stats", "est", "rus", "et", "en", "ru", "lv", "fi", "lk", "wp-content", "wp-admin", "feed",
 ]);
 
 export const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -42,26 +44,33 @@ const text = z.object({
   lede: z.string().trim().max(600),
   description: z.string().trim().max(300),
   body: z.string().max(4_000_000),
+  sections: pageSectionsSchema.optional(),
 });
 export const cmsContentSchema = z.object({
-  et: text.extend({ title: z.string().trim().min(2).max(160), body: z.string().trim().min(1).max(4_000_000) }),
-  en: text.optional(), ru: text.optional(), lv: text.optional(),
+  et: text
+    .extend({ title: z.string().trim().min(2).max(160) })
+    .refine((t) => t.body.trim().length > 0 || hasSectionContent(t.sections), {
+      message: "Eestikeelne sisu või vähemalt üks rida on kohustuslik",
+    }),
+  en: text.optional(),
+  ru: text.optional(),
+  lv: text.optional(),
 });
 export const cmsSaveSchema = z.object({
-  id: z.string().uuid().optional(),
+  id: z.string().min(1).max(60).optional(),
   slug: z.string().refine((s) => slugProblem(s) === null, (s) => ({ message: slugProblem(s) ?? "" })),
   published: z.boolean(),
   showInFooter: z.boolean(),
   sortOrder: z.number().int().min(0).max(999),
-  heroImage: z.string().max(1_400_000).regex(/^(data:image\/(jpeg|webp|png);base64,|https:\/\/)/).nullable(),
+  heroImage: z.string().max(1_400_000).regex(/^(data:image\/(jpeg|webp|png);base64,|https?:\/\/|\/)/).nullable(),
   content: cmsContentSchema,
 });
 export type CmsSave = z.infer<typeof cmsSaveSchema>;
 
-/** A language counts as translated when it has its own title and body. */
+/** A language counts as translated when it has a title and either Markdown body or row-layout sections. */
 export function hasLang(c: CmsContent, l: CmsLang) {
   const t = c[l];
-  return !!t && t.title.trim() !== "" && t.body.trim() !== "";
+  return !!t && t.title.trim() !== "" && (t.body.trim() !== "" || hasSectionContent(t.sections));
 }
 
 /** Text for the visitor's language, falling back to English (for Latvian) and then Estonian. */

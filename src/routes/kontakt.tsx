@@ -6,7 +6,6 @@ import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero } from "@/components/PageHero";
 import { pickLang, useT } from "@/lib/i18n";
 import { FactoryMap } from "@/components/FactoryMap";
-import { useServerFn } from "@tanstack/react-start";
 import { submitContactEnquiry } from "@/lib/contact.functions";
 import { contactPageCopy } from "@/content/contact-page";
 import { LinkedInIcon } from "@/components/LinkedInIcon";
@@ -32,7 +31,6 @@ function KontaktPage() {
   const c = pickLang(contactPageCopy, lang, dictLang);
   const { kellele } = Route.useSearch();
   const to = kellele ? `${fullName(teamCards[kellele])}: ` : "";
-  const submit = useServerFn(submitContactEnquiry);
   const id = useRef<string | null>(null);
   const [form, setForm] = useState({ name: "", email: "", phone: "", message: to, website: "" });
   const [busy, setBusy] = useState(false);
@@ -93,7 +91,7 @@ function KontaktPage() {
                   setError("");
                   id.current ??= crypto.randomUUID();
                   try {
-                    const result = await submit({ data: { id: id.current, ...form } });
+                    const result = await submitContactEnquiry({ id: id.current, ...form });
                     setSaved(result.id);
                   } catch {
                     setError(c.error);

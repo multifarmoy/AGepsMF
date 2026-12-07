@@ -13,8 +13,7 @@ import { LinkedInIcon } from "@/components/LinkedInIcon";
 import { LINKEDIN_COMPANY_URL } from "@/content/linkedin-posts";
 import type { Lang } from "@/content/content";
 import { factoryNav } from "@/content/factory";
-import estplastLogo from "@/assets/estplast-logo-fullwidth.png.asset.json";
-
+const estplastLogo = { url: "/assets/estplast-logo-fullwidth.png" } as const;
 function LangToggle() {
   const { lang, setLang } = useT();
   const langs: Lang[] = ["et", "ru", "lv", "en"];
@@ -107,39 +106,6 @@ function HomeLink() {
 const PRODUCTS_MENU_LINKS = ["/products", "/tooted/finnfoam", "/warmotech"] as const;
 
 const ABOUT_MENU_LINKS = ["/factory", "/sellers"] as const;
-
-// Main-menu "Tööriistad" dropdown: comparison, envelope calculator, Warmotech project optimator (quick version stays on /warmotech).
-const TOOLS_MENU_LINKS = ["/vordlus", "/kalkulaator", "/warmotech/optimaator"] as const;
-const TOOLS_MENU_HASHES = [undefined, undefined, undefined] as const;
-type MenuItems = { label: string; items: { label: string; desc: string }[] };
-const toolsNav: Record<"et" | "en" | "ru" | "lv", MenuItems> = {
-  et: { label: "Tööriistad", items: [
-    { label: "Võrdlus", desc: "Võrdle EPS plaate ja soojuskadu" },
-    { label: "Kalkulaator", desc: "Maja soojustuse hinnang" },
-    { label: "Optimaator", desc: "Warmotechi profiilid ja kinnitused" },
-  ] },
-  en: { label: "Tools", items: [
-    { label: "Comparison", desc: "Compare EPS boards and heat loss" },
-    { label: "Calculator", desc: "House insulation estimate" },
-    { label: "Optimator", desc: "Warmotech profiles and fixings" },
-  ] },
-  ru: { label: "Инструменты", items: [
-    { label: "Сравнение", desc: "Сравните плиты EPS и теплопотери" },
-    { label: "Калькулятор", desc: "Оценка утепления дома" },
-    { label: "Оптиматор", desc: "Профили и крепёж Warmotech" },
-  ] },
-  lv: { label: "Rīki", items: [
-    { label: "Salīdzinājums", desc: "Salīdziniet EPS plātnes un siltuma zudumus" },
-    { label: "Kalkulators", desc: "Mājas siltināšanas aprēķins" },
-    { label: "Optimators", desc: "Warmotech profili un stiprinājumi" },
-  ] },
-};
-
-function ToolsMenu() {
-  const { lang: visitor, dictLang } = useT();
-  const m = pickLang(toolsNav, visitor, dictLang);
-  return <NavDropdown label={m.label} links={TOOLS_MENU_LINKS} hashes={TOOLS_MENU_HASHES} items={m.items} />;
-}
 
 function ProductsMenu() {
   const { t } = useT();
@@ -325,19 +291,6 @@ function HamburgerMenu() {
               </li>
             ))}
           </ul>
-          <div className="border-t border-border px-4 pb-1 pt-3 text-xs font-bold uppercase tracking-widest text-muted-foreground">
-            {pickLang(toolsNav, visitor, lang).label}
-          </div>
-          <ul className="pb-2">
-            {pickLang(toolsNav, visitor, lang).items.map((item, i) => (
-              <li key={item.label}>
-                <Link to={TOOLS_MENU_LINKS[i]} hash={TOOLS_MENU_HASHES[i]} onClick={() => setOpen(false)} className="block px-4 py-2 hover:bg-muted">
-                  <span className="block font-display text-base uppercase leading-tight">{item.label}</span>
-                  <span className="mt-0.5 block text-xs text-muted-foreground">{item.desc}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
           <div className="border-t border-border px-4 pb-1 pt-3 text-xs font-bold uppercase tracking-widest text-muted-foreground">{resources.label}</div>
           <ul className="pb-2">{resources.items.map((item, i) => <li key={item.label}><Link to={resources.links[i]} onClick={() => setOpen(false)} className="block px-4 py-2 text-sm font-semibold hover:bg-muted">{item.label}</Link></li>)}</ul>
           <ul className="border-t border-border py-2">
@@ -376,7 +329,6 @@ function Header() {
           {HEADER_TRIAL_ENABLED ? <>
             <ProductsMenu />
             <Link to="/lahendused" className={linkCls}>{tr({ et: "Lahendused", en: "Solutions", ru: "Решения", lv: "Risinājumi" })}</Link>
-            <ToolsMenu />
             <Link to="/resellers" className={linkCls}>{t.nav.resellers}</Link>
             <TrialResourcesMenu />
             <TrialCompanyMenu />
@@ -385,7 +337,6 @@ function Header() {
           <Link to="/" className={`hidden 2xl:inline ${linkCls}`}>{t.nav.home}</Link>
           <ProductsMenu />
           <Link to="/lahendused" className={linkCls}>{tr({ et: "Lahendused", en: "Solutions", ru: "Решения", lv: "Risinājumi" })}</Link>
-          <ToolsMenu />
           <TrialResourcesMenu />
           <Link to="/uudised" className={linkCls}>{t.nav.news}</Link>
           <Link to="/sellers" className={linkCls}>{t.nav.sellers}</Link>

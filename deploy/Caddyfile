@@ -1,0 +1,92 @@
+{
+	email {$ACME_EMAIL}
+}
+
+(security_headers) {
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "geolocation=(), microphone=(), camera=()"
+		-Server
+	}
+}
+
+www.estplast.ee {
+	redir https://estplast.ee{uri} permanent
+}
+
+estplast.ee {
+	import security_headers
+	encode zstd gzip
+
+	# Never expose React staff UI or PocketBase native /_/ UI on the public visitor host
+	@blocked path /admin /admin/* /auth /auth/* /_ /_/*
+	respond @blocked 404
+
+	# PocketBase public API, uploaded files, and dynamic CMS sitemap
+	handle /api/* {
+		reverse_proxy pocketbase:8090
+	}
+	handle /sitemap-lehed.xml {
+		reverse_proxy pocketbase:8090
+	}
+
+	# First-party Plausible Analytics proxy (cookie-free, no ad-blocker friction)
+	handle /stats/js/script.js {
+		rewrite * /js/script.js
+		reverse_proxy plausible:8000
+	}
+	handle /stats/api/event {
+		rewrite * /api/event
+		reverse_proxy plausible:8000
+	}
+
+	# Display Markdown guides and certificates inline in browser instead of downloading
+	@md path *.md /sertifikaadid/md/*
+	header @md Content-Type "text/markdown; charset=utf-8"
+
+	# Long-lived cache for Vite hashed assets and vendored static binaries
+	@assets path /assets/*
+	header @assets Cache-Control "public, max-age=31536000, immutable"
+
+	# Static React SPA served directly from /srv/www (zero Node.js runtime)
+	root * /srv/www
+	try_files {path} {path}/ /index.html
+	file_server
+}
+
+admin.estplast.ee {
+	import security_headers
+	encode zstd gzip
+	header X-Robots-Tag "noindex, nofollow"
+
+	# Salespeople only use the React admin dashboard — keep PocketBase native /_/ locked off the internet
+	handle /_/* {
+		respond 404
+	}
+
+	@root path /
+	redir @root /admin 302
+
+	handle /api/* {
+		reverse_proxy pocketbase:8090
+	}
+
+	@allowed path /admin /admin/* /auth /auth/* /assets/* /favicon.png /finnfoam-favicon.png /apple-touch-icon.png /images/* /kasulikku/* /data/*
+	handle @allowed {
+		root * /srv/www
+		try_files {path} /index.html
+		file_server
+	}
+
+	handle {
+		redir https://estplast.ee{uri} 302
+	}
+}
+
+stats.estplast.ee {
+	import security_headers
+	header X-Robots-Tag "noindex, nofollow"
+	reverse_proxy plausible:8000
+}

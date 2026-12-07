@@ -6,7 +6,7 @@ import { finnfoamXpsSpecs } from "@/content/finnfoam-xps-specs";
 describe("Russian pages for search engines and AI assistants", () => {
   it("points the Russian FAQ copy at its own Russian page", () => {
     expect(faqPagePath("ru")).toBe("/ru/kkk");
-    expect(faqMarkdown(localizedFaq("ru"), "ru")).toContain("https://estplastdemo.lovable.app/ru/kkk");
+    expect(faqMarkdown(localizedFaq("ru"), "ru")).toContain("https://estplast.ee/ru/kkk");
   });
 
   it("keeps Finnfoam FI values exactly as the maker publishes them, with a declaration per class", () => {

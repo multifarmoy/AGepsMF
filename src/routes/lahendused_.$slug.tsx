@@ -8,7 +8,7 @@ import { SOLUTION_PHOTOS } from "@/content/solution-photos";
 import { useT, useTr } from "@/lib/i18n";
 import { seoMeta } from "@/lib/lang-path";
 import { BRAND_SHARE_META } from "@/lib/share-image";
-import { ArrowUpRight, Calculator, Scale } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 export const Route = createFileRoute("/lahendused_/$slug")({
   loader: ({ params }) => { const s = getSolution(params.slug); if (!s) throw notFound(); return { slug: s.slug }; },
@@ -57,8 +57,7 @@ function SolutionPage() {
           <ul className="mt-4 grid gap-2">{products.map((p) => <li key={p.slug}><Link to="/products/$slug" params={{ slug: p.slug }} className="flex items-center justify-between gap-3 rounded-sm border-2 border-border p-3 hover:border-accent"><span className="min-w-0"><b className="block">{p.name}</b><span className="text-sm text-muted-foreground">λD ≤ {p.lambda} · ≥ {p.compression} kPa · {p.dimensions} mm</span></span><ArrowUpRight size={18} className="shrink-0" aria-hidden /></Link></li>)}</ul></div>}
         {s.partner && <Link to={s.partner.to} className="flex items-center justify-between gap-3 rounded-sm border-2 border-border p-3 font-bold hover:border-accent">{tr(s.partner.label)}<ArrowUpRight size={18} aria-hidden /></Link>}
         <div className="grid gap-2">
-          <Link to="/kalkulaator" search={{ material: undefined }} className="inline-flex min-h-11 items-center gap-2 rounded-sm bg-band px-4 py-2 font-bold text-band-foreground"><Calculator size={18} aria-hidden />{tr({ et: "Arvuta kogused", en: "Calculate quantities", ru: "Рассчитать количество", lv: "Aprēķināt daudzumu" })}</Link>
-          {products[0] && <Link to="/vordlus" search={{ p: products[0].slug }} className="inline-flex min-h-11 items-center gap-2 rounded-sm border-2 border-border px-4 py-2 font-bold hover:border-accent"><Scale size={18} aria-hidden />{tr({ et: "Võrdle plaate", en: "Compare boards", ru: "Сравнить плиты", lv: "Salīdzināt plātnes" })}</Link>}
+          <Link to="/kontakt" className="inline-flex min-h-11 items-center gap-2 rounded-sm bg-band px-4 py-2 font-bold text-band-foreground">{tr({ et: "Küsi pakkumist", en: "Request a quote", ru: "Запросить предложение", lv: "Pieprasīt piedāvājumu" })}<ArrowUpRight size={18} aria-hidden /></Link>
           <Link to="/kasulikku" hash="juhendmaterjalid" className="inline-flex min-h-11 items-center gap-2 rounded-sm border-2 border-border px-4 py-2 font-bold hover:border-accent">{tr({ et: "Paigaldusjuhendid", en: "Installation guides", ru: "Инструкции по монтажу", lv: "Montāžas instrukcijas" })}</Link>
         </div>
       </aside>

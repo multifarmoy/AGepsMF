@@ -3,6 +3,6 @@ Allow: /
 Disallow: /admin
 Disallow: /brand
 
-Sitemap: https://estplastdemo.lovable.app/sitemap.xml
-Sitemap: https://estplastdemo.lovable.app/sitemap.languages.xml
-Sitemap: https://estplastdemo.lovable.app/sitemap-lehed.xml
+Sitemap: https://estplast.ee/sitemap.xml
+Sitemap: https://estplast.ee/sitemap.languages.xml
+Sitemap: https://estplast.ee/sitemap-lehed.xml

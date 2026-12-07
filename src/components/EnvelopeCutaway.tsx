@@ -63,7 +63,7 @@ export function EnvelopeCutaway({ initial = "facade", compact = false }: { initi
         </li>)}</ol>
         <p className="mt-3 text-xs text-muted-foreground">{tr(L("Kihipaksused on näitlikud; tegelik lahendus sõltub projektist.", "Layer thicknesses are illustrative; the actual build-up depends on the design.", "Толщины слоёв условные; реальное решение зависит от проекта.", "Slāņu biezumi ir ilustratīvi; faktiskais risinājums atkarīgs no projekta."))}</p>
         <div className={`${compact ? "mt-4 gap-2 text-sm" : "mt-5 gap-3"} flex flex-wrap`}>
-          <Link to="/kalkulaator/hoone" search={{ material: a.material }} className={`inline-flex items-center gap-2 rounded-sm bg-band font-bold text-band-foreground ${compact ? "px-3 py-2" : "px-4 py-2.5"}`}>{tr(L("Arvuta kogused materjalide nimekirja", "Calculate quantities into the materials list", "Рассчитать количество в список материалов", "Aprēķināt daudzumu materiālu sarakstā"))}<ArrowRight size={16} aria-hidden /></Link>
+          <Link to="/kontakt" className={`inline-flex items-center gap-2 rounded-sm bg-band font-bold text-band-foreground ${compact ? "px-3 py-2" : "px-4 py-2.5"}`}>{tr(L("Küsi pakkumist", "Request a quote", "Запросить предложение", "Pieprasīt piedāvājumu"))}<ArrowRight size={16} aria-hidden /></Link>
           <Link to="/lahendused/$slug" params={{ slug: a.slug }} className="inline-flex items-center gap-1 px-1 py-2.5 font-bold underline">{tr(L("Vaata lahendust", "View solution", "Смотреть решение", "Skatīt risinājumu"))}</Link>
         </div>
       </div>

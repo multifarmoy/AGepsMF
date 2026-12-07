@@ -46,7 +46,7 @@ export type TeamCard = {
 /** Site address in the card's language, so a visitor who reads the card in Russian lands on Russian pages. */
 export const cardHref = (lang: CardLang, path: string) => langPath(lang, path);
 
-export const SITE_URL = "https://estplastdemo.lovable.app";
+export const SITE_URL = "https://estplast.ee";
 export const SITE_LANGS: CardLang[] = ["et", "en", "ru"];
 /** Side-menu targets, in the order of CardText.nav. */
 export const CARD_NAV = ["/", "/products", "/kasulikku", "/uudised", "/sellers", "/resellers", "/kontakt"] as const;

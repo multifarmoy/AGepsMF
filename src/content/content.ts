@@ -1,5 +1,4 @@
-import eps100SilverPack from "@/assets/products/estplast-eps-100-silver-pack.jpg.asset.json";
-
+const eps100SilverPack = { url: "/assets/products/estplast-eps-100-silver-pack.jpg" } as const;
 export type Lang = "et" | "en" | "ru" | "fi" | "lv";
 export type BuiltLang = "et" | "en" | "ru";
 

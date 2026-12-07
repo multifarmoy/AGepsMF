@@ -1,0 +1,111 @@
+# Zone.ee VPS stack — Podman Compose (also compatible with Docker Compose v2)
+# Services:
+#   - caddy: serves static React dist/ directly + auto-TLS + reverse proxy
+#   - pocketbase: sole backend for auth, SQLite database & file storage
+#   - plausible + postgres + clickhouse: cookie-free self-hosted analytics
+#
+# Run with Podman:  podman compose --env-file deploy/.env -f deploy/compose.yml up -d --build
+# Run with Docker:  docker compose --env-file deploy/.env -f deploy/compose.yml up -d --build
+
+services:
+  caddy:
+    image: docker.io/library/caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      ACME_EMAIL: ${ACME_EMAIL:-estplast@estplast.ee}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro,Z
+      - ./www:/srv/www:ro,Z
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - pocketbase
+      - plausible
+    networks:
+      - estplast_net
+
+  pocketbase:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.pocketbase
+    restart: unless-stopped
+    # Bound to localhost ONLY so PocketBase's native /_/ admin UI is never exposed publicly;
+    # use `ssh -L 8090:127.0.0.1:8090 user@vps` if superuser maintenance is ever needed.
+    ports:
+      - "127.0.0.1:8090:8090"
+    environment:
+      SITE_URL: ${SITE_URL:-https://estplast.ee}
+      NOTIFY_SALES_EMAIL: ${NOTIFY_SALES_EMAIL:-}
+      TZ: Europe/Tallinn
+    volumes:
+      - pb_data:/pb/pb_data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8090/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    networks:
+      - estplast_net
+
+  plausible_db:
+    image: docker.io/library/postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${PLAUSIBLE_DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${PLAUSIBLE_DB_PASSWORD:?Set PLAUSIBLE_DB_PASSWORD in deploy/.env}
+      POSTGRES_DB: plausible_db
+    volumes:
+      - plausible_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PLAUSIBLE_DB_USER:-postgres}"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    networks:
+      - estplast_net
+
+  plausible_events_db:
+    image: docker.io/clickhouse/clickhouse-server:24.3-alpine
+    restart: unless-stopped
+    ulimits:
+      nofile:
+        soft: 262144
+        hard: 262144
+    volumes:
+      - plausible_ch_data:/var/lib/clickhouse
+      - ./clickhouse/clickhouse-config.xml:/etc/clickhouse-server/config.d/estplast.xml:ro,Z
+      - ./clickhouse/clickhouse-user-config.xml:/etc/clickhouse-server/users.d/estplast.xml:ro,Z
+    networks:
+      - estplast_net
+
+  plausible:
+    image: ghcr.io/plausible/community-edition:v2.1.4
+    restart: unless-stopped
+    command: sh -c "sleep 5 && /entrypoint.sh db createdb && /entrypoint.sh db migrate && /entrypoint.sh run"
+    depends_on:
+      - plausible_db
+      - plausible_events_db
+    environment:
+      BASE_URL: ${PLAUSIBLE_BASE_URL:-https://stats.estplast.ee}
+      SECRET_KEY_BASE: ${PLAUSIBLE_SECRET_KEY_BASE:?Generate with openssl rand -base64 48}
+      DATABASE_URL: postgres://${PLAUSIBLE_DB_USER:-postgres}:${PLAUSIBLE_DB_PASSWORD}@plausible_db:5432/plausible_db
+      CLICKHOUSE_DATABASE_URL: http://plausible_events_db:8123/plausible_events_db
+      DISABLE_REGISTRATION: "invite_only"
+      TOTP_VAULT_KEY: ${PLAUSIBLE_TOTP_VAULT_KEY:?Generate with openssl rand -base64 32}
+    networks:
+      - estplast_net
+
+volumes:
+  caddy_data:
+  caddy_config:
+  pb_data:
+  plausible_pg_data:
+  plausible_ch_data:
+
+networks:
+  estplast_net:
+    driver: bridge

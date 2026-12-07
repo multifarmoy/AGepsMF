@@ -11,7 +11,7 @@ describe("LinkedIn posts in news", () => {
   it("every post links back to its LinkedIn original and uses local or hosted asset images", () => {
     for (const p of linkedinPosts) {
       expect(p.linkedin).toMatch(/^https:\/\/www\.linkedin\.com\/posts\/estplasttootmine_/);
-      if (p.image) expect(p.image).toMatch(/^\/(?:images\/uudised\/|__l5e\/assets-v1\/)/);
+      if (p.image) expect(p.image).toMatch(/^\/(?:images\/uudised\/|assets\/)/);
     }
   });
 });

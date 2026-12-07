@@ -38,7 +38,7 @@ EPS-i jaoks valmistatakse paisuvad graanulid, mis sisaldavad paisutusainet, tava
 Stüreeni valem on **C₈H₈**, struktuurivalem **C₆H₅–CH=CH₂**. Polüstüreeni korduv üksus on **[–CH₂–CH(C₆H₅)–]ₙ**. Täht *n* tähistab korduvate üksuste arvu ahelas.
 
 <figure>
-<img src="/__l5e/assets-v1/95bf75f6-55cb-4ea0-98c4-38aa0520e8e4/polystyrene-molecule.png" alt="Polüstüreeni korduv üksus: süsinikahel ja fenüülrühm" width="262" height="381" loading="lazy" />
+<img src="/assets/polystyrene-molecule.png" alt="Polüstüreeni korduv üksus: süsinikahel ja fenüülrühm" width="262" height="381" loading="lazy" />
 <figcaption>Polüstüreeni molekuliahela korduv üksus. Ahela küljes olevad fenüülrühmad piiravad selle liikumist.</figcaption>
 </figure>
 

@@ -5,13 +5,12 @@ import { useT, useTr } from "@/lib/i18n";
 import { products } from "@/content/content";
 import { HeroSlideshow, loadHero } from "@/components/HeroSlideshow";
 import { WarmotechLogo } from "@/components/WarmotechLogo";
-import estplastLogo from "@/assets/estplast-logo-fullwidth.png.asset.json";
+const estplastLogo = { url: "/assets/estplast-logo-fullwidth.png" } as const;
 import { finnfoamXps } from "@/content/finnfoam-xps";
 import { finnfoamPir } from "@/content/finnfoam-pir";
 import { FINNFOAM_XPS_IMAGES, FINNFOAM_PIR_IMAGES } from "@/content/finnfoam-product-images";
 import { warmotechProducts } from "@/content/warmotech-products";
-import finnfoamLogo from "@/assets/finnfoam-logo.png.asset.json";
-
+const finnfoamLogo = { url: "/assets/finnfoam-logo.png" } as const;
 const HOME_CONTENT_UPDATED = "2026-11-27";
 
 export const Route = createFileRoute("/")({
@@ -22,14 +21,14 @@ export const Route = createFileRoute("/")({
         ...seoMeta(match.context.lang, { et: ["Estplast — EPS-soojustus & Warmotech termoprofiilid", "Eesti EPS-soojustusplaatide tootja Maardus. Lahendused karkassile, fassaadile, katusele, põrandale ja vundamendile."], en: ["Estplast — EPS insulation & Warmotech window profiles", "Estonian maker of EPS insulation boards in Maardu. Solutions for timber frames, facades, roofs, floors and foundations."], ru: ["Estplast — утеплитель EPS и термопрофили Warmotech", "Эстонский производитель теплоизоляционных плит EPS в Маарду. Решения для каркаса, фасада, кровли, пола и фундамента."], lv: ["Estplast — EPS siltumizolācija un Warmotech logu profili", "Igaunijas EPS siltumizolācijas plākšņu ražotājs Mārdu. Risinājumi karkasam, fasādei, jumtam, grīdai un pamatiem."] }),
         { property: "og:type", content: "website" },
         { name: "twitter:card", content: "summary_large_image" },
-        { property: "og:image", content: "https://estplastdemo.lovable.app/og-estplast-ladu.jpg" },
+        { property: "og:image", content: "https://estplast.ee/og-estplast-ladu.jpg" },
         { property: "og:image:width", content: "1200" },
         { property: "og:image:height", content: "630" },
-        { name: "twitter:image", content: "https://estplastdemo.lovable.app/og-estplast-ladu.jpg" },
+        { name: "twitter:image", content: "https://estplast.ee/og-estplast-ladu.jpg" },
         { property: "og:updated_time", content: HOME_CONTENT_UPDATED },
       ],
       scripts: [
-        { type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "Estplast Tootmine OÜ", legalName: "Estplast Tootmine OÜ", url: "https://estplastdemo.lovable.app/", logo: "https://estplastdemo.lovable.app/apple-touch-icon.png", image: "https://estplastdemo.lovable.app/og-estplast-ladu.jpg", vatID: "EE100795914", identifier: { "@type": "PropertyValue", propertyID: "Äriregistri kood", value: "10907114" }, address: { "@type": "PostalAddress", streetAddress: "Tiigi tn 1", addressLocality: "Maardu", postalCode: "74117", addressCountry: "EE" }, parentOrganization: { "@type": "Organization", name: "Finnfoam Oy", url: "https://finnfoam.fi/", address: { "@type": "PostalAddress", addressLocality: "Salo", addressCountry: "FI" } } }) },
+        { type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "Organization", name: "Estplast Tootmine OÜ", legalName: "Estplast Tootmine OÜ", url: "https://estplast.ee/", logo: "https://estplast.ee/apple-touch-icon.png", image: "https://estplast.ee/og-estplast-ladu.jpg", vatID: "EE100795914", identifier: { "@type": "PropertyValue", propertyID: "Äriregistri kood", value: "10907114" }, address: { "@type": "PostalAddress", streetAddress: "Tiigi tn 1", addressLocality: "Maardu", postalCode: "74117", addressCountry: "EE" }, parentOrganization: { "@type": "Organization", name: "Finnfoam Oy", url: "https://finnfoam.fi/", address: { "@type": "PostalAddress", addressLocality: "Salo", addressCountry: "FI" } } }) },
         { type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "WebPage", name: "Estplast", url: `${SITE}${langPath(lang, "/")}`, inLanguage: lang, dateModified: HOME_CONTENT_UPDATED, about: { "@type": "Organization", name: "Estplast Tootmine OÜ" } }) },
       ],
     };

@@ -4,15 +4,14 @@ import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero, heroButton } from "@/components/PageHero";
 import { EtOnlyNotice } from "@/components/EtOnlyNotice";
 import { FinnfoamSubnav } from "@/components/FinnfoamSections";
-import objektil from "@/assets/vundamendivormid/eko-vorm-objektil.png.asset.json";
-import kokkupanek from "@/assets/vundamendivormid/eko-vorm-kokkupanek.png.asset.json";
-import vorm70 from "@/assets/vundamendivormid/vundamendivorm-70mm.png.asset.json";
-import eko3d from "@/assets/vundamendivormid/eko-vorm-3d.jpg.asset.json";
-import valuvormid from "@/assets/vundamendivormid/valuvormid.jpg.asset.json";
-import postivorm from "@/assets/vundamendivormid/postivorm.png.asset.json";
-import post1000wide from "@/assets/vundamendivormid/postivorm-1000-vaiapead.jpg.asset.json";
-import post1000 from "@/assets/vundamendivormid/postivorm-1000.jpg.asset.json";
-
+const objektil = { url: "/assets/vundamendivormid/eko-vorm-objektil.png" } as const;
+const kokkupanek = { url: "/assets/vundamendivormid/eko-vorm-kokkupanek.png" } as const;
+const vorm70 = { url: "/assets/vundamendivormid/vundamendivorm-70mm.png" } as const;
+const eko3d = { url: "/assets/vundamendivormid/eko-vorm-3d.jpg" } as const;
+const valuvormid = { url: "/assets/vundamendivormid/valuvormid.jpg" } as const;
+const postivorm = { url: "/assets/vundamendivormid/postivorm.png" } as const;
+const post1000wide = { url: "/assets/vundamendivormid/postivorm-1000-vaiapead.jpg" } as const;
+const post1000 = { url: "/assets/vundamendivormid/postivorm-1000.jpg" } as const;
 export const Route = createFileRoute("/tooted/finnfoam_/vundamendivormid")({
   head: ({ match }) => ({ meta: [
     ...seoMeta(match.context.lang, { et: ["Finnfoam vundamendi- ja postivormid — Estplast", "Finnfoami XPS-st EKO vundamendivorm, vundamendivorm 460×580 mm ja postivormid 500×500 ning 1000×1000 mm: paigaldusjuhend, toestus ja betoonivalu."], en: ["Finnfoam foundation and pillar forms — Estplast", "Finnfoam XPS foundation and pillar forms with installation steps (Estonian)."], ru: ["Фундаментные и столбчатые формы Finnfoam — Estplast", "Формы Finnfoam из XPS для фундамента и столбов, инструкция (на эстонском)."], lv: ["Finnfoam pamatu un stabu veidnes — Estplast", "Finnfoam XPS pamatu un stabu veidnes ar montāžas instrukciju (igauņu valodā)."] }),

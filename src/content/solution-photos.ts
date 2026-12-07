@@ -1,12 +1,11 @@
-import facade from "@/assets/solutions/facade_thick_silver_eps.jpg.asset.json";
-import roof from "@/assets/solutions/roof_between_rafters_silver_eps.jpg.asset.json";
-import floor from "@/assets/solutions/floor_silver_eps.jpg.asset.json";
-import slab from "@/assets/solutions/slab_foundation_silver_eps.jpg.asset.json";
-import frame from "@/assets/solutions/timber_frame_silver_eps.jpg.asset.json";
-import pipe from "@/assets/solutions/utility_pipe_eps.jpg.asset.json";
-import plinth from "@/assets/solutions/plinth_shiplap_perimeeter_eps.jpg.asset.json";
-import pipeSection from "@/assets/tehnovorgud-loige.png.asset.json";
-
+const facade = { url: "/assets/solutions/facade_thick_silver_eps.jpg" } as const;
+const roof = { url: "/assets/solutions/roof_between_rafters_silver_eps.jpg" } as const;
+const floor = { url: "/assets/solutions/floor_silver_eps.jpg" } as const;
+const slab = { url: "/assets/solutions/slab_foundation_silver_eps.jpg" } as const;
+const frame = { url: "/assets/solutions/timber_frame_silver_eps.jpg" } as const;
+const pipe = { url: "/assets/solutions/utility_pipe_eps.jpg" } as const;
+const plinth = { url: "/assets/solutions/plinth_shiplap_perimeeter_eps.jpg" } as const;
+const pipeSection = { url: "/assets/tehnovorgud-loige.png" } as const;
 type L4 = { et: string; en: string; ru: string; lv: string };
 export type SolutionPhoto = { src: string; alt: L4 };
 

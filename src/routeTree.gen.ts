@@ -14,7 +14,6 @@ import { Route as SlugRouteImport } from './routes/$slug'
 import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as ArtisRouteImport } from './routes/artis'
 import { Route as AuthRouteImport } from './routes/auth'
-import { Route as AvalehtV2RouteImport } from './routes/avaleht-v2'
 import { Route as BrandRouteImport } from './routes/brand'
 import { Route as BrandDemoRouteImport } from './routes/brand-demo'
 import { Route as DemoAnthropicSkillRouteImport } from './routes/demoAnthropicSkill'
@@ -22,34 +21,23 @@ import { Route as DemoFableRouteImport } from './routes/demoFable'
 import { Route as DocumentationRouteImport } from './routes/documentation'
 import { Route as FactoryRouteImport } from './routes/factory'
 import { Route as FinnfoamRouteImport } from './routes/finnfoam'
-import { Route as KalkulaatorRouteImport } from './routes/kalkulaator'
 import { Route as KasulikkuRouteImport } from './routes/kasulikku'
 import { Route as KertRouteImport } from './routes/kert'
 import { Route as KkkRouteImport } from './routes/kkk'
-import { Route as KkkDotenDotmdRouteImport } from './routes/kkk[.]en[.]md'
-import { Route as KkkDotmdRouteImport } from './routes/kkk[.]md'
-import { Route as KkkDotruDotmdRouteImport } from './routes/kkk[.]ru[.]md'
 import { Route as KontaktRouteImport } from './routes/kontakt'
 import { Route as LahendusedRouteImport } from './routes/lahendused'
-import { Route as McpRouteImport } from './routes/mcp'
 import { Route as PrivaatsuspoliitikaRouteImport } from './routes/privaatsuspoliitika'
 import { Route as ProductsRouteImport } from './routes/products'
 import { Route as ResellersRouteImport } from './routes/resellers'
 import { Route as SellersRouteImport } from './routes/sellers'
 import { Route as SertifikaadidRouteImport } from './routes/sertifikaadid'
-import { Route as SertifikaadidDotmdRouteImport } from './routes/sertifikaadid[.]md'
-import { Route as SitemapLehedDotxmlRouteImport } from './routes/sitemap-lehed[.]xml'
-import { Route as SitemapDotlanguagesDotxmlRouteImport } from './routes/sitemap[.]languages[.]xml'
 import { Route as SoojaMajaPakettRouteImport } from './routes/sooja-maja-pakett'
 import { Route as TehasRouteImport } from './routes/tehas'
 import { Route as TestheroRouteImport } from './routes/testhero'
 import { Route as UudisedRouteImport } from './routes/uudised'
-import { Route as VordlusRouteImport } from './routes/vordlus'
 import { Route as WarmotechRouteImport } from './routes/warmotech'
-import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
 import { Route as AuthenticatedAdminRouteImport } from './routes/_authenticated/admin'
 import { Route as AuthenticatedFableRouteImport } from './routes/_authenticated/fable'
-import { Route as AuthenticatedHinnakiriRouteImport } from './routes/_authenticated/hinnakiri'
 import { Route as AuthenticatedSalesRouteImport } from './routes/_authenticated/sales'
 import { Route as AuthenticatedUudisedKiirpostRouteImport } from './routes/_authenticated/uudised-kiirpost'
 import { Route as AndmedBrandRouteImport } from './routes/andmed.$brand'
@@ -58,8 +46,6 @@ import { Route as DemoFableDokumendidRouteImport } from './routes/demoFable.doku
 import { Route as DemoFableKontaktRouteImport } from './routes/demoFable.kontakt'
 import { Route as DemoFableLahendusedRouteImport } from './routes/demoFable.lahendused'
 import { Route as DemoFableTootedRouteImport } from './routes/demoFable.tooted'
-import { Route as KalkulaatorHooneRouteImport } from './routes/kalkulaator_.hoone'
-import { Route as KalkulaatorHooneV2RouteImport } from './routes/kalkulaator_.hoone-v2'
 import { Route as KasulikkuSlugRouteImport } from './routes/kasulikku_.$slug'
 import { Route as LahendusedSlugRouteImport } from './routes/lahendused_.$slug'
 import { Route as ProductsSlugRouteImport } from './routes/products_.$slug'
@@ -68,9 +54,9 @@ import { Route as TootedFinnfoamRouteImport } from './routes/tooted.finnfoam'
 import { Route as TootedWarmotechAkendeleRouteImport } from './routes/tooted.warmotech-akendele'
 import { Route as UudisedSlugRouteImport } from './routes/uudised_.$slug'
 import { Route as WarmotechSlugRouteImport } from './routes/warmotech_.$slug'
-import { Route as WarmotechOptimaatorRouteImport } from './routes/warmotech_.optimaator'
 import { Route as AuthenticatedAdminIndexRouteImport } from './routes/_authenticated/admin.index'
 import { Route as AuthenticatedAdminAnalyticsRouteImport } from './routes/_authenticated/admin.analytics'
+import { Route as AuthenticatedAdminBrandPassportRouteImport } from './routes/_authenticated/admin.brand-passport'
 import { Route as AuthenticatedAdminHeroRouteImport } from './routes/_authenticated/admin.hero'
 import { Route as AuthenticatedAdminInventuurRouteImport } from './routes/_authenticated/admin.inventuur'
 import { Route as AuthenticatedAdminLehedRouteImport } from './routes/_authenticated/admin.lehed'
@@ -84,9 +70,6 @@ import { Route as AuthenticatedFableDokumendidRouteImport } from './routes/_auth
 import { Route as AuthenticatedFableKontaktRouteImport } from './routes/_authenticated/fable.kontakt'
 import { Route as AuthenticatedFableLahendusedRouteImport } from './routes/_authenticated/fable.lahendused'
 import { Route as AuthenticatedFableTootedRouteImport } from './routes/_authenticated/fable.tooted'
-import { Route as ApiPublicOpenapiDotjsonRouteImport } from './routes/api/public/openapi[.]json'
-import { Route as KasulikkuMdSlugRouteImport } from './routes/kasulikku_.md.$slug'
-import { Route as SertifikaadidMdSlugRouteImport } from './routes/sertifikaadid_.md.$slug'
 import { Route as TootedFinnfoamSlugRouteImport } from './routes/tooted.finnfoam_.$slug'
 import { Route as TootedFinnfoamAjaluguRouteImport } from './routes/tooted.finnfoam_.ajalugu'
 import { Route as TootedFinnfoamGroupRouteImport } from './routes/tooted.finnfoam_.group'
@@ -94,10 +77,6 @@ import { Route as TootedFinnfoamPirRouteImport } from './routes/tooted.finnfoam_
 import { Route as TootedFinnfoamVundamendivormidRouteImport } from './routes/tooted.finnfoam_.vundamendivormid'
 import { Route as TootedFinnfoamXpsRouteImport } from './routes/tooted.finnfoam_.xps'
 import { Route as AuthenticatedAdminLehedIdRouteImport } from './routes/_authenticated/admin.lehed_.$id'
-import { Route as ApiPublicV1EnvelopeRouteImport } from './routes/api/public/v1/envelope'
-import { Route as ApiPublicV1EpsCompareRouteImport } from './routes/api/public/v1/eps-compare'
-import { Route as ApiPublicV1HouseRouteImport } from './routes/api/public/v1/house'
-import { Route as ApiPublicV1WarmotechRouteImport } from './routes/api/public/v1/warmotech'
 import { Route as TootedFinnfoamPirIdRouteImport } from './routes/tooted.finnfoam_.pir_.$id'
 import { Route as TootedFinnfoamPirPaigaldusjuhendRouteImport } from './routes/tooted.finnfoam_.pir_.paigaldusjuhend'
 
@@ -123,11 +102,6 @@ const ArtisRoute = ArtisRouteImport.update({
 const AuthRoute = AuthRouteImport.update({
   id: '/auth',
   path: '/auth',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AvalehtV2Route = AvalehtV2RouteImport.update({
-  id: '/avaleht-v2',
-  path: '/avaleht-v2',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BrandRoute = BrandRouteImport.update({
@@ -165,11 +139,6 @@ const FinnfoamRoute = FinnfoamRouteImport.update({
   path: '/finnfoam',
   getParentRoute: () => rootRouteImport,
 } as any)
-const KalkulaatorRoute = KalkulaatorRouteImport.update({
-  id: '/kalkulaator',
-  path: '/kalkulaator',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const KasulikkuRoute = KasulikkuRouteImport.update({
   id: '/kasulikku',
   path: '/kasulikku',
@@ -185,21 +154,6 @@ const KkkRoute = KkkRouteImport.update({
   path: '/kkk',
   getParentRoute: () => rootRouteImport,
 } as any)
-const KkkDotenDotmdRoute = KkkDotenDotmdRouteImport.update({
-  id: '/kkk.en.md',
-  path: '/kkk.en.md',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KkkDotmdRoute = KkkDotmdRouteImport.update({
-  id: '/kkk.md',
-  path: '/kkk.md',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KkkDotruDotmdRoute = KkkDotruDotmdRouteImport.update({
-  id: '/kkk.ru.md',
-  path: '/kkk.ru.md',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const KontaktRoute = KontaktRouteImport.update({
   id: '/kontakt',
   path: '/kontakt',
@@ -208,11 +162,6 @@ const KontaktRoute = KontaktRouteImport.update({
 const LahendusedRoute = LahendusedRouteImport.update({
   id: '/lahendused',
   path: '/lahendused',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const McpRoute = McpRouteImport.update({
-  id: '/mcp',
-  path: '/mcp',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivaatsuspoliitikaRoute = PrivaatsuspoliitikaRouteImport.update({
@@ -240,22 +189,6 @@ const SertifikaadidRoute = SertifikaadidRouteImport.update({
   path: '/sertifikaadid',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SertifikaadidDotmdRoute = SertifikaadidDotmdRouteImport.update({
-  id: '/sertifikaadid.md',
-  path: '/sertifikaadid.md',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapLehedDotxmlRoute = SitemapLehedDotxmlRouteImport.update({
-  id: '/sitemap-lehed.xml',
-  path: '/sitemap-lehed.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapDotlanguagesDotxmlRoute =
-  SitemapDotlanguagesDotxmlRouteImport.update({
-    id: '/sitemap.languages.xml',
-    path: '/sitemap.languages.xml',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const SoojaMajaPakettRoute = SoojaMajaPakettRouteImport.update({
   id: '/sooja-maja-pakett',
   path: '/sooja-maja-pakett',
@@ -276,22 +209,11 @@ const UudisedRoute = UudisedRouteImport.update({
   path: '/uudised',
   getParentRoute: () => rootRouteImport,
 } as any)
-const VordlusRoute = VordlusRouteImport.update({
-  id: '/vordlus',
-  path: '/vordlus',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const WarmotechRoute = WarmotechRouteImport.update({
   id: '/warmotech',
   path: '/warmotech',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Char91DotwellKnownChar93OauthProtectedResourceRoute =
-  Char91DotwellKnownChar93OauthProtectedResourceRouteImport.update({
-    id: '/.well-known/oauth-protected-resource',
-    path: '/.well-known/oauth-protected-resource',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const AuthenticatedAdminRoute = AuthenticatedAdminRouteImport.update({
   id: '/admin',
   path: '/admin',
@@ -300,11 +222,6 @@ const AuthenticatedAdminRoute = AuthenticatedAdminRouteImport.update({
 const AuthenticatedFableRoute = AuthenticatedFableRouteImport.update({
   id: '/fable',
   path: '/fable',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedHinnakiriRoute = AuthenticatedHinnakiriRouteImport.update({
-  id: '/hinnakiri',
-  path: '/hinnakiri',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
 const AuthenticatedSalesRoute = AuthenticatedSalesRouteImport.update({
@@ -348,16 +265,6 @@ const DemoFableTootedRoute = DemoFableTootedRouteImport.update({
   path: '/tooted',
   getParentRoute: () => DemoFableRoute,
 } as any)
-const KalkulaatorHooneRoute = KalkulaatorHooneRouteImport.update({
-  id: '/kalkulaator_/hoone',
-  path: '/kalkulaator/hoone',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KalkulaatorHooneV2Route = KalkulaatorHooneV2RouteImport.update({
-  id: '/kalkulaator_/hoone-v2',
-  path: '/kalkulaator/hoone-v2',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const KasulikkuSlugRoute = KasulikkuSlugRouteImport.update({
   id: '/kasulikku_/$slug',
   path: '/kasulikku/$slug',
@@ -398,11 +305,6 @@ const WarmotechSlugRoute = WarmotechSlugRouteImport.update({
   path: '/warmotech/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const WarmotechOptimaatorRoute = WarmotechOptimaatorRouteImport.update({
-  id: '/warmotech_/optimaator',
-  path: '/warmotech/optimaator',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const AuthenticatedAdminIndexRoute = AuthenticatedAdminIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -412,6 +314,12 @@ const AuthenticatedAdminAnalyticsRoute =
   AuthenticatedAdminAnalyticsRouteImport.update({
     id: '/analytics',
     path: '/analytics',
+    getParentRoute: () => AuthenticatedAdminRoute,
+  } as any)
+const AuthenticatedAdminBrandPassportRoute =
+  AuthenticatedAdminBrandPassportRouteImport.update({
+    id: '/brand-passport',
+    path: '/brand-passport',
     getParentRoute: () => AuthenticatedAdminRoute,
   } as any)
 const AuthenticatedAdminHeroRoute = AuthenticatedAdminHeroRouteImport.update({
@@ -489,21 +397,6 @@ const AuthenticatedFableTootedRoute =
     path: '/tooted',
     getParentRoute: () => AuthenticatedFableRoute,
   } as any)
-const ApiPublicOpenapiDotjsonRoute = ApiPublicOpenapiDotjsonRouteImport.update({
-  id: '/api/public/openapi.json',
-  path: '/api/public/openapi.json',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KasulikkuMdSlugRoute = KasulikkuMdSlugRouteImport.update({
-  id: '/kasulikku_/md/$slug',
-  path: '/kasulikku/md/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SertifikaadidMdSlugRoute = SertifikaadidMdSlugRouteImport.update({
-  id: '/sertifikaadid_/md/$slug',
-  path: '/sertifikaadid/md/$slug',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const TootedFinnfoamSlugRoute = TootedFinnfoamSlugRouteImport.update({
   id: '/tooted/finnfoam_/$slug',
   path: '/tooted/finnfoam/$slug',
@@ -541,26 +434,6 @@ const AuthenticatedAdminLehedIdRoute =
     path: '/lehed/$id',
     getParentRoute: () => AuthenticatedAdminRoute,
   } as any)
-const ApiPublicV1EnvelopeRoute = ApiPublicV1EnvelopeRouteImport.update({
-  id: '/api/public/v1/envelope',
-  path: '/api/public/v1/envelope',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiPublicV1EpsCompareRoute = ApiPublicV1EpsCompareRouteImport.update({
-  id: '/api/public/v1/eps-compare',
-  path: '/api/public/v1/eps-compare',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiPublicV1HouseRoute = ApiPublicV1HouseRouteImport.update({
-  id: '/api/public/v1/house',
-  path: '/api/public/v1/house',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiPublicV1WarmotechRoute = ApiPublicV1WarmotechRouteImport.update({
-  id: '/api/public/v1/warmotech',
-  path: '/api/public/v1/warmotech',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const TootedFinnfoamPirIdRoute = TootedFinnfoamPirIdRouteImport.update({
   id: '/tooted/finnfoam_/pir_/$id',
   path: '/tooted/finnfoam/pir/$id',
@@ -578,7 +451,6 @@ export interface FileRoutesByFullPath {
   '/$slug': typeof SlugRoute
   '/artis': typeof ArtisRoute
   '/auth': typeof AuthRoute
-  '/avaleht-v2': typeof AvalehtV2Route
   '/brand': typeof BrandRoute
   '/brand-demo': typeof BrandDemoRoute
   '/demoAnthropicSkill': typeof DemoAnthropicSkillRouteWithChildren
@@ -586,34 +458,23 @@ export interface FileRoutesByFullPath {
   '/documentation': typeof DocumentationRoute
   '/factory': typeof FactoryRoute
   '/finnfoam': typeof FinnfoamRoute
-  '/kalkulaator': typeof KalkulaatorRoute
   '/kasulikku': typeof KasulikkuRoute
   '/kert': typeof KertRoute
   '/kkk': typeof KkkRoute
-  '/kkk.en.md': typeof KkkDotenDotmdRoute
-  '/kkk.md': typeof KkkDotmdRoute
-  '/kkk.ru.md': typeof KkkDotruDotmdRoute
   '/kontakt': typeof KontaktRoute
   '/lahendused': typeof LahendusedRoute
-  '/mcp': typeof McpRoute
   '/privaatsuspoliitika': typeof PrivaatsuspoliitikaRoute
   '/products': typeof ProductsRoute
   '/resellers': typeof ResellersRoute
   '/sellers': typeof SellersRoute
   '/sertifikaadid': typeof SertifikaadidRoute
-  '/sertifikaadid.md': typeof SertifikaadidDotmdRoute
-  '/sitemap-lehed.xml': typeof SitemapLehedDotxmlRoute
-  '/sitemap.languages.xml': typeof SitemapDotlanguagesDotxmlRoute
   '/sooja-maja-pakett': typeof SoojaMajaPakettRoute
   '/tehas': typeof TehasRoute
   '/testhero': typeof TestheroRoute
   '/uudised': typeof UudisedRoute
-  '/vordlus': typeof VordlusRoute
   '/warmotech': typeof WarmotechRoute
-  '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/admin': typeof AuthenticatedAdminRouteWithChildren
   '/fable': typeof AuthenticatedFableRouteWithChildren
-  '/hinnakiri': typeof AuthenticatedHinnakiriRoute
   '/sales': typeof AuthenticatedSalesRoute
   '/uudised-kiirpost': typeof AuthenticatedUudisedKiirpostRoute
   '/andmed/$brand': typeof AndmedBrandRoute
@@ -622,8 +483,6 @@ export interface FileRoutesByFullPath {
   '/demoFable/kontakt': typeof DemoFableKontaktRoute
   '/demoFable/lahendused': typeof DemoFableLahendusedRoute
   '/demoFable/tooted': typeof DemoFableTootedRoute
-  '/kalkulaator/hoone': typeof KalkulaatorHooneRoute
-  '/kalkulaator/hoone-v2': typeof KalkulaatorHooneV2Route
   '/kasulikku/$slug': typeof KasulikkuSlugRoute
   '/lahendused/$slug': typeof LahendusedSlugRoute
   '/products/$slug': typeof ProductsSlugRoute
@@ -632,8 +491,8 @@ export interface FileRoutesByFullPath {
   '/tooted/warmotech-akendele': typeof TootedWarmotechAkendeleRoute
   '/uudised/$slug': typeof UudisedSlugRoute
   '/warmotech/$slug': typeof WarmotechSlugRoute
-  '/warmotech/optimaator': typeof WarmotechOptimaatorRoute
   '/admin/analytics': typeof AuthenticatedAdminAnalyticsRoute
+  '/admin/brand-passport': typeof AuthenticatedAdminBrandPassportRoute
   '/admin/hero': typeof AuthenticatedAdminHeroRoute
   '/admin/inventuur': typeof AuthenticatedAdminInventuurRoute
   '/admin/lehed': typeof AuthenticatedAdminLehedRoute
@@ -646,9 +505,6 @@ export interface FileRoutesByFullPath {
   '/fable/kontakt': typeof AuthenticatedFableKontaktRoute
   '/fable/lahendused': typeof AuthenticatedFableLahendusedRoute
   '/fable/tooted': typeof AuthenticatedFableTootedRoute
-  '/api/public/openapi.json': typeof ApiPublicOpenapiDotjsonRoute
-  '/kasulikku/md/$slug': typeof KasulikkuMdSlugRoute
-  '/sertifikaadid/md/$slug': typeof SertifikaadidMdSlugRoute
   '/tooted/finnfoam/$slug': typeof TootedFinnfoamSlugRoute
   '/tooted/finnfoam/ajalugu': typeof TootedFinnfoamAjaluguRoute
   '/tooted/finnfoam/group': typeof TootedFinnfoamGroupRoute
@@ -658,10 +514,6 @@ export interface FileRoutesByFullPath {
   '/admin/': typeof AuthenticatedAdminIndexRoute
   '/fable/': typeof AuthenticatedFableIndexRoute
   '/admin/lehed/$id': typeof AuthenticatedAdminLehedIdRoute
-  '/api/public/v1/envelope': typeof ApiPublicV1EnvelopeRoute
-  '/api/public/v1/eps-compare': typeof ApiPublicV1EpsCompareRoute
-  '/api/public/v1/house': typeof ApiPublicV1HouseRoute
-  '/api/public/v1/warmotech': typeof ApiPublicV1WarmotechRoute
   '/tooted/finnfoam/pir/$id': typeof TootedFinnfoamPirIdRoute
   '/tooted/finnfoam/pir/paigaldusjuhend': typeof TootedFinnfoamPirPaigaldusjuhendRoute
 }
@@ -670,7 +522,6 @@ export interface FileRoutesByTo {
   '/$slug': typeof SlugRoute
   '/artis': typeof ArtisRoute
   '/auth': typeof AuthRoute
-  '/avaleht-v2': typeof AvalehtV2Route
   '/brand': typeof BrandRoute
   '/brand-demo': typeof BrandDemoRoute
   '/demoAnthropicSkill': typeof DemoAnthropicSkillRouteWithChildren
@@ -678,32 +529,21 @@ export interface FileRoutesByTo {
   '/documentation': typeof DocumentationRoute
   '/factory': typeof FactoryRoute
   '/finnfoam': typeof FinnfoamRoute
-  '/kalkulaator': typeof KalkulaatorRoute
   '/kasulikku': typeof KasulikkuRoute
   '/kert': typeof KertRoute
   '/kkk': typeof KkkRoute
-  '/kkk.en.md': typeof KkkDotenDotmdRoute
-  '/kkk.md': typeof KkkDotmdRoute
-  '/kkk.ru.md': typeof KkkDotruDotmdRoute
   '/kontakt': typeof KontaktRoute
   '/lahendused': typeof LahendusedRoute
-  '/mcp': typeof McpRoute
   '/privaatsuspoliitika': typeof PrivaatsuspoliitikaRoute
   '/products': typeof ProductsRoute
   '/resellers': typeof ResellersRoute
   '/sellers': typeof SellersRoute
   '/sertifikaadid': typeof SertifikaadidRoute
-  '/sertifikaadid.md': typeof SertifikaadidDotmdRoute
-  '/sitemap-lehed.xml': typeof SitemapLehedDotxmlRoute
-  '/sitemap.languages.xml': typeof SitemapDotlanguagesDotxmlRoute
   '/sooja-maja-pakett': typeof SoojaMajaPakettRoute
   '/tehas': typeof TehasRoute
   '/testhero': typeof TestheroRoute
   '/uudised': typeof UudisedRoute
-  '/vordlus': typeof VordlusRoute
   '/warmotech': typeof WarmotechRoute
-  '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
-  '/hinnakiri': typeof AuthenticatedHinnakiriRoute
   '/sales': typeof AuthenticatedSalesRoute
   '/uudised-kiirpost': typeof AuthenticatedUudisedKiirpostRoute
   '/andmed/$brand': typeof AndmedBrandRoute
@@ -712,8 +552,6 @@ export interface FileRoutesByTo {
   '/demoFable/kontakt': typeof DemoFableKontaktRoute
   '/demoFable/lahendused': typeof DemoFableLahendusedRoute
   '/demoFable/tooted': typeof DemoFableTootedRoute
-  '/kalkulaator/hoone': typeof KalkulaatorHooneRoute
-  '/kalkulaator/hoone-v2': typeof KalkulaatorHooneV2Route
   '/kasulikku/$slug': typeof KasulikkuSlugRoute
   '/lahendused/$slug': typeof LahendusedSlugRoute
   '/products/$slug': typeof ProductsSlugRoute
@@ -722,8 +560,8 @@ export interface FileRoutesByTo {
   '/tooted/warmotech-akendele': typeof TootedWarmotechAkendeleRoute
   '/uudised/$slug': typeof UudisedSlugRoute
   '/warmotech/$slug': typeof WarmotechSlugRoute
-  '/warmotech/optimaator': typeof WarmotechOptimaatorRoute
   '/admin/analytics': typeof AuthenticatedAdminAnalyticsRoute
+  '/admin/brand-passport': typeof AuthenticatedAdminBrandPassportRoute
   '/admin/hero': typeof AuthenticatedAdminHeroRoute
   '/admin/inventuur': typeof AuthenticatedAdminInventuurRoute
   '/admin/lehed': typeof AuthenticatedAdminLehedRoute
@@ -736,9 +574,6 @@ export interface FileRoutesByTo {
   '/fable/kontakt': typeof AuthenticatedFableKontaktRoute
   '/fable/lahendused': typeof AuthenticatedFableLahendusedRoute
   '/fable/tooted': typeof AuthenticatedFableTootedRoute
-  '/api/public/openapi.json': typeof ApiPublicOpenapiDotjsonRoute
-  '/kasulikku/md/$slug': typeof KasulikkuMdSlugRoute
-  '/sertifikaadid/md/$slug': typeof SertifikaadidMdSlugRoute
   '/tooted/finnfoam/$slug': typeof TootedFinnfoamSlugRoute
   '/tooted/finnfoam/ajalugu': typeof TootedFinnfoamAjaluguRoute
   '/tooted/finnfoam/group': typeof TootedFinnfoamGroupRoute
@@ -748,10 +583,6 @@ export interface FileRoutesByTo {
   '/admin': typeof AuthenticatedAdminIndexRoute
   '/fable': typeof AuthenticatedFableIndexRoute
   '/admin/lehed/$id': typeof AuthenticatedAdminLehedIdRoute
-  '/api/public/v1/envelope': typeof ApiPublicV1EnvelopeRoute
-  '/api/public/v1/eps-compare': typeof ApiPublicV1EpsCompareRoute
-  '/api/public/v1/house': typeof ApiPublicV1HouseRoute
-  '/api/public/v1/warmotech': typeof ApiPublicV1WarmotechRoute
   '/tooted/finnfoam/pir/$id': typeof TootedFinnfoamPirIdRoute
   '/tooted/finnfoam/pir/paigaldusjuhend': typeof TootedFinnfoamPirPaigaldusjuhendRoute
 }
@@ -762,7 +593,6 @@ export interface FileRoutesById {
   '/$slug': typeof SlugRoute
   '/artis': typeof ArtisRoute
   '/auth': typeof AuthRoute
-  '/avaleht-v2': typeof AvalehtV2Route
   '/brand': typeof BrandRoute
   '/brand-demo': typeof BrandDemoRoute
   '/demoAnthropicSkill': typeof DemoAnthropicSkillRouteWithChildren
@@ -770,34 +600,23 @@ export interface FileRoutesById {
   '/documentation': typeof DocumentationRoute
   '/factory': typeof FactoryRoute
   '/finnfoam': typeof FinnfoamRoute
-  '/kalkulaator': typeof KalkulaatorRoute
   '/kasulikku': typeof KasulikkuRoute
   '/kert': typeof KertRoute
   '/kkk': typeof KkkRoute
-  '/kkk.en.md': typeof KkkDotenDotmdRoute
-  '/kkk.md': typeof KkkDotmdRoute
-  '/kkk.ru.md': typeof KkkDotruDotmdRoute
   '/kontakt': typeof KontaktRoute
   '/lahendused': typeof LahendusedRoute
-  '/mcp': typeof McpRoute
   '/privaatsuspoliitika': typeof PrivaatsuspoliitikaRoute
   '/products': typeof ProductsRoute
   '/resellers': typeof ResellersRoute
   '/sellers': typeof SellersRoute
   '/sertifikaadid': typeof SertifikaadidRoute
-  '/sertifikaadid.md': typeof SertifikaadidDotmdRoute
-  '/sitemap-lehed.xml': typeof SitemapLehedDotxmlRoute
-  '/sitemap.languages.xml': typeof SitemapDotlanguagesDotxmlRoute
   '/sooja-maja-pakett': typeof SoojaMajaPakettRoute
   '/tehas': typeof TehasRoute
   '/testhero': typeof TestheroRoute
   '/uudised': typeof UudisedRoute
-  '/vordlus': typeof VordlusRoute
   '/warmotech': typeof WarmotechRoute
-  '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/_authenticated/admin': typeof AuthenticatedAdminRouteWithChildren
   '/_authenticated/fable': typeof AuthenticatedFableRouteWithChildren
-  '/_authenticated/hinnakiri': typeof AuthenticatedHinnakiriRoute
   '/_authenticated/sales': typeof AuthenticatedSalesRoute
   '/_authenticated/uudised-kiirpost': typeof AuthenticatedUudisedKiirpostRoute
   '/andmed/$brand': typeof AndmedBrandRoute
@@ -806,8 +625,6 @@ export interface FileRoutesById {
   '/demoFable/kontakt': typeof DemoFableKontaktRoute
   '/demoFable/lahendused': typeof DemoFableLahendusedRoute
   '/demoFable/tooted': typeof DemoFableTootedRoute
-  '/kalkulaator_/hoone': typeof KalkulaatorHooneRoute
-  '/kalkulaator_/hoone-v2': typeof KalkulaatorHooneV2Route
   '/kasulikku_/$slug': typeof KasulikkuSlugRoute
   '/lahendused_/$slug': typeof LahendusedSlugRoute
   '/products_/$slug': typeof ProductsSlugRoute
@@ -816,8 +633,8 @@ export interface FileRoutesById {
   '/tooted/warmotech-akendele': typeof TootedWarmotechAkendeleRoute
   '/uudised_/$slug': typeof UudisedSlugRoute
   '/warmotech_/$slug': typeof WarmotechSlugRoute
-  '/warmotech_/optimaator': typeof WarmotechOptimaatorRoute
   '/_authenticated/admin/analytics': typeof AuthenticatedAdminAnalyticsRoute
+  '/_authenticated/admin/brand-passport': typeof AuthenticatedAdminBrandPassportRoute
   '/_authenticated/admin/hero': typeof AuthenticatedAdminHeroRoute
   '/_authenticated/admin/inventuur': typeof AuthenticatedAdminInventuurRoute
   '/_authenticated/admin/lehed': typeof AuthenticatedAdminLehedRoute
@@ -830,9 +647,6 @@ export interface FileRoutesById {
   '/_authenticated/fable/kontakt': typeof AuthenticatedFableKontaktRoute
   '/_authenticated/fable/lahendused': typeof AuthenticatedFableLahendusedRoute
   '/_authenticated/fable/tooted': typeof AuthenticatedFableTootedRoute
-  '/api/public/openapi.json': typeof ApiPublicOpenapiDotjsonRoute
-  '/kasulikku_/md/$slug': typeof KasulikkuMdSlugRoute
-  '/sertifikaadid_/md/$slug': typeof SertifikaadidMdSlugRoute
   '/tooted/finnfoam_/$slug': typeof TootedFinnfoamSlugRoute
   '/tooted/finnfoam_/ajalugu': typeof TootedFinnfoamAjaluguRoute
   '/tooted/finnfoam_/group': typeof TootedFinnfoamGroupRoute
@@ -842,10 +656,6 @@ export interface FileRoutesById {
   '/_authenticated/admin/': typeof AuthenticatedAdminIndexRoute
   '/_authenticated/fable/': typeof AuthenticatedFableIndexRoute
   '/_authenticated/admin/lehed_/$id': typeof AuthenticatedAdminLehedIdRoute
-  '/api/public/v1/envelope': typeof ApiPublicV1EnvelopeRoute
-  '/api/public/v1/eps-compare': typeof ApiPublicV1EpsCompareRoute
-  '/api/public/v1/house': typeof ApiPublicV1HouseRoute
-  '/api/public/v1/warmotech': typeof ApiPublicV1WarmotechRoute
   '/tooted/finnfoam_/pir_/$id': typeof TootedFinnfoamPirIdRoute
   '/tooted/finnfoam_/pir_/paigaldusjuhend': typeof TootedFinnfoamPirPaigaldusjuhendRoute
 }
@@ -856,7 +666,6 @@ export interface FileRouteTypes {
     | '/$slug'
     | '/artis'
     | '/auth'
-    | '/avaleht-v2'
     | '/brand'
     | '/brand-demo'
     | '/demoAnthropicSkill'
@@ -864,34 +673,23 @@ export interface FileRouteTypes {
     | '/documentation'
     | '/factory'
     | '/finnfoam'
-    | '/kalkulaator'
     | '/kasulikku'
     | '/kert'
     | '/kkk'
-    | '/kkk.en.md'
-    | '/kkk.md'
-    | '/kkk.ru.md'
     | '/kontakt'
     | '/lahendused'
-    | '/mcp'
     | '/privaatsuspoliitika'
     | '/products'
     | '/resellers'
     | '/sellers'
     | '/sertifikaadid'
-    | '/sertifikaadid.md'
-    | '/sitemap-lehed.xml'
-    | '/sitemap.languages.xml'
     | '/sooja-maja-pakett'
     | '/tehas'
     | '/testhero'
     | '/uudised'
-    | '/vordlus'
     | '/warmotech'
-    | '/.well-known/oauth-protected-resource'
     | '/admin'
     | '/fable'
-    | '/hinnakiri'
     | '/sales'
     | '/uudised-kiirpost'
     | '/andmed/$brand'
@@ -900,8 +698,6 @@ export interface FileRouteTypes {
     | '/demoFable/kontakt'
     | '/demoFable/lahendused'
     | '/demoFable/tooted'
-    | '/kalkulaator/hoone'
-    | '/kalkulaator/hoone-v2'
     | '/kasulikku/$slug'
     | '/lahendused/$slug'
     | '/products/$slug'
@@ -910,8 +706,8 @@ export interface FileRouteTypes {
     | '/tooted/warmotech-akendele'
     | '/uudised/$slug'
     | '/warmotech/$slug'
-    | '/warmotech/optimaator'
     | '/admin/analytics'
+    | '/admin/brand-passport'
     | '/admin/hero'
     | '/admin/inventuur'
     | '/admin/lehed'
@@ -924,9 +720,6 @@ export interface FileRouteTypes {
     | '/fable/kontakt'
     | '/fable/lahendused'
     | '/fable/tooted'
-    | '/api/public/openapi.json'
-    | '/kasulikku/md/$slug'
-    | '/sertifikaadid/md/$slug'
     | '/tooted/finnfoam/$slug'
     | '/tooted/finnfoam/ajalugu'
     | '/tooted/finnfoam/group'
@@ -936,10 +729,6 @@ export interface FileRouteTypes {
     | '/admin/'
     | '/fable/'
     | '/admin/lehed/$id'
-    | '/api/public/v1/envelope'
-    | '/api/public/v1/eps-compare'
-    | '/api/public/v1/house'
-    | '/api/public/v1/warmotech'
     | '/tooted/finnfoam/pir/$id'
     | '/tooted/finnfoam/pir/paigaldusjuhend'
   fileRoutesByTo: FileRoutesByTo
@@ -948,7 +737,6 @@ export interface FileRouteTypes {
     | '/$slug'
     | '/artis'
     | '/auth'
-    | '/avaleht-v2'
     | '/brand'
     | '/brand-demo'
     | '/demoAnthropicSkill'
@@ -956,32 +744,21 @@ export interface FileRouteTypes {
     | '/documentation'
     | '/factory'
     | '/finnfoam'
-    | '/kalkulaator'
     | '/kasulikku'
     | '/kert'
     | '/kkk'
-    | '/kkk.en.md'
-    | '/kkk.md'
-    | '/kkk.ru.md'
     | '/kontakt'
     | '/lahendused'
-    | '/mcp'
     | '/privaatsuspoliitika'
     | '/products'
     | '/resellers'
     | '/sellers'
     | '/sertifikaadid'
-    | '/sertifikaadid.md'
-    | '/sitemap-lehed.xml'
-    | '/sitemap.languages.xml'
     | '/sooja-maja-pakett'
     | '/tehas'
     | '/testhero'
     | '/uudised'
-    | '/vordlus'
     | '/warmotech'
-    | '/.well-known/oauth-protected-resource'
-    | '/hinnakiri'
     | '/sales'
     | '/uudised-kiirpost'
     | '/andmed/$brand'
@@ -990,8 +767,6 @@ export interface FileRouteTypes {
     | '/demoFable/kontakt'
     | '/demoFable/lahendused'
     | '/demoFable/tooted'
-    | '/kalkulaator/hoone'
-    | '/kalkulaator/hoone-v2'
     | '/kasulikku/$slug'
     | '/lahendused/$slug'
     | '/products/$slug'
@@ -1000,8 +775,8 @@ export interface FileRouteTypes {
     | '/tooted/warmotech-akendele'
     | '/uudised/$slug'
     | '/warmotech/$slug'
-    | '/warmotech/optimaator'
     | '/admin/analytics'
+    | '/admin/brand-passport'
     | '/admin/hero'
     | '/admin/inventuur'
     | '/admin/lehed'
@@ -1014,9 +789,6 @@ export interface FileRouteTypes {
     | '/fable/kontakt'
     | '/fable/lahendused'
     | '/fable/tooted'
-    | '/api/public/openapi.json'
-    | '/kasulikku/md/$slug'
-    | '/sertifikaadid/md/$slug'
     | '/tooted/finnfoam/$slug'
     | '/tooted/finnfoam/ajalugu'
     | '/tooted/finnfoam/group'
@@ -1026,10 +798,6 @@ export interface FileRouteTypes {
     | '/admin'
     | '/fable'
     | '/admin/lehed/$id'
-    | '/api/public/v1/envelope'
-    | '/api/public/v1/eps-compare'
-    | '/api/public/v1/house'
-    | '/api/public/v1/warmotech'
     | '/tooted/finnfoam/pir/$id'
     | '/tooted/finnfoam/pir/paigaldusjuhend'
   id:
@@ -1039,7 +807,6 @@ export interface FileRouteTypes {
     | '/$slug'
     | '/artis'
     | '/auth'
-    | '/avaleht-v2'
     | '/brand'
     | '/brand-demo'
     | '/demoAnthropicSkill'
@@ -1047,34 +814,23 @@ export interface FileRouteTypes {
     | '/documentation'
     | '/factory'
     | '/finnfoam'
-    | '/kalkulaator'
     | '/kasulikku'
     | '/kert'
     | '/kkk'
-    | '/kkk.en.md'
-    | '/kkk.md'
-    | '/kkk.ru.md'
     | '/kontakt'
     | '/lahendused'
-    | '/mcp'
     | '/privaatsuspoliitika'
     | '/products'
     | '/resellers'
     | '/sellers'
     | '/sertifikaadid'
-    | '/sertifikaadid.md'
-    | '/sitemap-lehed.xml'
-    | '/sitemap.languages.xml'
     | '/sooja-maja-pakett'
     | '/tehas'
     | '/testhero'
     | '/uudised'
-    | '/vordlus'
     | '/warmotech'
-    | '/.well-known/oauth-protected-resource'
     | '/_authenticated/admin'
     | '/_authenticated/fable'
-    | '/_authenticated/hinnakiri'
     | '/_authenticated/sales'
     | '/_authenticated/uudised-kiirpost'
     | '/andmed/$brand'
@@ -1083,8 +839,6 @@ export interface FileRouteTypes {
     | '/demoFable/kontakt'
     | '/demoFable/lahendused'
     | '/demoFable/tooted'
-    | '/kalkulaator_/hoone'
-    | '/kalkulaator_/hoone-v2'
     | '/kasulikku_/$slug'
     | '/lahendused_/$slug'
     | '/products_/$slug'
@@ -1093,8 +847,8 @@ export interface FileRouteTypes {
     | '/tooted/warmotech-akendele'
     | '/uudised_/$slug'
     | '/warmotech_/$slug'
-    | '/warmotech_/optimaator'
     | '/_authenticated/admin/analytics'
+    | '/_authenticated/admin/brand-passport'
     | '/_authenticated/admin/hero'
     | '/_authenticated/admin/inventuur'
     | '/_authenticated/admin/lehed'
@@ -1107,9 +861,6 @@ export interface FileRouteTypes {
     | '/_authenticated/fable/kontakt'
     | '/_authenticated/fable/lahendused'
     | '/_authenticated/fable/tooted'
-    | '/api/public/openapi.json'
-    | '/kasulikku_/md/$slug'
-    | '/sertifikaadid_/md/$slug'
     | '/tooted/finnfoam_/$slug'
     | '/tooted/finnfoam_/ajalugu'
     | '/tooted/finnfoam_/group'
@@ -1119,10 +870,6 @@ export interface FileRouteTypes {
     | '/_authenticated/admin/'
     | '/_authenticated/fable/'
     | '/_authenticated/admin/lehed_/$id'
-    | '/api/public/v1/envelope'
-    | '/api/public/v1/eps-compare'
-    | '/api/public/v1/house'
-    | '/api/public/v1/warmotech'
     | '/tooted/finnfoam_/pir_/$id'
     | '/tooted/finnfoam_/pir_/paigaldusjuhend'
   fileRoutesById: FileRoutesById
@@ -1133,7 +880,6 @@ export interface RootRouteChildren {
   SlugRoute: typeof SlugRoute
   ArtisRoute: typeof ArtisRoute
   AuthRoute: typeof AuthRoute
-  AvalehtV2Route: typeof AvalehtV2Route
   BrandRoute: typeof BrandRoute
   BrandDemoRoute: typeof BrandDemoRoute
   DemoAnthropicSkillRoute: typeof DemoAnthropicSkillRouteWithChildren
@@ -1141,34 +887,22 @@ export interface RootRouteChildren {
   DocumentationRoute: typeof DocumentationRoute
   FactoryRoute: typeof FactoryRoute
   FinnfoamRoute: typeof FinnfoamRoute
-  KalkulaatorRoute: typeof KalkulaatorRoute
   KasulikkuRoute: typeof KasulikkuRoute
   KertRoute: typeof KertRoute
   KkkRoute: typeof KkkRoute
-  KkkDotenDotmdRoute: typeof KkkDotenDotmdRoute
-  KkkDotmdRoute: typeof KkkDotmdRoute
-  KkkDotruDotmdRoute: typeof KkkDotruDotmdRoute
   KontaktRoute: typeof KontaktRoute
   LahendusedRoute: typeof LahendusedRoute
-  McpRoute: typeof McpRoute
   PrivaatsuspoliitikaRoute: typeof PrivaatsuspoliitikaRoute
   ProductsRoute: typeof ProductsRoute
   ResellersRoute: typeof ResellersRoute
   SellersRoute: typeof SellersRoute
   SertifikaadidRoute: typeof SertifikaadidRoute
-  SertifikaadidDotmdRoute: typeof SertifikaadidDotmdRoute
-  SitemapLehedDotxmlRoute: typeof SitemapLehedDotxmlRoute
-  SitemapDotlanguagesDotxmlRoute: typeof SitemapDotlanguagesDotxmlRoute
   SoojaMajaPakettRoute: typeof SoojaMajaPakettRoute
   TehasRoute: typeof TehasRoute
   TestheroRoute: typeof TestheroRoute
   UudisedRoute: typeof UudisedRoute
-  VordlusRoute: typeof VordlusRoute
   WarmotechRoute: typeof WarmotechRoute
-  Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   AndmedBrandRoute: typeof AndmedBrandRoute
-  KalkulaatorHooneRoute: typeof KalkulaatorHooneRoute
-  KalkulaatorHooneV2Route: typeof KalkulaatorHooneV2Route
   KasulikkuSlugRoute: typeof KasulikkuSlugRoute
   LahendusedSlugRoute: typeof LahendusedSlugRoute
   ProductsSlugRoute: typeof ProductsSlugRoute
@@ -1177,20 +911,12 @@ export interface RootRouteChildren {
   TootedWarmotechAkendeleRoute: typeof TootedWarmotechAkendeleRoute
   UudisedSlugRoute: typeof UudisedSlugRoute
   WarmotechSlugRoute: typeof WarmotechSlugRoute
-  WarmotechOptimaatorRoute: typeof WarmotechOptimaatorRoute
-  ApiPublicOpenapiDotjsonRoute: typeof ApiPublicOpenapiDotjsonRoute
-  KasulikkuMdSlugRoute: typeof KasulikkuMdSlugRoute
-  SertifikaadidMdSlugRoute: typeof SertifikaadidMdSlugRoute
   TootedFinnfoamSlugRoute: typeof TootedFinnfoamSlugRoute
   TootedFinnfoamAjaluguRoute: typeof TootedFinnfoamAjaluguRoute
   TootedFinnfoamGroupRoute: typeof TootedFinnfoamGroupRoute
   TootedFinnfoamPirRoute: typeof TootedFinnfoamPirRoute
   TootedFinnfoamVundamendivormidRoute: typeof TootedFinnfoamVundamendivormidRoute
   TootedFinnfoamXpsRoute: typeof TootedFinnfoamXpsRoute
-  ApiPublicV1EnvelopeRoute: typeof ApiPublicV1EnvelopeRoute
-  ApiPublicV1EpsCompareRoute: typeof ApiPublicV1EpsCompareRoute
-  ApiPublicV1HouseRoute: typeof ApiPublicV1HouseRoute
-  ApiPublicV1WarmotechRoute: typeof ApiPublicV1WarmotechRoute
   TootedFinnfoamPirIdRoute: typeof TootedFinnfoamPirIdRoute
   TootedFinnfoamPirPaigaldusjuhendRoute: typeof TootedFinnfoamPirPaigaldusjuhendRoute
 }
@@ -1230,13 +956,6 @@ declare module '@tanstack/react-router' {
       path: '/auth'
       fullPath: '/auth'
       preLoaderRoute: typeof AuthRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/avaleht-v2': {
-      id: '/avaleht-v2'
-      path: '/avaleht-v2'
-      fullPath: '/avaleht-v2'
-      preLoaderRoute: typeof AvalehtV2RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/brand': {
@@ -1288,13 +1007,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FinnfoamRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/kalkulaator': {
-      id: '/kalkulaator'
-      path: '/kalkulaator'
-      fullPath: '/kalkulaator'
-      preLoaderRoute: typeof KalkulaatorRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/kasulikku': {
       id: '/kasulikku'
       path: '/kasulikku'
@@ -1316,27 +1028,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KkkRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/kkk.en.md': {
-      id: '/kkk.en.md'
-      path: '/kkk.en.md'
-      fullPath: '/kkk.en.md'
-      preLoaderRoute: typeof KkkDotenDotmdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kkk.md': {
-      id: '/kkk.md'
-      path: '/kkk.md'
-      fullPath: '/kkk.md'
-      preLoaderRoute: typeof KkkDotmdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kkk.ru.md': {
-      id: '/kkk.ru.md'
-      path: '/kkk.ru.md'
-      fullPath: '/kkk.ru.md'
-      preLoaderRoute: typeof KkkDotruDotmdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/kontakt': {
       id: '/kontakt'
       path: '/kontakt'
@@ -1349,13 +1040,6 @@ declare module '@tanstack/react-router' {
       path: '/lahendused'
       fullPath: '/lahendused'
       preLoaderRoute: typeof LahendusedRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/mcp': {
-      id: '/mcp'
-      path: '/mcp'
-      fullPath: '/mcp'
-      preLoaderRoute: typeof McpRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privaatsuspoliitika': {
@@ -1393,27 +1077,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SertifikaadidRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/sertifikaadid.md': {
-      id: '/sertifikaadid.md'
-      path: '/sertifikaadid.md'
-      fullPath: '/sertifikaadid.md'
-      preLoaderRoute: typeof SertifikaadidDotmdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap-lehed.xml': {
-      id: '/sitemap-lehed.xml'
-      path: '/sitemap-lehed.xml'
-      fullPath: '/sitemap-lehed.xml'
-      preLoaderRoute: typeof SitemapLehedDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap.languages.xml': {
-      id: '/sitemap.languages.xml'
-      path: '/sitemap.languages.xml'
-      fullPath: '/sitemap.languages.xml'
-      preLoaderRoute: typeof SitemapDotlanguagesDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/sooja-maja-pakett': {
       id: '/sooja-maja-pakett'
       path: '/sooja-maja-pakett'
@@ -1442,25 +1105,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UudisedRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/vordlus': {
-      id: '/vordlus'
-      path: '/vordlus'
-      fullPath: '/vordlus'
-      preLoaderRoute: typeof VordlusRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/warmotech': {
       id: '/warmotech'
       path: '/warmotech'
       fullPath: '/warmotech'
       preLoaderRoute: typeof WarmotechRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/.well-known/oauth-protected-resource': {
-      id: '/.well-known/oauth-protected-resource'
-      path: '/.well-known/oauth-protected-resource'
-      fullPath: '/.well-known/oauth-protected-resource'
-      preLoaderRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_authenticated/admin': {
@@ -1475,13 +1124,6 @@ declare module '@tanstack/react-router' {
       path: '/fable'
       fullPath: '/fable'
       preLoaderRoute: typeof AuthenticatedFableRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/hinnakiri': {
-      id: '/_authenticated/hinnakiri'
-      path: '/hinnakiri'
-      fullPath: '/hinnakiri'
-      preLoaderRoute: typeof AuthenticatedHinnakiriRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/sales': {
@@ -1540,20 +1182,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DemoFableTootedRouteImport
       parentRoute: typeof DemoFableRoute
     }
-    '/kalkulaator_/hoone': {
-      id: '/kalkulaator_/hoone'
-      path: '/kalkulaator/hoone'
-      fullPath: '/kalkulaator/hoone'
-      preLoaderRoute: typeof KalkulaatorHooneRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kalkulaator_/hoone-v2': {
-      id: '/kalkulaator_/hoone-v2'
-      path: '/kalkulaator/hoone-v2'
-      fullPath: '/kalkulaator/hoone-v2'
-      preLoaderRoute: typeof KalkulaatorHooneV2RouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/kasulikku_/$slug': {
       id: '/kasulikku_/$slug'
       path: '/kasulikku/$slug'
@@ -1610,13 +1238,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WarmotechSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/warmotech_/optimaator': {
-      id: '/warmotech_/optimaator'
-      path: '/warmotech/optimaator'
-      fullPath: '/warmotech/optimaator'
-      preLoaderRoute: typeof WarmotechOptimaatorRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/_authenticated/admin/': {
       id: '/_authenticated/admin/'
       path: '/'
@@ -1629,6 +1250,13 @@ declare module '@tanstack/react-router' {
       path: '/analytics'
       fullPath: '/admin/analytics'
       preLoaderRoute: typeof AuthenticatedAdminAnalyticsRouteImport
+      parentRoute: typeof AuthenticatedAdminRoute
+    }
+    '/_authenticated/admin/brand-passport': {
+      id: '/_authenticated/admin/brand-passport'
+      path: '/brand-passport'
+      fullPath: '/admin/brand-passport'
+      preLoaderRoute: typeof AuthenticatedAdminBrandPassportRouteImport
       parentRoute: typeof AuthenticatedAdminRoute
     }
     '/_authenticated/admin/hero': {
@@ -1722,27 +1350,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedFableTootedRouteImport
       parentRoute: typeof AuthenticatedFableRoute
     }
-    '/api/public/openapi.json': {
-      id: '/api/public/openapi.json'
-      path: '/api/public/openapi.json'
-      fullPath: '/api/public/openapi.json'
-      preLoaderRoute: typeof ApiPublicOpenapiDotjsonRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kasulikku_/md/$slug': {
-      id: '/kasulikku_/md/$slug'
-      path: '/kasulikku/md/$slug'
-      fullPath: '/kasulikku/md/$slug'
-      preLoaderRoute: typeof KasulikkuMdSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sertifikaadid_/md/$slug': {
-      id: '/sertifikaadid_/md/$slug'
-      path: '/sertifikaadid/md/$slug'
-      fullPath: '/sertifikaadid/md/$slug'
-      preLoaderRoute: typeof SertifikaadidMdSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/tooted/finnfoam_/$slug': {
       id: '/tooted/finnfoam_/$slug'
       path: '/tooted/finnfoam/$slug'
@@ -1792,34 +1399,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedAdminLehedIdRouteImport
       parentRoute: typeof AuthenticatedAdminRoute
     }
-    '/api/public/v1/envelope': {
-      id: '/api/public/v1/envelope'
-      path: '/api/public/v1/envelope'
-      fullPath: '/api/public/v1/envelope'
-      preLoaderRoute: typeof ApiPublicV1EnvelopeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/v1/eps-compare': {
-      id: '/api/public/v1/eps-compare'
-      path: '/api/public/v1/eps-compare'
-      fullPath: '/api/public/v1/eps-compare'
-      preLoaderRoute: typeof ApiPublicV1EpsCompareRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/v1/house': {
-      id: '/api/public/v1/house'
-      path: '/api/public/v1/house'
-      fullPath: '/api/public/v1/house'
-      preLoaderRoute: typeof ApiPublicV1HouseRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/v1/warmotech': {
-      id: '/api/public/v1/warmotech'
-      path: '/api/public/v1/warmotech'
-      fullPath: '/api/public/v1/warmotech'
-      preLoaderRoute: typeof ApiPublicV1WarmotechRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/tooted/finnfoam_/pir_/$id': {
       id: '/tooted/finnfoam_/pir_/$id'
       path: '/tooted/finnfoam/pir/$id'
@@ -1839,6 +1418,7 @@ declare module '@tanstack/react-router' {
 
 interface AuthenticatedAdminRouteChildren {
   AuthenticatedAdminAnalyticsRoute: typeof AuthenticatedAdminAnalyticsRoute
+  AuthenticatedAdminBrandPassportRoute: typeof AuthenticatedAdminBrandPassportRoute
   AuthenticatedAdminHeroRoute: typeof AuthenticatedAdminHeroRoute
   AuthenticatedAdminInventuurRoute: typeof AuthenticatedAdminInventuurRoute
   AuthenticatedAdminLehedRoute: typeof AuthenticatedAdminLehedRoute
@@ -1853,6 +1433,7 @@ interface AuthenticatedAdminRouteChildren {
 
 const AuthenticatedAdminRouteChildren: AuthenticatedAdminRouteChildren = {
   AuthenticatedAdminAnalyticsRoute: AuthenticatedAdminAnalyticsRoute,
+  AuthenticatedAdminBrandPassportRoute: AuthenticatedAdminBrandPassportRoute,
   AuthenticatedAdminHeroRoute: AuthenticatedAdminHeroRoute,
   AuthenticatedAdminInventuurRoute: AuthenticatedAdminInventuurRoute,
   AuthenticatedAdminLehedRoute: AuthenticatedAdminLehedRoute,
@@ -1890,7 +1471,6 @@ const AuthenticatedFableRouteWithChildren =
 interface AuthenticatedRouteRouteChildren {
   AuthenticatedAdminRoute: typeof AuthenticatedAdminRouteWithChildren
   AuthenticatedFableRoute: typeof AuthenticatedFableRouteWithChildren
-  AuthenticatedHinnakiriRoute: typeof AuthenticatedHinnakiriRoute
   AuthenticatedSalesRoute: typeof AuthenticatedSalesRoute
   AuthenticatedUudisedKiirpostRoute: typeof AuthenticatedUudisedKiirpostRoute
 }
@@ -1898,7 +1478,6 @@ interface AuthenticatedRouteRouteChildren {
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedAdminRoute: AuthenticatedAdminRouteWithChildren,
   AuthenticatedFableRoute: AuthenticatedFableRouteWithChildren,
-  AuthenticatedHinnakiriRoute: AuthenticatedHinnakiriRoute,
   AuthenticatedSalesRoute: AuthenticatedSalesRoute,
   AuthenticatedUudisedKiirpostRoute: AuthenticatedUudisedKiirpostRoute,
 }
@@ -1941,7 +1520,6 @@ const rootRouteChildren: RootRouteChildren = {
   SlugRoute: SlugRoute,
   ArtisRoute: ArtisRoute,
   AuthRoute: AuthRoute,
-  AvalehtV2Route: AvalehtV2Route,
   BrandRoute: BrandRoute,
   BrandDemoRoute: BrandDemoRoute,
   DemoAnthropicSkillRoute: DemoAnthropicSkillRouteWithChildren,
@@ -1949,35 +1527,22 @@ const rootRouteChildren: RootRouteChildren = {
   DocumentationRoute: DocumentationRoute,
   FactoryRoute: FactoryRoute,
   FinnfoamRoute: FinnfoamRoute,
-  KalkulaatorRoute: KalkulaatorRoute,
   KasulikkuRoute: KasulikkuRoute,
   KertRoute: KertRoute,
   KkkRoute: KkkRoute,
-  KkkDotenDotmdRoute: KkkDotenDotmdRoute,
-  KkkDotmdRoute: KkkDotmdRoute,
-  KkkDotruDotmdRoute: KkkDotruDotmdRoute,
   KontaktRoute: KontaktRoute,
   LahendusedRoute: LahendusedRoute,
-  McpRoute: McpRoute,
   PrivaatsuspoliitikaRoute: PrivaatsuspoliitikaRoute,
   ProductsRoute: ProductsRoute,
   ResellersRoute: ResellersRoute,
   SellersRoute: SellersRoute,
   SertifikaadidRoute: SertifikaadidRoute,
-  SertifikaadidDotmdRoute: SertifikaadidDotmdRoute,
-  SitemapLehedDotxmlRoute: SitemapLehedDotxmlRoute,
-  SitemapDotlanguagesDotxmlRoute: SitemapDotlanguagesDotxmlRoute,
   SoojaMajaPakettRoute: SoojaMajaPakettRoute,
   TehasRoute: TehasRoute,
   TestheroRoute: TestheroRoute,
   UudisedRoute: UudisedRoute,
-  VordlusRoute: VordlusRoute,
   WarmotechRoute: WarmotechRoute,
-  Char91DotwellKnownChar93OauthProtectedResourceRoute:
-    Char91DotwellKnownChar93OauthProtectedResourceRoute,
   AndmedBrandRoute: AndmedBrandRoute,
-  KalkulaatorHooneRoute: KalkulaatorHooneRoute,
-  KalkulaatorHooneV2Route: KalkulaatorHooneV2Route,
   KasulikkuSlugRoute: KasulikkuSlugRoute,
   LahendusedSlugRoute: LahendusedSlugRoute,
   ProductsSlugRoute: ProductsSlugRoute,
@@ -1986,20 +1551,12 @@ const rootRouteChildren: RootRouteChildren = {
   TootedWarmotechAkendeleRoute: TootedWarmotechAkendeleRoute,
   UudisedSlugRoute: UudisedSlugRoute,
   WarmotechSlugRoute: WarmotechSlugRoute,
-  WarmotechOptimaatorRoute: WarmotechOptimaatorRoute,
-  ApiPublicOpenapiDotjsonRoute: ApiPublicOpenapiDotjsonRoute,
-  KasulikkuMdSlugRoute: KasulikkuMdSlugRoute,
-  SertifikaadidMdSlugRoute: SertifikaadidMdSlugRoute,
   TootedFinnfoamSlugRoute: TootedFinnfoamSlugRoute,
   TootedFinnfoamAjaluguRoute: TootedFinnfoamAjaluguRoute,
   TootedFinnfoamGroupRoute: TootedFinnfoamGroupRoute,
   TootedFinnfoamPirRoute: TootedFinnfoamPirRoute,
   TootedFinnfoamVundamendivormidRoute: TootedFinnfoamVundamendivormidRoute,
   TootedFinnfoamXpsRoute: TootedFinnfoamXpsRoute,
-  ApiPublicV1EnvelopeRoute: ApiPublicV1EnvelopeRoute,
-  ApiPublicV1EpsCompareRoute: ApiPublicV1EpsCompareRoute,
-  ApiPublicV1HouseRoute: ApiPublicV1HouseRoute,
-  ApiPublicV1WarmotechRoute: ApiPublicV1WarmotechRoute,
   TootedFinnfoamPirIdRoute: TootedFinnfoamPirIdRoute,
   TootedFinnfoamPirPaigaldusjuhendRoute: TootedFinnfoamPirPaigaldusjuhendRoute,
 }
@@ -2007,12 +1564,3 @@ export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
 
-import type { getRouter } from './router.tsx'
-import type { startInstance } from './start.ts'
-declare module '@tanstack/react-start' {
-  interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
-    config: Awaited<ReturnType<typeof startInstance.getOptions>>
-  }
-}

@@ -1,8 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useQueryClient } from "@tanstack/react-query";
-import { useServerFn } from "@tanstack/react-start";
 import { useEffect, useState } from "react";
-import { supabase } from "@/integrations/supabase/client";
+import { pb } from "@/lib/pb";
 import { canEditHero, getHeroConfig, saveHeroConfig } from "@/lib/hero.functions";
 import { clampSeconds, type HeroConfig, type HeroMode, type HeroSlide } from "@/lib/hero";
 import { DEFAULT_HERO, HeroSlideshow, heroQuery } from "@/components/HeroSlideshow";
@@ -11,7 +10,7 @@ import { HeroGallery } from "@/components/HeroGallery";
 import { ConfirmAction } from "@/components/admin/ConfirmAction";
 
 export const Route = createFileRoute("/_authenticated/admin/hero")({
-  head: () => ({ meta: [{ title: "Avalehe slaidid — Estplast admin" }, { name: "description", content: "Staff hero slideshow settings." }, { property: "og:title", content: "Avalehe slaidid — Estplast" }, { property: "og:description", content: "Staff hero slideshow settings." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [{ title: "Avalehe slaidid — Estplast admin" }, { name: "description", content: "Staff hero slideshow settings." }, { name: "robots", content: "noindex, nofollow" }] }),
   component: HeroAdmin,
 });
 
@@ -35,8 +34,6 @@ async function compress(file: File): Promise<string> {
 }
 
 function HeroAdmin() {
-  const check = useServerFn(canEditHero);
-  const save = useServerFn(saveHeroConfig);
   const qc = useQueryClient();
   const [state, setState] = useState<"loading" | "signedout" | "denied" | "ok">("loading");
   const [cfg, setCfg] = useState<HeroConfig>(DEFAULT_HERO);
@@ -47,15 +44,14 @@ function HeroAdmin() {
 
   useEffect(() => {
     (async () => {
-      const { data } = await supabase.auth.getSession();
-      if (!data.session) return setState("signedout");
-      const r = await check().catch(() => ({ allowed: false }));
+      if (!pb.authStore.isValid) return setState("signedout");
+      const r = await canEditHero().catch(() => ({ allowed: false }));
       if (!r.allowed) return setState("denied");
       const saved = await getHeroConfig();
       if (saved) setCfg(saved);
       setState("ok");
     })();
-  }, [check]);
+  }, []);
 
   if (state === "loading") return <Shell><p>Laen…</p></Shell>;
   if (state === "signedout") return <Shell><p>Logi sisse töötaja kontoga.</p><Link to="/auth" className="mt-4 inline-block font-bold text-accent underline">Logi sisse →</Link></Shell>;
@@ -91,7 +87,7 @@ function HeroAdmin() {
   async function onSave() {
     setMsg("Salvestan…");
     try {
-      await save({ data: { ...cfg, seconds: clampSeconds(cfg.seconds) } });
+      await saveHeroConfig({ ...cfg, seconds: clampSeconds(cfg.seconds) });
       await qc.invalidateQueries({ queryKey: heroQuery.queryKey });
       setMsg("Salvestatud — avaleht kasutab nüüd neid slaide.");
     } catch { setMsg("Salvestamine ebaõnnestus."); }

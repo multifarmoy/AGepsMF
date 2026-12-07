@@ -5,14 +5,11 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { useTr, type Tri } from "@/lib/i18n";
 import { PageHero, heroButton } from "@/components/PageHero";
-import { WarmotechOptimizer } from "@/components/WarmotechOptimizer";
 import { Button } from "@/components/ui/button";
-import { Calculator } from "lucide-react";
-import hero from "@/assets/hero-slides/Multilayernaujas_5_kood_made_work.jpg.asset.json";
-import site from "@/assets/warmotech-wt2-kood.made.work.jpg.asset.json";
-import mframe from "@/assets/warmotech-mframe-profiliai-2160x800-kood.made.work.jpg.asset.json";
-import pro from "@/assets/warmotech-prosystem-profilis-gelt-kood.made.work.jpg.asset.json";
-
+const hero = { url: "/assets/hero-slides/Multilayernaujas_5_kood_made_work.jpg" } as const;
+const site = { url: "/assets/warmotech-wt2-kood.made.work.jpg" } as const;
+const mframe = { url: "/assets/warmotech-mframe-profiliai-2160x800-kood.made.work.jpg" } as const;
+const pro = { url: "/assets/warmotech-prosystem-profilis-gelt-kood.made.work.jpg" } as const;
 const W = "https://www.warmotech.com/et/";
 const sales = [
   { name: "Ferenc Traksler", phone: "+372 510 0494" },
@@ -107,7 +104,6 @@ function Page() {
         lede={tr({ et: "Termoraamid ja profiilid, millega aken või lükanduks paigaldatakse soojustuskihti — ilma külmasillata. Küsi hinda otse müüjalt.", en: "Thermal frames and profiles for installing a window or sliding door in the insulation layer — without a cold bridge. Ask our sales team for a price.", ru: "Терморамы и профили для монтажа окна или раздвижной двери в слой утеплителя — без мостика холода. Цену уточните у продавца." })}
         image={{ src: site.url, alt: tr({ et: "Warmotechi termoraamid ja konsoolid aknaava ümber", en: "Warmotech thermal frames and brackets around a window opening", ru: "Терморамы и консоли Warmotech вокруг оконного проёма" }) }}
         actions={<>
-          <Button asChild variant="outline" className="h-auto min-h-14 whitespace-normal border-band-foreground/50 bg-band/70 py-3 text-band-foreground hover:bg-band hover:text-band-foreground"><Link to="/warmotech/optimaator"><Calculator />{tr({ et: "Ava projekti optimaator", en: "Open project optimator", ru: "Открыть оптиматор проекта", lv: "Atvērt projekta optimatoru" })}</Link></Button>
           <Button asChild className="h-auto min-h-14 whitespace-normal bg-band-foreground px-7 py-3 text-lg font-bold text-band hover:bg-band-foreground/90"><Link to="/kontakt">{tr({ et: "Küsi pakkumist", en: "Request a quote", ru: "Запросить цену", lv: "Pieprasīt cenu" })}</Link></Button>
           <a href={W + "productsforwindows"} target="_blank" rel="noopener noreferrer" className={heroButton("photo", "secondary")}>warmotech.com ↗</a>
         </>}
@@ -144,7 +140,6 @@ function Page() {
                   </dl>
                   <div className="mt-4 flex flex-wrap gap-3">
                     {p.page && <Link to="/warmotech/$slug" params={{ slug: p.page }} className="rounded-sm border-2 border-accent px-4 py-3 font-bold uppercase">{tr({ et: "Loe lähemalt →", en: "Read more →", ru: "Подробнее →" })}</Link>}
-                    {p.page && <a href="#optimaator" className="rounded-sm border-2 border-border px-4 py-3 font-bold uppercase">{tr({ et: "Arvuta kogus ↓", en: "Calculate amount ↓", ru: "Рассчитать количество ↓" })}</a>}
                     <a
                       href={`tel:${sales[0].phone.replace(/\s/g, "")}`}
                       className="rounded-sm bg-accent px-4 py-3 font-bold uppercase text-accent-foreground"
@@ -166,8 +161,6 @@ function Page() {
           </div>
         ))}
       </section>
-
-      <WarmotechOptimizer />
 
       <section className="container-editorial py-12 md:py-16">
         <img

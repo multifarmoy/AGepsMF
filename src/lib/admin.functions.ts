@@ -1,47 +1,87 @@
-import { createServerFn } from "@tanstack/react-start";
-import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
+import { pb, assertSales, currentStaffUser } from "./pb";
 
-/** Whether the signed-in account may use the staff dashboard (sales role). */
-export const getAdminAccess = createServerFn({ method: "GET" })
-  .middleware([requireSupabaseAuth])
-  .handler(async ({ context }) => {
-    const { data } = await context.supabase.rpc("has_role", { _user_id: context.userId, _role: "sales" });
-    const email = (context.claims as { email?: string }).email ?? null;
-    return { allowed: !!data, email };
-  });
+/** Whether the signed-in PocketBase account has the sales role. */
+export async function getAdminAccess(): Promise<{ allowed: boolean; email: string | null }> {
+  const user = currentStaffUser();
+  if (!user) return { allowed: false, email: null };
+  try {
+    const refreshed = await pb.collection("users").authRefresh();
+    const rec = refreshed.record as { email?: string; role?: string };
+    return { allowed: rec.role === "sales", email: rec.email ?? null };
+  } catch {
+    pb.authStore.clear();
+    return { allowed: false, email: null };
+  }
+}
 
-/** Numbers for the dashboard home tiles. */
-export const getAdminOverview = createServerFn({ method: "GET" })
-  .middleware([requireSupabaseAuth])
-  .handler(async ({ context }) => {
-    const db = context.supabase;
-    const { data: ok } = await db.rpc("has_role", { _user_id: context.userId, _role: "sales" });
-    if (!ok) throw new Error("Forbidden");
-    const week = new Date(Date.now() - 7 * 86400000).toISOString();
-    const count = async (q: PromiseLike<{ count: number | null }>) => (await q).count ?? 0;
-    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
-    const [newLeads, leadsWeek, posts, viewsWeek, downloadsWeek, contactWeek, contactAll, hero] = await Promise.all([
-      count(db.from("calculator_quote_requests").select("id", { count: "exact", head: true }).eq("status", "new")),
-      count(db.from("calculator_quote_requests").select("id", { count: "exact", head: true }).gte("created_at", week)),
-      count(db.from("quick_posts").select("id", { count: "exact", head: true }).eq("published", true)),
-      count(db.from("page_events").select("id", { count: "exact", head: true }).eq("kind", "view").gte("created_at", week)),
-      count(db.from("page_events").select("id", { count: "exact", head: true }).eq("kind", "download").gte("created_at", week)),
-      count(supabaseAdmin.from("contact_submissions").select("id", { count: "exact", head: true }).gte("created_at", week)),
-      count(supabaseAdmin.from("contact_submissions").select("id", { count: "exact", head: true })),
-      db.from("site_settings").select("value, updated_at").eq("key", "hero").maybeSingle(),
+/** Overview tile counts for Töölaud (PocketBase collections + Plausible analytics link). */
+export async function getAdminOverview() {
+  assertSales();
+  const weekIso = new Date(Date.now() - 7 * 86400_000).toISOString().replace("T", " ").slice(0, 19);
+
+  const countOf = async (collection: string, filter = "") => {
+    try {
+      const res = await pb.collection(collection).getList(1, 1, { filter, fields: "id" });
+      return res.totalItems;
+    } catch {
+      return 0;
+    }
+  };
+
+  const [newInquiries, contactWeek, contactAll, posts, productsCount, inventoryCount, pagesCount, heroList] =
+    await Promise.all([
+      countOf("inquiries", 'status = "new"'),
+      countOf("inquiries", `kind = "contact" && created >= "${weekIso}"`),
+      countOf("inquiries", 'kind = "contact"'),
+      countOf("news", "published = true"),
+      countOf("products"),
+      countOf("inventory_files"),
+      countOf("pages"),
+      pb
+        .collection("hero_slides")
+        .getList(1, 1, { filter: 'key = "hero"' })
+        .catch(() => ({ items: [] })),
     ]);
-    const slides = (hero.data?.value as { slides?: unknown[] } | null)?.slides?.length ?? null;
-    return { newLeads, leadsWeek, posts, viewsWeek, downloadsWeek, contactWeek, contactAll, heroSlides: slides, heroUpdated: hero.data?.updated_at ?? null, linkedin: !!(process.env["LOVABLE_API_KEY"] && process.env["LINKEDIN_API_KEY"]) };
-  });
 
-/** Latest contact-form messages (stored server-only; read with the service role after the sales check). */
-export const listContactMessages = createServerFn({ method: "GET" })
-  .middleware([requireSupabaseAuth])
-  .handler(async ({ context }) => {
-    const { data: ok } = await context.supabase.rpc("has_role", { _user_id: context.userId, _role: "sales" });
-    if (!ok) throw new Error("Forbidden");
-    const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
-    const { data, error } = await supabaseAdmin.from("contact_submissions").select("id, name, email, phone, message, created_at").order("created_at", { ascending: false }).limit(200);
-    if (error) throw new Error("Unable to load messages");
-    return data;
+  const heroRow = heroList.items[0] as { slides?: unknown[]; updated?: string } | undefined;
+  const heroSlides = Array.isArray(heroRow?.slides) ? heroRow.slides.length : null;
+  const heroUpdated = heroRow?.updated ?? null;
+
+  return {
+    newInquiries,
+    contactWeek,
+    contactAll,
+    posts,
+    productsCount,
+    inventoryCount,
+    pagesCount,
+    heroSlides,
+    heroUpdated,
+  };
+}
+
+export type ContactMessageRow = {
+  id: string;
+  name: string;
+  email: string;
+  phone: string;
+  message: string;
+  created_at: string;
+};
+
+/** Latest contact-form messages from PocketBase `inquiries` (kind="contact"). */
+export async function listContactMessages(): Promise<ContactMessageRow[]> {
+  assertSales();
+  const records = await pb.collection("inquiries").getFullList({
+    filter: 'kind = "contact"',
+    sort: "-created",
   });
+  return records.map((r) => ({
+    id: r.id,
+    name: String(r.name ?? ""),
+    email: String(r.email ?? ""),
+    phone: String(r.phone ?? ""),
+    message: String(r.message ?? ""),
+    created_at: String(r.created ?? new Date().toISOString()),
+  }));
+}

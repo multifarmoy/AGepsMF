@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
-import { Calculator, Download, ArrowUpRight, FileText } from "lucide-react";
+import { Download, ArrowUpRight, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteLayout } from "@/components/SiteLayout";
 import { PageHero, heroButton } from "@/components/PageHero";
@@ -26,8 +26,7 @@ export function BrandProductPage({ p }: { p: BrandProductView }) {
       image={{ src: p.heroImage, alt: "" }}
       actions={<><a href={`tel:${p.contact.phone.replace(/\s/g, "")}`} className={heroButton("photo")}>☎ {p.contact.name} · {p.contact.phone}</a>
         <Link to="/kontakt" className={heroButton("photo", "secondary")}>{tr({ et: "Küsi pakkumist", en: "Request a quote", ru: "Запросить предложение" , lv: "Pieprasīt cenu" })}</Link>
-        {p.brand === "Warmotech" ? <Button asChild variant="outline" className="h-auto min-h-14 whitespace-normal border-band-foreground/50 bg-band/70 py-3 text-band-foreground hover:bg-band hover:text-band-foreground"><Link to="/warmotech/optimaator"><Calculator />{tr({ et: "Ava lõike- ja tellimuse optimaator", en: "Open cutting and order optimator", ru: "Открыть оптиматор раскроя и заказа", lv: "Atvērt griešanas un pasūtījuma optimatoru" })}</Link></Button>
-          : <Button asChild variant="outline" className="h-auto min-h-14 whitespace-normal border-band-foreground/50 bg-band/70 py-3 text-band-foreground hover:bg-band hover:text-band-foreground"><Link to="/kasulikku/$slug" params={{ slug: "eps-ja-xps-koormus-ja-soojustusnaitajad" }}><FileText />{tr({ et: "Võrdle EPS-i ja XPS-i", en: "Compare EPS and XPS", ru: "Сравнить EPS и XPS", lv: "Salīdzināt EPS un XPS" })}</Link></Button>}
+        {p.brand === "Finnfoam" && <Button asChild variant="outline" className="h-auto min-h-14 whitespace-normal border-band-foreground/50 bg-band/70 py-3 text-band-foreground hover:bg-band hover:text-band-foreground"><Link to="/kasulikku/$slug" params={{ slug: "eps-ja-xps-koormus-ja-soojustusnaitajad" }}><FileText />{tr({ et: "Võrdle EPS-i ja XPS-i", en: "Compare EPS and XPS", ru: "Сравнить EPS и XPS", lv: "Salīdzināt EPS un XPS" })}</Link></Button>}
       </>}
     />
     {p.brand === "Finnfoam" && <FinnfoamSubnav current="xps" />}
@@ -63,7 +62,7 @@ export function BrandProductPage({ p }: { p: BrandProductView }) {
 }
 
 export function productHead(o: { title: string; description: string; url: string; image: string; brand: string }) {
-  const abs = `https://estplastdemo.lovable.app${o.image}`;
+  const abs = `https://estplast.ee${o.image}`;
   return {
     meta: [{ title: o.title }, { name: "description", content: o.description }, { property: "og:title", content: o.title }, { property: "og:description", content: o.description }, { property: "og:type", content: "product" }, { name: "twitter:card", content: "summary_large_image" }, { property: "og:image", content: abs }, { name: "twitter:image", content: abs }],
     scripts: [{ type: "application/ld+json", children: JSON.stringify({ "@context": "https://schema.org", "@type": "Product", name: o.title.split(" — ")[0], description: o.description, image: abs, url: o.url, brand: { "@type": "Brand", name: o.brand }, offers: { "@type": "Offer", seller: { "@type": "Organization", name: "Estplast Tootmine OÜ" }, availability: "https://schema.org/InStock", priceSpecification: { "@type": "PriceSpecification", priceCurrency: "EUR" } } }) }],
