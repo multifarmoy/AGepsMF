@@ -1,0 +1,215 @@
+{
+  "Laki 30, Tallinn": {
+    "latitude": 59.411565,
+    "longitude": 24.674404,
+    "matchedAddress": "Harju maakond, Tallinn, Mustamäe linnaosa, Laki tn 30",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Viadukti 30, Tallinn": {
+    "latitude": 59.417189,
+    "longitude": 24.759339,
+    "matchedAddress": "Harju maakond, Tallinn, Kesklinna linnaosa, Viadukti tn 30",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Vana Narva mnt 30, Maardu": {
+    "latitude": 59.452601,
+    "longitude": 24.966488,
+    "matchedAddress": "Harju maakond, Maardu linn, Vana-Narva mnt 30",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Peterburi tee 71, Tallinn": {
+    "latitude": 59.431332,
+    "longitude": 24.835651,
+    "matchedAddress": "Harju maakond, Tallinn, Lasnamäe linnaosa, Peterburi tee 71",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Kadaka tee 65, Tallinn": {
+    "latitude": 59.41441,
+    "longitude": 24.674601,
+    "matchedAddress": "Harju maakond, Tallinn, Mustamäe linnaosa, Kadaka tee 65",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Peterburi tee 64, Tallinn": null,
+  "Pärnu mnt 558, Laagri": {
+    "latitude": 59.342183,
+    "longitude": 24.613989,
+    "matchedAddress": "Harju maakond, Saue vald, Laagri alevik, Pärnu mnt 558",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Paldiski mnt 33a, Keila": {
+    "latitude": 59.318249,
+    "longitude": 24.406613,
+    "matchedAddress": "Harju maakond, Keila linn, Paldiski mnt 33a",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Veerme 31, 11625 Tallinn": {
+    "latitude": 59.392676,
+    "longitude": 24.608612,
+    "matchedAddress": "Harju maakond, Tallinn, Haabersti linnaosa, Veerme tn 31",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Ranna tee 6, Tabasalu, 76901": {
+    "latitude": 59.424798,
+    "longitude": 24.542047,
+    "matchedAddress": "Harju maakond, Harku vald, Tabasalu alevik, Ranna tee 6",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Tulbi tee 4, Viimsi, 74001": {
+    "latitude": 59.501651,
+    "longitude": 24.849133,
+    "matchedAddress": "Harju maakond, Viimsi vald, Viimsi alevik, Tulbi tee 4",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Tallinna mnt 8a, Aruküla, 75327": {
+    "latitude": 59.371114,
+    "longitude": 25.078471,
+    "matchedAddress": "Harju maakond, Raasiku vald, Aruküla alevik, Tallinna mnt 8a",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Ringtee 2, Rakvere": {
+    "latitude": 59.349214,
+    "longitude": 26.336846,
+    "matchedAddress": "Lääne-Viru maakond, Rakvere vald, Taaravainu küla, Ringtee 2",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Tallinna mnt 40, Loksa": {
+    "latitude": 59.579123,
+    "longitude": 25.724203,
+    "matchedAddress": "Harju maakond, Loksa linn, Tallinna tn 40",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Võidu 93, Rakvere": {
+    "latitude": 59.34468,
+    "longitude": 26.375788,
+    "matchedAddress": "Lääne-Viru maakond, Rakvere linn, Võidu tn 93",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Ahtme 117, Kohtla-Järve": null,
+  "Narva mnt 141, Jõhvi": {
+    "latitude": 59.363361,
+    "longitude": 27.450733,
+    "matchedAddress": "Ida-Viru maakond, Jõhvi vald, Jõhvi linn, Narva mnt 141",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Tartu mnt 14, Jõhvi": {
+    "latitude": 59.354024,
+    "longitude": 27.409411,
+    "matchedAddress": "Ida-Viru maakond, Jõhvi vald, Jõhvi linn, Tartu mnt 14",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Rahu 4, Narva": {
+    "latitude": 59.374553,
+    "longitude": 28.155913,
+    "matchedAddress": "Ida-Viru maakond, Narva linn, Rahu tn 4",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Järveküla tee 87, Kohtla-Järve": {
+    "latitude": 59.403251,
+    "longitude": 27.297757,
+    "matchedAddress": "Ida-Viru maakond, Kohtla-Järve linn, Järve linnaosa, Järveküla tee 87",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Kaare 35c, Türi": {
+    "latitude": 58.811921,
+    "longitude": 25.401425,
+    "matchedAddress": "Järva maakond, Türi vald, Türi linn, Kaare tn 35c",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Tallinna mnt 75b, Uuemõisa": {
+    "latitude": 58.939715,
+    "longitude": 23.575367,
+    "matchedAddress": "Lääne maakond, Haapsalu linn, Uuemõisa alevik, Tallinna mnt 81",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Tallinna mnt 68a, Uuemõisa": {
+    "latitude": 58.937838,
+    "longitude": 23.575164,
+    "matchedAddress": "Lääne maakond, Haapsalu linn, Uuemõisa küla, Tallinna mnt 68a",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Ringtee 69, Tartu": {
+    "latitude": 58.360944,
+    "longitude": 26.674731,
+    "matchedAddress": "Tartu maakond, Kambja vald, Räni alevik, Lääneringtee 27",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Riia 140a, Tartu": {
+    "latitude": 58.357587,
+    "longitude": 26.685692,
+    "matchedAddress": "Tartu maakond, Tartu linn, Tartu linn, Riia tn 140a",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Kalda tee 3, Tartu": {
+    "latitude": 58.372129,
+    "longitude": 26.755096,
+    "matchedAddress": "Tartu maakond, Tartu linn, Tartu linn, Kalda tee 3",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Reinu tee 29a, Viljandi": null,
+  "Papiniidu 5, Pärnu": {
+    "latitude": 58.375297,
+    "longitude": 24.553248,
+    "matchedAddress": "Pärnu maakond, Pärnu linn, Pärnu linn, Papiniidu tn 5",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Riia mnt 108b, Pärnu": {
+    "latitude": 58.369132,
+    "longitude": 24.552331,
+    "matchedAddress": "Pärnu maakond, Pärnu linn, Pärnu linn, Riia mnt 108b",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Jaama 12a, Põlva": {
+    "latitude": 58.063223,
+    "longitude": 27.071571,
+    "matchedAddress": "Põlva maakond, Põlva vald, Põlva linn, Jaama tn 12a",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Põlluvahe tee 2, Sikassaare": {
+    "latitude": 58.267617,
+    "longitude": 22.508137,
+    "matchedAddress": "Saare maakond, Saaremaa vald, Sikassaare küla, Põlluvahe tn 2",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Viljandi 80a, Valga": {
+    "latitude": 57.791792,
+    "longitude": 26.035617,
+    "matchedAddress": "Valga maakond, Valga vald, Valga linn, Viljandi tn 80a",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  },
+  "Pärna 48, Antsla, 66404": {
+    "latitude": 57.824676,
+    "longitude": 26.52035,
+    "matchedAddress": "Võru maakond, Antsla vald, Antsla linn, Pärna tn 48",
+    "source": "https://inaadress.maaamet.ee/inaadress/gazetteer",
+    "checkedAt": "2026-11-27"
+  }
+}

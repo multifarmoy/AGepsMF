@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /brand
+
+Sitemap: https://estplastdemo.lovable.app/sitemap.xml
+Sitemap: https://estplastdemo.lovable.app/sitemap.languages.xml
+Sitemap: https://estplastdemo.lovable.app/sitemap-lehed.xml

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Estplast new website — presentation for marketing</title>
+<meta name="description" content="Estplast Tootmine new website: starting point, philosophy, site map, files, strengths, weaknesses and visual direction options.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F4EF;--fg:#172019;--muted:#55605a;--brand:#124D2C;--brand2:#1e6b40;--line:#d9d6cc;--card:#fff;--sky:#bfe3f5;--warn:#9a3b1b}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 Inter,system-ui,sans-serif;color:var(--fg);background:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Archivo Black",Inter,sans-serif;text-transform:uppercase;line-height:1.05;letter-spacing:-.01em;margin:0 0 .5em}
+h1{font-size:clamp(40px,7vw,84px)}
+h2{font-size:clamp(28px,4vw,44px);color:var(--brand)}
+h3{font-size:20px}
+section{padding:64px 0;border-top:2px solid var(--line)}
+.hatch{background-image:repeating-linear-gradient(45deg,rgba(18,77,44,.06) 0 1px,transparent 1px 12px)}
+header.hero{padding:72px 0 56px}
+.kicker{display:inline-block;font-weight:700;letter-spacing:.18em;font-size:13px;text-transform:uppercase;border:2px solid var(--brand);color:var(--brand);padding:4px 12px;border-radius:99px;margin-bottom:24px}
+.lead{font-size:21px;max-width:760px;color:var(--muted)}
+.tag{color:var(--brand)}
+.grid{display:grid;gap:20px}
+@media(min-width:760px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--card);border:2px solid var(--line);border-radius:4px;padding:22px}
+.card.brand{background:var(--brand);color:#fff;border-color:var(--brand)}
+.card.brand h3{color:#fff}
+.num{font-family:"Archivo Black";font-size:44px;color:var(--brand);line-height:1}
+.card.brand .num{color:#fff}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--brand);color:#fff;font-weight:600}
+.scroll{overflow-x:auto;border:2px solid var(--line)}
+.score{font-weight:700;color:var(--warn);white-space:nowrap}
+ul{padding-left:1.2em}li{margin:.3em 0}
+.shot{border:2px solid var(--line);border-radius:4px;overflow:hidden;background:var(--card)}
+.shot img{display:block;width:100%;height:auto}
+.shot p{margin:0;padding:10px 14px;font-weight:600;font-size:15px}
+.tree{font-family:ui-monospace,Menlo,monospace;font-size:15px;background:var(--card);border:2px solid var(--line);padding:20px;white-space:pre;overflow-x:auto;line-height:1.7}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:#e3efe7;color:var(--brand);text-transform:uppercase;letter-spacing:.06em}
+.pill.no{background:#f6e3dc;color:var(--warn)}
+.cta{background:var(--sky);padding:56px 0}
+.cta h2{color:var(--fg)}
+footer{padding:28px 0;font-size:14px;color:var(--muted)}
+a{color:var(--brand2)}
+@media print{section{break-inside:avoid;padding:32px 0}.hero{padding:32px 0}body{font-size:13px}}
+</style>
+</head>
+<body>
+
+<header class="hero hatch">
+ <div class="wrap">
+  <h1>New website.</h1>
+  <p class="lead">Estplast is more than an EPS board maker — we are the local expert for the whole building envelope: <b>Estplast EPS</b> + <b>Finnfoam XPS</b> + <b>Warmotech thermal profiles</b>. The new site sells that system, not individual cubic metres. The key decision in this document is the visual direction (section 8).</p>
+ </div>
+</header>
+
+<section>
+ <div class="wrap">
+  <h2>1. Starting point: the old site (2019)</h2>
+  <p>The old estplast.ee held valuable technical material (DWG/PDF details, Declarations of Performance, EPDs), but its foundations were stuck in 2019.</p>
+  <div class="scroll"><table>
+   <tr><th>Area</th><th>Score</th><th>Main problem</th><th>Business impact</th></tr>
+   <tr><td>Design &amp; usability</td><td class="score">4 / 10</td><td>Three duplicate menus, a dead “Foundations” link, low-quality logo</td><td>Dated first impression, contacts hard to find</td></tr>
+   <tr><td>Mobile</td><td class="score">—</td><td>Product data opened in a PDF frame that fails on phones</td><td>Product specs invisible on site</td></tr>
+   <tr><td>Google (SEO)</td><td class="score">3 / 10</td><td>Pages declared as English, no headings, no descriptions</td><td>Product pages don’t appear in search</td></tr>
+   <tr><td>AI search (ChatGPT, Google AI)</td><td class="score">3.5 / 10</td><td>Figures locked in PDFs, no structured data</td><td>AI assistants don’t quote Estplast</td></tr>
+   <tr><td>Technology &amp; security</td><td class="score">4 / 10</td><td>2019 page builder, admin e-mail publicly exposed</td><td>Security and spam risk</td></tr>
+  </table></div>
+ </div>
+</section>
+
+<section class="hatch">
+ <div class="wrap">
+  <h2>2. Philosophy of the new site</h2>
+  <div class="grid g4">
+   <div class="card brand"><div class="num">01</div><h3>Whole system</h3>From foundation to window opening: EPS + XPS + Warmotech under one roof.</div>
+   <div class="card"><div class="num">02</div><h3>Sales first</h3>Sales team and contacts one click away on every page. Enquiries land in a sales dashboard.</div>
+   <div class="card"><div class="num">03</div><h3>Sun-proof</h3>Large type, strong contrast and big buttons — readable on a building site in bright sunlight.</div>
+   <div class="card"><div class="num">04</div><h3>Open data</h3>λD, compressive strength, fire class and packaging right on the page — readable by Google and AI.</div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>3. The new site at a glance</h2>
+  <div class="grid g3">
+   <div class="shot"><img src="home.jpg" alt="Home page" loading="lazy"><p>Home</p></div>
+   <div class="shot"><img src="products.jpg" alt="Products" loading="lazy"><p>Products</p></div>
+   <div class="shot"><img src="kasulikku.jpg" alt="Guides" loading="lazy"><p>Kasulikku (guides)</p></div>
+   <div class="shot"><img src="warmotech.jpg" alt="Warmotech" loading="lazy"><p>Warmotech</p></div>
+   <div class="shot"><img src="finnfoam.jpg" alt="Finnfoam" loading="lazy"><p>Finnfoam XPS</p></div>
+   <div class="card brand"><h3>Languages</h3>Estonian · English · Russian<br><br><h3>Modes</h3>Light by default, dark on request.</div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>4. Site map</h2>
+  <div class="tree">/                        Home — envelope trio, hot products, news
+├── /products            All products by application + technical tables
+│   ├── /tooted/eps        Estplast own production (EPS)
+│   ├── /tooted/finnfoam   Finnfoam XPS for foundations and ground
+│   └── /tooted/warmotech  Window and door thermal profiles
+├── /kasulikku           Guides, construction details, DWG/PDF downloads
+├── /kkk                 FAQ — “how to choose: which product is for me”
+├── /uudised             News + LinkedIn posts
+├── /sellers             Team — direct contacts
+├── /resellers           Where to buy — resellers by county
+├── /kontakt             Enquiry form
+├── Staff only           Sales dashboard · News quick post
+└── Optional additions
+    ├── a) Calculators     EPS quantity by house dimensions, U-value
+    └── b) Warmotech       Thermal profile optimiser + cutting list with brackets</div>
+
+  <h3 style="margin-top:32px">Where the SEO / GEO information lives</h3>
+  <div class="grid g3">
+   <div class="card"><h3>On every product page</h3>Specs as real text and tables (λD, kPa, sizes, R-values, packaging) plus structured product data that Google and AI assistants read directly.</div>
+   <div class="card"><h3>/llms.txt</h3>A plain summary of the company, products and pages written for AI assistants (ChatGPT, Perplexity, Google AI).</div>
+   <div class="card"><h3>/data/*.md</h3>Full product fact sheets per brand — <i>estplast-eps</i>, <i>finnfoam</i>, <i>warmotech</i> — in clean text for AI crawlers.</div>
+   <div class="card"><h3>/sitemap.xml + robots.txt</h3>Tells Google which pages exist and that they may be indexed.</div>
+   <div class="card"><h3>/kkk and /kasulikku</h3>Question-and-answer and guide pages marked up so Google can show them as direct answers.</div>
+   <div class="card"><h3>Page titles &amp; descriptions</h3>Every page has its own title, description and sharing preview, in the right language.</div>
+  </div>
+ </div>
+</section>
+
+<section class="hatch">
+ <div class="wrap">
+  <h2>5. Files available to users</h2>
+  <div class="grid g4">
+   <div class="card"><h3>DoP</h3>Declarations of Performance as a clear PDF button on every product.</div>
+   <div class="card"><h3>EPD</h3>Environmental Product Declarations for green tenders (BREEAM / LEED).</div>
+   <div class="card"><h3>DWG + PDF</h3>Standard construction details for architects and designers.</div>
+   <div class="card"><h3>Guides</h3>Installation guides as web pages and PDF, plus packaging tables.</div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>6. Benefits, strengths, weaknesses</h2>
+  <div class="grid g3">
+   <div class="card"><h3>For marketing</h3><ul>
+    <li>Quick post from a phone: photo + text, live in about a minute</li>
+    <li>Photos shrunk automatically to ~300 KB</li>
+    <li>Enquiries collected in a sales dashboard, Excel export</li>
+    <li>Ready for sharing to LinkedIn</li></ul></div>
+   <div class="card"><h3>Strengths</h3><ul>
+    <li>Fast loading, works on every device</li>
+    <li>Product data readable by Google and AI</li>
+    <li>Three languages, page-aware language switch</li>
+    <li>Unique whole-system offer in the market</li></ul></div>
+   <div class="card"><h3>Weaknesses / open</h3><ul>
+    <li>E-mail notifications need a sender domain</li>
+    <li>Automatic LinkedIn sync awaits LinkedIn approval</li>
+    <li>More real factory and site photos needed</li>
+    <li>Quick posts are Estonian only</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="hatch">
+ <div class="wrap">
+  <h2>7. What’s new in the content</h2>
+  <div class="grid g2">
+   <div class="shot"><img src="uudised.jpg" alt="News page with LinkedIn posts" loading="lazy"><p>LinkedIn → News</p></div>
+   <div class="shot"><img src="product-eps100.jpg" alt="EPS 100 product page with technical data" loading="lazy"><p>Product page: PDF data on the page itself</p></div>
+  </div>
+  <div class="grid g3" style="margin-top:20px">
+   <div class="card"><h3>LinkedIn → News</h3><ul>
+    <li>Estplast LinkedIn posts appear on the news page, each with its own page</li>
+    <li>Translated into Estonian, English and Russian</li>
+    <li>Quick posts and LinkedIn in one date-sorted feed, identical cards</li>
+    <li>Small LinkedIn mark + “View on LinkedIn” button</li>
+    <li>Quick posts can also be shared to LinkedIn (once connected)</li></ul></div>
+   <div class="card"><h3>PDFs → readable by Google</h3><ul>
+    <li>Data sheets and DoPs rewritten as page text and tables</li>
+    <li>λD, compressive strength, sizes, R-values and packaging on the product page</li>
+    <li>Every figure shows its source and check date</li>
+    <li>Guides re-typeset for reading; original PDF stays downloadable</li></ul></div>
+   <div class="card"><h3>Sharp vector graphics (SVG)</h3><ul>
+    <li>Official Warmotech logo redrawn as a sharp vector</li>
+    <li>Estplast, Finnfoam and Warmotech cards in one green style</li>
+    <li>Application icons (façade, roof, floor, foundation) as vectors</li>
+    <li>Crisp on every screen, almost zero weight</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>8. Choosing the visual direction</h2>
+  <p class="lead" style="margin-bottom:24px">The main decision: which visual direction to take forward. We recommend the finished build (A); three alternatives for comparison.</p>
+  <div class="grid g4">
+   <div class="shot" style="border-color:var(--brand);border-width:3px"><img src="home.jpg" alt="A — current build" loading="lazy"><p><span class="pill">Recommended</span><br>A · Industrial engineering — current finished site</p></div>
+   <div class="shot"><img src="alt-curved.jpg" alt="B — curved corporate" loading="lazy"><p>B · Curved corporate</p></div>
+   <div class="shot"><img src="alt-blobs.jpg" alt="C — fluid blobs" loading="lazy"><p>C · Fluid blobs</p></div>
+   <div class="shot"><img src="alt-measured.jpg" alt="D — measured engineering" loading="lazy"><p>D · Measured engineering</p></div>
+  </div>
+  <div class="scroll" style="margin-top:24px"><table>
+   <tr><th>Criterion</th><th>A · Current</th><th>B · Curved</th><th>C · Blobs</th><th>D · Measured</th></tr>
+   <tr><td>Audience</td><td>Builders, designers, buyers</td><td>General B2B</td><td>Homeowners</td><td>Builders, designers</td></tr>
+   <tr><td>Readable in sunlight</td><td>Very good (large type, strong contrast)</td><td>Average</td><td>Weak (pastel)</td><td>Good (dark green on white)</td></tr>
+   <tr><td>Technical data up front</td><td>Yes, tables and drawings</td><td>Partly</td><td>No</td><td>Yes, spec table</td></tr>
+   <tr><td>Sales contacts up front</td><td>Every page</td><td>Contact page</td><td>Contact page</td><td>Contact page</td></tr>
+  </table></div>
+  <div class="card brand" style="margin-top:20px"><h3>Recommendation: A</h3>Engineering authority + active selling + the whole building envelope. Single elements from the alternatives (e.g. a key-figures strip) can be borrowed without changing direction.</div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="wrap">
+  <h2>Next steps</h2>
+  <div class="grid g3">
+   <div class="card"><div class="num">1</div><h3>E-mail</h3>Confirm the sender address so enquiries reach the sales team’s inbox.</div>
+   <div class="card"><div class="num">2</div><h3>LinkedIn</h3>Connect the Estplast company page for automatic sharing.</div>
+   <div class="card"><div class="num">3</div><h3>Hosting</h3>Decide: own server or cloud. The IT guide is ready.</div>
+  </div>
+ </div>
+</section>
+
+<footer><div class="wrap">Estplast Tootmine OÜ · Tiigi 1, 74117 Maardu · <a href="mailto:estplast@estplast.ee">estplast@estplast.ee</a> · <a href="/">View the new site →</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,514 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+@import "leaflet/dist/leaflet.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Desktop step: tablet portrait (up to 1024 px) keeps the full hero height,
+   so "desktop" starts one laptop width above the largest tablet. */
+@theme {
+  --breakpoint-desktop: 68.75rem;
+}
+
+.reseller-map { height: 440px; position: relative; z-index: 0; background: var(--muted); }
+@media (min-width: 768px) { .reseller-map { height: 520px; } }
+.reseller-map .leaflet-popup-content-wrapper,
+.reseller-map .leaflet-popup-tip,
+.reseller-map .leaflet-control-attribution,
+.reseller-map .leaflet-bar a { background: var(--card); color: var(--card-foreground); }
+.reseller-map .leaflet-popup-content { margin: 18px; line-height: 1.5; }
+.reseller-map .leaflet-popup-content a { color: var(--accent); }
+.reseller-map .leaflet-popup-close-button { color: var(--card-foreground); }
+.reseller-map .leaflet-bar a:hover { background: var(--muted); }
+.reseller-map .leaflet-control-attribution { white-space: normal; }
+.reseller-pin { background: var(--band); border: 3px solid var(--band-foreground); border-radius: 50%; box-shadow: 0 1px 5px var(--ink); }
+.reseller-pin:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.reseller-popup-item + .reseller-popup-item { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+.reseller-popup-item strong, .reseller-popup-item span, .reseller-popup-item a { display: block; overflow-wrap: break-word; }
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-body-soft: var(--body-soft);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--card-foreground);
+  --color-primary: var(--accent);
+  --color-primary-foreground: var(--accent-foreground);
+  --color-brand: var(--brand);
+  --color-brand-soft: var(--brand-soft);
+  --color-band: var(--band);
+  --color-band-foreground: var(--band-foreground);
+  --color-sky: var(--sky);
+  --color-sky-foreground: var(--sky-foreground);
+  --color-sky-deep: var(--sky-deep);
+  --color-thermal-cold: var(--thermal-cold);
+  --color-thermal-mid: var(--thermal-mid);
+  --color-thermal-warm: var(--thermal-warm);
+  --color-worse: var(--worse);
+
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Archivo Black", "Inter", ui-sans-serif, sans-serif;
+}
+
+:root {
+  --radius: 0.25rem;
+  --paper: oklch(0.97 0.005 85);
+  --ink: oklch(0.18 0.008 250);
+  --background: oklch(0.97 0.005 85);
+  --foreground: oklch(0.16 0.01 150);
+  --card: oklch(0.99 0.003 85);
+  --card-foreground: oklch(0.16 0.01 150);
+  --muted: oklch(0.93 0.012 150);
+  --muted-foreground: oklch(0.38 0.015 150);
+  /* Small secondary lines on cards: darker than muted so thin strokes stay crisp on beige. */
+  --body-soft: oklch(0.28 0.012 150);
+  --border: oklch(0.85 0.015 150);
+  /* Dark forest green — derived from estplast.ee menu green, darkened */
+  --brand: oklch(0.36 0.09 150);
+  --brand-soft: oklch(0.88 0.05 150);
+  --accent: oklch(0.36 0.09 150);
+  --accent-foreground: oklch(0.98 0.003 85);
+  /* Large green surfaces (photo heroes, top bars): deep green with white text in both modes */
+  --band: oklch(0.36 0.09 150);
+  --band-foreground: oklch(0.99 0.003 85);
+  /* Clear-sky blue — used on the closing CTA band */
+  --sky: oklch(0.754 0.139 233);
+  --sky-foreground: oklch(0.18 0.008 250);
+  --sky-deep: oklch(0.5 0.119 243);
+  /* Temperature scale for wall sections and surface-temperature bars (data colours, same in both modes) */
+  --thermal-cold: oklch(0.56 0.16 262);
+  --thermal-mid: oklch(0.84 0.12 80);
+  --thermal-warm: oklch(0.66 0.16 45);
+  /* "Worse than the other option" figures */
+  --worse: oklch(0.5 0.15 45);
+}
+
+.dark {
+  /* Dark green background per request */
+  --background: oklch(0.22 0.05 150);
+  --foreground: oklch(0.98 0.005 85);
+  --paper: oklch(0.22 0.05 150);
+  --ink: oklch(0.98 0.005 85);
+  --card: oklch(0.27 0.05 150);
+  --card-foreground: oklch(0.98 0.005 85);
+  --muted: oklch(0.3 0.04 150);
+  --muted-foreground: oklch(0.82 0.02 150);
+  --body-soft: oklch(0.92 0.012 150);
+  --border: oklch(1 0 0 / 18%);
+  --brand: oklch(0.7 0.13 150);
+  --brand-soft: oklch(0.35 0.06 150);
+  --accent: oklch(0.78 0.14 150);
+  --accent-foreground: oklch(0.18 0.04 150);
+  /* Light green is for small accents only at night; big bands stay deep green */
+  --band: oklch(0.29 0.07 150);
+  --band-foreground: oklch(0.98 0.005 85);
+  /* Deeper sky at night so the band doesn't glare */
+  --sky: oklch(0.78 0.16 220);
+  --sky-foreground: oklch(0.16 0.02 250);
+  --sky-deep: oklch(0.6 0.17 225);
+  --worse: oklch(0.75 0.14 50);
+}
+
+/* Third visitor theme: neutral carbon surfaces, with Estplast green accents and brand bands retained.
+   The original .dark palette above is deliberately untouched. */
+.dark.carbon {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.98 0 0);
+  --paper: oklch(0.145 0 0);
+  --ink: oklch(0.98 0 0);
+  --card: oklch(0.19 0 0);
+  --card-foreground: oklch(0.98 0 0);
+  --muted: oklch(0.23 0 0);
+  --muted-foreground: oklch(0.8 0 0);
+  --body-soft: oklch(0.9 0 0);
+  --brand-soft: oklch(0.23 0 0);
+}
+
+/* Public secondary copy uses the catalogue's crisp body-soft contrast.
+   Keep disabled controls and white-on-green/photo copy unchanged.
+   Target text utilities rather than remapping muted-foreground: diagrams and
+   decorative backgrounds using that token must retain their original colors.
+   In-page navigation (breadcrumbs, wayfinding) is handled by the site-chrome
+   rule below; the in-content nav exclusion stays because page menus there keep
+   their own hierarchy. */
+.public-content :is(.text-muted-foreground, .text-foreground\/80, .text-foreground\/85, .text-foreground\/70, .text-foreground\/75, .text-foreground\/60):not(:where(nav *, nav, [disabled], [disabled] *, [aria-disabled="true"], [aria-disabled="true"] *, .bg-band, .bg-band *, .text-band-foreground, .text-band-foreground *)) {
+  color: var(--body-soft);
+}
+.public-content :is(.guide-photo figcaption, .guide-figref, .guide-figure figcaption, .guide-facts dt, .guide-toc .guide-toc-sub a, .guide-gallery figcaption) {
+  color: var(--body-soft);
+}
+
+/* Site header and footer menus use the same crisp contrast as public body copy.
+   White-on-green buttons, disabled language choices and hover states keep their
+   original colors; staff dashboards and personal-card chrome are not site-chrome. */
+.site-chrome :is(.text-muted-foreground, .text-foreground\/80, .text-foreground\/85, .text-foreground\/70, .text-foreground\/75, .text-foreground\/60):not(:where([disabled], [disabled] *, .bg-band, .bg-band *, .text-band-foreground, .text-band-foreground *)) {
+  color: var(--body-soft);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html, body { overflow-x: clip; }
+  html {
+    scroll-behavior: smooth;
+    font-size: 17px;
+  }
+  @media (min-width: 768px) {
+    html { font-size: 18px; }
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-weight: 450;
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 900;
+    letter-spacing: -0.025em;
+    line-height: 0.98;
+    text-transform: none;
+    text-wrap: balance;
+    hyphens: manual;
+  }
+  p { font-weight: 450; }
+  strong, b { font-weight: 700; }
+}
+
+@utility container-editorial {
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  max-width: 80rem;
+}
+
+/* Landing page: readable on a phone in bright outdoor light.
+   Bigger body text, heavier weight, and a darker muted text colour. */
+@media (max-width: 767px) {
+  .landing {
+    --muted-foreground: oklch(0.28 0.015 150);
+    font-weight: 500;
+  }
+  .dark .landing { --muted-foreground: oklch(0.86 0.015 150); }
+  .dark.carbon .landing { --muted-foreground: oklch(0.84 0 0); }
+}
+
+/* Hero headline: keep whole words intact at every screen width
+   (a fixed 108px display size split "SOOJUSTUS," mid-word on laptops). */
+.hero-title {
+  font-size: clamp(1.8rem, 10vw, 2.7rem);
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: none;
+}
+.hero-copy {
+  container-type: inline-size;
+}
+.hero-verbs {
+  /* one row: 5.0cqi keeps "arendame · toodame · testime" inside the column */
+  white-space: nowrap;
+  font-size: min(0.45em, 5cqi);
+  letter-spacing: 0.02em;
+  color: var(--accent);
+}
+html[lang="ru"] .hero-verbs {
+  /* russian words run ~33% wider: 3.8cqi keeps the same single row */
+  font-size: min(0.34em, 3.8cqi);
+}
+/* Latvian's SILTUMIZOLĀCIJĀ and its verb row need their own whole-word fit. */
+html[lang="lv"] h1.hero-title {
+  font-size: clamp(1.35rem, 7.2vw, 2.7rem);
+}
+html[lang="lv"] .hero-verbs {
+  font-size: min(0.41em, 4.4cqi);
+}
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: clamp(2.7rem, 6.1vw, 96px);
+  }
+  html[lang="lv"] h1.hero-title {
+    font-size: clamp(2.2rem, 5vw, 78px);
+  }
+}
+
+/* Short landscape screens (tablets, small laptops, phones on their side):
+   size big headlines by screen height so the hero fits above the fold. */
+@media (orientation: landscape) and (max-height: 900px) and (min-width: 640px) {
+  h1.hero-title {
+    font-size: max(1.8rem, min(6.1vw, 8.2vh, 96px));
+  }
+  .hero-pad { padding-top: 1.75rem; gap: 2rem; }
+  main h1.font-display:not(.hero-title):not(.fit-h1):not(.hero-h1) {
+    font-size: clamp(2rem, 8.5vh, 4.5rem);
+    line-height: 0.95;
+  }
+}
+
+/* Desktop (≥1100px): every hero reads at about half the tablet height.
+   PageHero passes both headline sizes as custom properties; the query picks one. */
+.hero-h1 { font-size: var(--hero-fs); }
+@media (min-width: 1100px) {
+  .hero-h1 { font-size: var(--hero-fs-desktop); }
+  h1.hero-title { font-size: clamp(2rem, 3.2vw, 2.6rem); }
+  html[lang="lv"] h1.hero-title { font-size: clamp(1.7rem, 2.8vw, 2.3rem); }
+}
+
+/* Tell browsers we ship our own light and dark themes,
+   so "force dark" modes (DuckDuckGo, Samsung, Chrome flags) leave colours alone. */
+:root { color-scheme: light; }
+.dark { color-scheme: dark; }
+
+
+
+@utility dashed-bg {
+  background-image: repeating-linear-gradient(
+    45deg,
+    color-mix(in oklab, var(--brand) 20%, transparent) 0 2px,
+    transparent 2px 12px
+  );
+}
+
+@utility dashed-bg-strong {
+  background-image: repeating-linear-gradient(
+    45deg,
+    color-mix(in oklab, var(--brand) 34%, transparent) 0 2px,
+    transparent 2px 10px
+  );
+}
+
+@utility dashed-bg-sky {
+  background-image: repeating-linear-gradient(
+    45deg,
+    color-mix(in oklab, var(--sky-deep) 26%, transparent) 0 2px,
+    transparent 2px 14px
+  );
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.fade-up { animation: fade-up 0.8s ease-out both; }
+.fade-up-delay-1 { animation: fade-up 0.8s ease-out 0.1s both; }
+.fade-up-delay-2 { animation: fade-up 0.8s ease-out 0.2s both; }
+.fade-up-delay-3 { animation: fade-up 0.8s ease-out 0.3s both; }
+.marquee-track { animation: marquee 28s linear infinite; }
+
+/* Fable "Precision + Warmth" demo scope — only applies under /fable (sign-in area) */
+.fable {
+  --background: #F6F4EF;
+  --paper: #F6F4EF;
+  --foreground: #172019;
+  --ink: #172019;
+  --card: #FFFFFF;
+  --card-foreground: #172019;
+  --muted: #E7EEE8;
+  --muted-foreground: #536158;
+  --border: #CBD5CD;
+  --brand: #124D2C;
+  --brand-soft: #E7EEE8;
+  --accent: #124D2C;
+  --accent-foreground: #FFFFFF;
+  --radius: 0.375rem;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Independent Estplast material-led comparison. */
+.anthropic-demo {
+  --background: oklch(0.985 0.003 160);
+  --foreground: oklch(0.25 0.024 160);
+  --card: oklch(1 0 0);
+  --card-foreground: var(--foreground);
+  --muted: oklch(0.93 0.01 160);
+  --muted-foreground: oklch(0.46 0.028 160);
+  --border: oklch(0.85 0.014 160);
+  --accent: oklch(0.4 0.075 160);
+  --accent-foreground: oklch(1 0 0);
+  --brand: var(--accent);
+  --brand-soft: var(--muted);
+  --ring: var(--accent);
+  --input: var(--border);
+  --secondary: var(--muted);
+  --secondary-foreground: var(--foreground);
+  --photo-foreground: oklch(1 0 0);
+  --photo-scrim: oklch(0.16 0.018 160 / 46%);
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --demo-gap: 1.5rem;
+  --demo-space: 4.5rem;
+  --demo-control: 2.75rem;
+  --demo-radius: 0.25rem;
+  --demo-title: 3rem;
+  --demo-heading: 2rem;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  letter-spacing: 0;
+}
+.anthropic-demo :is(h1,h2,h3,h4) { font-family: var(--font-display); letter-spacing: 0; font-weight: 600; line-height: 1.12; }
+.anthropic-demo :is(a,button):focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.anthropic-demo .ad-container { width: min(100%, 76rem); margin-inline: auto; padding-inline: var(--demo-gap); }
+.anthropic-demo .ad-section { padding-block: var(--demo-space); scroll-margin-top: 5rem; }
+.anthropic-demo .ad-title { font-size: var(--demo-title); max-width: 13ch; }
+.anthropic-demo .ad-heading { font-size: var(--demo-heading); }
+.anthropic-demo .ad-button { min-height: var(--demo-control); padding-inline: var(--demo-gap); border-radius: var(--demo-radius); font-size: 1rem; box-shadow: none; }
+.anthropic-demo .ad-hero { position: relative; min-height: 34rem; display: flex; align-items: center; }
+.anthropic-demo .ad-hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 64% center; }
+.anthropic-demo .ad-hero-content { position: relative; padding-block: var(--demo-space); }
+.anthropic-demo .ad-hero-copy { max-width: 27rem; }
+.anthropic-demo .ad-factory-hero { color: var(--photo-foreground); }
+.anthropic-demo .ad-factory-hero::after { content: ""; position: absolute; inset: 0; background: var(--photo-scrim); }
+.anthropic-demo .ad-factory-hero .ad-hero-content { z-index: 1; }
+.anthropic-demo .ad-product-hero .ad-hero-photo { object-position: left center; }
+.anthropic-demo .ad-product-hero .ad-hero-content { padding-block: 5rem; }
+.anthropic-demo .ad-area { min-height: 3.5rem; justify-content: flex-start; border-radius: var(--demo-radius); font-size: 1rem; padding-inline: 1rem; }
+.anthropic-demo .ad-product-row { min-height: 6rem; }
+.anthropic-demo .ad-photo { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+@media (min-width: 768px) {
+  .anthropic-demo { --demo-gap: 2.5rem; --demo-space: 5.5rem; --demo-title: 4rem; --demo-heading: 2.5rem; }
+  .anthropic-demo .ad-hero { min-height: 35rem; }
+}
+@media (max-width: 767px) {
+  .anthropic-demo .ad-product-hero .ad-hero-photo { object-position: 37% center; opacity: 0.42; }
+  .anthropic-demo .ad-hero { min-height: 31rem; }
+  .anthropic-demo .ad-title { font-size: 2.75rem; }
+}
+@media (prefers-reduced-motion: reduce) { .anthropic-demo *, .anthropic-demo *::before, .anthropic-demo *::after { scroll-behavior: auto; transition: none; } }
+
+/* Machine- and human-readable technical data pages */
+.data-doc { font-size: 1.0625rem; line-height: 1.6; overflow-wrap: break-word; }
+.data-doc h1 { font-family: var(--font-display); font-size: 2.5rem; text-transform: uppercase; margin: 2rem 0 1rem; }
+.data-doc h2 { font-family: var(--font-display); font-size: 1.875rem; text-transform: uppercase; margin: 2.5rem 0 .75rem; border-top: 2px solid var(--border); padding-top: 1.25rem; }
+.data-doc h3, .data-doc h4 { font-weight: 700; font-size: 1.25rem; margin: 1.5rem 0 .5rem; }
+.data-doc p, .data-doc ul { margin: .5rem 0; }
+.data-doc ul { list-style: disc; padding-left: 1.5rem; }
+.data-doc a { color: var(--accent); text-decoration: underline; font-weight: 600; }
+.data-doc table { display: block; overflow-x: auto; max-width: 100%; border-collapse: collapse; margin: .75rem 0; font-size: 1rem; }
+.data-doc th, .data-doc td { border: 1px solid var(--border); padding: .4rem .6rem; text-align: left; vertical-align: top; }
+.data-doc th { background: var(--secondary); }
+
+/* Long-form guides: native reading order, illustrated properties and accessible tables. */
+.guide-title { letter-spacing: 0; line-height: 1.12; overflow-wrap: break-word; }
+.guide-article { max-width: 68rem; font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.75; letter-spacing: 0; }
+.guide-article > p, .guide-article > ul, .guide-article > ol { max-width: 72ch; margin-block: 1.25rem; }
+.guide-article ol { list-style: decimal; padding-left: 1.5rem; }
+.guide-article li { margin-block: .6rem; padding-left: .25rem; }
+.guide-article pre { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; margin-block: 1.5rem; font: inherit; }
+.guide-article pre code { font: inherit; }
+.guide-article hr { border: 0; border-top: 1px solid var(--border); margin-block: 2rem; }
+.guide-article a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.guide-article h2, .guide-article h3, .guide-article h4 { letter-spacing: 0; line-height: 1.25; overflow-wrap: break-word; }
+.guide-article h2 { font-size: 1.65rem; }
+.guide-article h3 { font-size: 1.25rem; margin-block: 2rem .75rem; }
+.guide-article h4 { font-size: 1.125rem; margin-block: 1.5rem .5rem; }
+.guide-article > p > img { display: block; max-width: 100%; max-height: 32rem; width: auto; height: auto; object-fit: contain; margin-block: 2rem; }
+.guide-photo { margin-block: 2rem; max-width: 34rem; }
+.guide-photo img { display: block; max-width: 100%; max-height: 20rem; width: auto; height: auto; object-fit: contain; border: 2px solid var(--border); border-radius: 2px; background: var(--card); }
+.guide-photo figcaption { margin-top: 0.5rem; font-size: 0.875rem; color: var(--muted-foreground); }
+/* "Open in calculator" links inside consumer guides. */
+.guide-article .guide-cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-block: 1.5rem 2rem; }
+.guide-article .guide-cta a { display: inline-flex; align-items: center; min-height: 3rem; padding: .65rem 1.25rem; border: 2px solid var(--band); border-radius: 2px; background: var(--band); color: var(--band-foreground); font-weight: 700; font-size: .95rem; text-decoration: none; text-transform: uppercase; letter-spacing: .03em; }
+.guide-article .guide-cta a + a { background: transparent; color: var(--foreground); border-color: var(--foreground); }
+.guide-article .guide-cta a:hover { opacity: .9; }
+.guide-article blockquote { max-width: 76ch; border-left: 4px solid var(--accent); padding: .25rem 1.25rem; margin-block: 1.5rem 2rem; background: var(--muted); }
+.guide-properties { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; margin-block: 1.5rem 3rem; }
+.guide-property { min-width: 0; border-top: 1px solid var(--border); padding-top: 1.25rem; }
+.guide-property img { width: 5rem; height: 5rem; object-fit: contain; }
+.guide-property h3 { margin-block: 1rem .75rem; }
+.guide-property p { margin-block: .75rem; }
+.guide-table-scroll { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; margin-block: 2rem 1rem; border: 1px solid var(--border); }
+.guide-table-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.guide-article .guide-table-scroll table { display: table; width: 100%; min-width: 42rem; margin: 0; overflow: visible; font-size: .95rem; line-height: 1.5; }
+.guide-article caption { text-align: left; padding: 1rem; font-weight: 700; background: var(--muted); caption-side: top; }
+.guide-article th, .guide-article td { padding: .85rem 1rem; overflow-wrap: normal; }
+.guide-article thead th { background: var(--accent); color: var(--accent-foreground); }
+.guide-article tbody th { font-weight: 700; background: var(--muted); }
+.guide-article tbody tr:nth-child(even) td { background: var(--muted); }
+.guide-article h2 { scroll-margin-top: 6rem; }
+.guide-article h3, .guide-article h4 { scroll-margin-top: 6rem; }
+.guide-article > h2:first-child { border-top: 0; padding-top: 0; margin-top: 0; }
+.guide-article > blockquote:first-child { margin-top: 0; }
+.guide-article pre:has(> code.language-table) { white-space: pre; overflow-x: auto; overflow-wrap: normal; font-family: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace); font-size: .85rem; line-height: 1.5; background: var(--muted); border: 1px solid var(--border); padding: 1rem 1.25rem; }
+.guide-article pre:has(> code.language-table) code { font: inherit; }
+.guide-article td strong { color: var(--accent); }
+.guide-article td { font-variant-numeric: tabular-nums; }
+.guide-figref { display: flex; flex-wrap: wrap; gap: .25rem .5rem; align-items: baseline; max-width: 76ch; margin-block: 1rem 1.5rem; padding: .6rem 1rem; border: 1px dashed var(--border); border-radius: 2px; font-size: .95rem; line-height: 1.5; color: var(--muted-foreground); }
+.guide-figref strong, .guide-figref em { color: var(--foreground); font-weight: 600; font-style: normal; }
+.guide-figref a { white-space: nowrap; }
+/* Technical drawings re-cut from manufacturer PDFs (white drawing paper in both colour modes). */
+.guide-figure { max-width: 52rem; margin-block: 1.75rem 2.25rem; }
+.guide-figure img { display: block; width: 100%; height: auto; max-height: 40rem; object-fit: contain; border: 1px solid var(--border); border-radius: 2px; }
+.guide-figure-small { max-width: 22rem; }
+.guide-figure figcaption { margin-top: .6rem; font-size: .95rem; line-height: 1.5; color: var(--muted-foreground); }
+.guide-figures { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 1.5rem; margin-block: 1.5rem 2.5rem; }
+.guide-figures .guide-figure { margin: 0; }
+.guide-facts { display: flex; flex-wrap: wrap; gap: .75rem; }
+.guide-facts > div { border: 2px solid var(--border); background: var(--background); padding: .5rem .9rem; border-radius: 2px; }
+.guide-facts dt { font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .15em; color: var(--muted-foreground); }
+.guide-facts dd { font-weight: 600; }
+.guide-toc { list-style: none; padding: 0; margin: 0; font-size: .95rem; line-height: 1.4; }
+.guide-toc li { margin: 0; }
+.guide-toc a { display: block; padding: .35rem 0 .35rem .75rem; border-left: 2px solid var(--border); color: var(--foreground); text-decoration: none; }
+.guide-toc a:hover, .guide-toc a:focus-visible { border-left-color: var(--accent); color: var(--accent); }
+.guide-toc .guide-toc-sub a { padding-left: 1.5rem; font-size: .875rem; color: var(--muted-foreground); }
+@media print {
+  body:has(.guide-page) header, body:has(.guide-page) footer, .guide-noprint { display: none !important; }
+  .guide-page .container-editorial { display: block; padding: 0; }
+  .guide-article { max-width: none; font-size: 11pt; }
+  .guide-article a { color: inherit; }
+  .guide-table-scroll { overflow: visible; border: 0; }
+  .guide-article .guide-table-scroll table { min-width: 0; font-size: 9pt; }
+  .guide-article table, .guide-article tr, .guide-figref, .guide-figure { break-inside: avoid; }
+  .guide-article h2, .guide-article h3 { break-after: avoid; }
+  .guide-article thead th { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+@media (max-width: 1023px) { .guide-properties { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 639px) {
+  .guide-properties { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .guide-property img { float: left; width: 3.5rem; height: 3.5rem; margin-right: 1rem; }
+  .guide-property h3 { min-height: 3.5rem; display: flex; align-items: center; margin-top: 0; }
+  .guide-property p { clear: both; }
+  .guide-article h2 { font-size: 1.4rem; }
+  .guide-article .guide-table-scroll table { font-size: 1rem; }
+}
+.guide-article .guide-caption { font-weight: 700; font-size: .95rem; margin-block: 2rem .5rem; color: var(--foreground); }
+.guide-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-block: 2rem; }
+.guide-gallery figure { margin: 0; min-width: 0; }
+.guide-gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 2px solid var(--border); border-radius: 2px; background: var(--card); }
+.guide-gallery figcaption { margin-top: 0.5rem; font-size: 0.875rem; line-height: 1.4; color: var(--muted-foreground); }
+@media (max-width: 640px) { .guide-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Calculator pages: no casual copying outside form fields (see NoCopy). */
+.no-copy { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.no-copy input, .no-copy textarea, .no-copy select, .no-copy [contenteditable="true"] { -webkit-user-select: text; user-select: text; }
+@media print {
+  body:has(.wt-report) header, body:has(.wt-report) footer, .wt-noprint { display: none !important; }
+  .wt-report { font-size: 10pt; }
+  .wt-report .wt-bar { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .wt-report section { break-inside: avoid-page; }
+}

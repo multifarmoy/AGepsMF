@@ -1,0 +1,675 @@
+{
+  "version": 1,
+  "sdk_version": "3.6.0",
+  "path": "/mcp",
+  "auth": {
+    "type": "none"
+  },
+  "mcp": {
+    "server": {
+      "name": "estplast-refresh",
+      "version": "0.1.0",
+      "title": "ESTplast Refresh"
+    },
+    "tools": [
+      {
+        "name": "list_products",
+        "title": "List Estplast boards and materials",
+        "description": "List Estplast EPS boards (slugs, λD, strength, thicknesses) for compare_eps_boards, and material ids for the house calculators.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "compare_eps_boards",
+        "title": "Compare EPS boards",
+        "description": "Compare 1–4 Estplast EPS boards on a simple box-house wall or plinth: U-value, inner surface temperature, heat loss, heating power and a recommended board (same figures as estplast /vordlus).",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "inside": {
+              "type": "number",
+              "minimum": -60,
+              "maximum": 60
+            },
+            "outside": {
+              "$ref": "#/properties/inside"
+            },
+            "length": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "width": {
+              "$ref": "#/properties/length"
+            },
+            "height": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "boards": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "slug": {
+                    "type": "string"
+                  },
+                  "mm": {
+                    "type": "number",
+                    "minimum": 1,
+                    "maximum": 1000
+                  }
+                },
+                "required": [
+                  "slug",
+                  "mm"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 4
+            },
+            "referenceU": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 10,
+              "default": 1.2
+            },
+            "zone": {
+              "type": "string",
+              "enum": [
+                "wall",
+                "plinth"
+              ]
+            }
+          },
+          "required": [
+            "inside",
+            "outside",
+            "length",
+            "width",
+            "height",
+            "boards"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "estimate_house_insulation",
+        "title": "Whole-house insulation estimate",
+        "description": "From house length+width (or perimeter), wall height, window share and existing U-values: whole-house U before/after, EPS thickness for the wall target U, EPS m³, packs and winter heat loss.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "length": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "width": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "perimeter": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10000
+            },
+            "wallHeight": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 5.2
+            },
+            "footprint": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "roofArea": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "floorArea": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "windowArea": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "windowPct": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 90
+            },
+            "windowCount": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10000
+            },
+            "windowW": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 20
+            },
+            "windowH": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 20
+            },
+            "wallU": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 10,
+              "default": 1.2
+            },
+            "material": {
+              "type": "string",
+              "default": "epsSilver"
+            },
+            "mm": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1000
+            },
+            "targetU": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 5
+            },
+            "windowU": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10,
+              "default": 2.7
+            },
+            "windowUAfter": {
+              "$ref": "#/properties/windowU"
+            },
+            "roofU": {
+              "$ref": "#/properties/windowU",
+              "default": 0.6
+            },
+            "roofUAfter": {
+              "$ref": "#/properties/windowU"
+            },
+            "floorU": {
+              "$ref": "#/properties/windowU",
+              "default": 0.5
+            },
+            "floorUAfter": {
+              "$ref": "#/properties/windowU"
+            },
+            "groundFactor": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 0.5
+            },
+            "indoor": {
+              "type": "number",
+              "minimum": -60,
+              "maximum": 60,
+              "default": 21
+            },
+            "winter": {
+              "type": "number",
+              "minimum": -60,
+              "maximum": 60,
+              "default": -3
+            }
+          },
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "calculate_layer_buildup",
+        "title": "Wall, roof or floor build-up",
+        "description": "U-value, insulation m³, packs and Warmotech metres for a wall/roof/floor/foundation layer build-up (material ids from list_products).",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "part": {
+              "type": "string",
+              "enum": [
+                "wall",
+                "roof",
+                "floor",
+                "foundation"
+              ]
+            },
+            "layers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "materialId": {
+                    "type": "string"
+                  },
+                  "mm": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1000
+                  }
+                },
+                "required": [
+                  "materialId",
+                  "mm"
+                ],
+                "additionalProperties": false
+              },
+              "maxItems": 12
+            },
+            "geometry": {
+              "type": "object",
+              "properties": {
+                "grossArea": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1000000
+                },
+                "windowCount": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100000
+                },
+                "windowW": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 50
+                },
+                "windowH": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 50
+                },
+                "balconies": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 10000
+                },
+                "recessDepth": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 20
+                },
+                "floorHeight": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 20
+                },
+                "perimeter": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100000
+                },
+                "openingArea": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1000000
+                }
+              },
+              "required": [
+                "grossArea",
+                "windowCount",
+                "windowW",
+                "windowH",
+                "balconies",
+                "recessDepth",
+                "floorHeight",
+                "perimeter"
+              ],
+              "additionalProperties": false
+            },
+            "targetU": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10
+            }
+          },
+          "required": [
+            "part",
+            "layers",
+            "geometry",
+            "targetU"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "compare_boards_for_wall",
+        "title": "Compare boards for one wall",
+        "description": "Compare 1–6 insulation boards on the same wall build-up, each at the thickness that reaches targetU: thickness, U, heat loss, m³ and packs.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "layers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "materialId": {
+                    "type": "string"
+                  },
+                  "mm": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1000
+                  }
+                },
+                "required": [
+                  "materialId",
+                  "mm"
+                ],
+                "additionalProperties": false
+              },
+              "maxItems": 12
+            },
+            "geometry": {
+              "type": "object",
+              "properties": {
+                "grossArea": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1000000
+                },
+                "windowCount": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100000
+                },
+                "windowW": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 50
+                },
+                "windowH": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 50
+                },
+                "balconies": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 10000
+                },
+                "recessDepth": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 20
+                },
+                "floorHeight": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 20
+                },
+                "perimeter": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100000
+                },
+                "openingArea": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1000000
+                }
+              },
+              "required": [
+                "grossArea",
+                "windowCount",
+                "windowW",
+                "windowH",
+                "balconies",
+                "recessDepth",
+                "floorHeight",
+                "perimeter"
+              ],
+              "additionalProperties": false
+            },
+            "targetU": {
+              "type": "number",
+              "minimum": 0.05,
+              "maximum": 5
+            },
+            "boards": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "maxItems": 6
+            },
+            "indoor": {
+              "type": "number",
+              "minimum": -60,
+              "maximum": 60,
+              "default": 21
+            },
+            "winter": {
+              "type": "number",
+              "minimum": -60,
+              "maximum": 60,
+              "default": -3
+            }
+          },
+          "required": [
+            "layers",
+            "geometry",
+            "targetU",
+            "boards"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "estimate_warmotech_profiles",
+        "title": "Warmotech profiles and cutting plan",
+        "description": "Warmotech PRO/PRO+ or M FRAME profiles to buy, recommended length mix, screws, adhesive, brackets and cutting plan for window openings given only as outer width × height (mm) and quantity.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "system": {
+              "type": "string",
+              "enum": [
+                "pro",
+                "mframe"
+              ]
+            },
+            "openings": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "maxLength": 40,
+                    "default": ""
+                  },
+                  "width": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 20000
+                  },
+                  "height": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 20000
+                  },
+                  "qty": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 20000
+                  }
+                },
+                "required": [
+                  "width",
+                  "height",
+                  "qty"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 2000
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "pro",
+                "pro_plus"
+              ],
+              "default": "pro_plus"
+            },
+            "height": {
+              "type": "number",
+              "enum": [
+                70,
+                80,
+                90,
+                100
+              ],
+              "default": 80
+            },
+            "wall": {
+              "type": "string",
+              "enum": [
+                "concrete",
+                "ceramic",
+                "silicate",
+                "ceramsite",
+                "aerated"
+              ],
+              "default": "concrete"
+            },
+            "width": {
+              "type": "number",
+              "enum": [
+                150,
+                200,
+                280
+              ],
+              "default": 150
+            },
+            "gap": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 40,
+              "default": 15
+            },
+            "kerf": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 10,
+              "default": 0
+            },
+            "lengths": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 600,
+                "maximum": 6000
+              },
+              "minItems": 1,
+              "maxItems": 4
+            },
+            "joins": {
+              "type": "boolean",
+              "default": true
+            },
+            "corner": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "horizontal_sill",
+                "vertical_jamb"
+              ],
+              "default": "auto"
+            },
+            "supports": {
+              "type": "boolean"
+            },
+            "edges": {
+              "type": "string",
+              "enum": [
+                "frame",
+                "bottom"
+              ],
+              "default": "frame"
+            },
+            "supportMm": {
+              "type": "integer",
+              "minimum": 150,
+              "maximum": 600,
+              "default": 150
+            },
+            "lang": {
+              "type": "string",
+              "enum": [
+                "et",
+                "en",
+                "ru"
+              ],
+              "default": "en",
+              "description": "Language of the parts list."
+            }
+          },
+          "required": [
+            "system",
+            "openings"
+          ],
+          "additionalProperties": false,
+          "$schema": "http://json-schema.org/draft-07/schema#"
+        },
+        "outputSchema": null
+      }
+    ]
+  }
+}

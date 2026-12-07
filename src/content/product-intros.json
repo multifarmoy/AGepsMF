@@ -1,0 +1,281 @@
+{
+  "eps-60": {
+    "et": "EPS 60 on valge plokkplaat katusele ja karkassitarinditele, kus soojustusele langev koormus on väike: katuslaed, vahelaed, välisseinad ja laagide vahele paigaldatav põrand. Tehnilised näitajad: λD ≤0,039 W/(m·K) ja survepinge ≥60 kPa; formaat 1000×1200 mm, paksused 25, 50, 100 ja 150 mm. Fassaadile võta hoopis EPS 60 Fassaad (väiksem plaat 600×1000 mm); soklile ja vundamendile see plaat ei ole mõeldud. Paksuse otsusta koos projekteerijaga.",
+    "ru": "EPS 60 — белая блочная плита для кровли и каркасных конструкций с небольшой нагрузкой на утеплитель: чердачные и междуэтажные перекрытия, наружные стены и пол между лагами. Технические показатели: λD ≤0,039 Вт/(м·К) и прочность на сжатие ≥60 кПа; формат 1000×1200 мм, толщины 25, 50, 100 и 150 мм. Для фасада берите EPS 60 Fassaad (плита 600×1000 мм); для цоколя и фундамента эта марка не предназначена. Толщину согласуйте с проектировщиком.",
+    "vs": [
+      {
+        "slug": "eps-60-silver",
+        "et": "sama survepinge (≥60 kPa), aga grafiitplaat, λD ≤0,032 W/(m·K); paksust 25 mm Silveri real ei ole.",
+        "ru": "та же прочность (≥60 кПа), но графитовая плита, λD ≤0,032 Вт/(м·К); толщины 25 мм в линейке Silver нет.",
+        "en": "same compressive stress (≥60 kPa), but a graphite board, λD ≤0,032 W/(m·K); the Silver range does not include 25 mm thickness.",
+        "lv": "tāds pats spiedes spriegums (≥60 kPa), bet grafīta plāksne, λD ≤0,032 W/(m·K); Silver klāstā nav 25 mm biezuma."
+      }
+    ],
+    "en": "EPS 60 is a white block-cut board for roofs and framed structures where the load on the insulation is low: roof decks, intermediate floors, external walls and floors installed between joists. Key figures: λD ≤0,039 W/(m·K) and compressive stress ≥60 kPa; board size 1000×1200 mm, thicknesses 25, 50, 100 and 150 mm. For façades, choose EPS 60 Fassaad instead (smaller 600×1000 mm board); this board is not intended for plinths or foundations. Agree the thickness with the designer.",
+    "lv": "EPS 60 ir balta, no bloka griezta plāksne jumtiem un karkasa konstrukcijām, kur siltumizolācijas slodze ir neliela: jumta pārsegumiem, starpstāvu pārsegumiem, ārsienām un grīdām starp lāgām. Tehniskie rādītāji: λD ≤0,039 W/(m·K) un spiedes spriegums ≥60 kPa; izmērs 1000×1200 mm, biezumi 25, 50, 100 un 150 mm. Fasādei izvēlieties EPS 60 Fassaad (mazāka plāksne 600×1000 mm); šī plāksne nav paredzēta cokoliem un pamatiem. Biezumu saskaņojiet ar projektētāju."
+  },
+  "eps-60-silver": {
+    "et": "EPS 60 Silver isolatsiooniomadused on võrreldes standardse valge EPS-iga 20% kõrgemad — soojusjuhtivustegur λD 0,032 vs 0,039 W/(m·K).\n\nEPS 60 Silver sobib kasutamiseks hoonete välisseinte soojustamisel, samuti lamekatuste soojustamisel.\n\nESTplasti „Silver“ märgiga EPS plaatide valmistamisel kasutatakse grafiiti sisaldavaid graanuleid, mis peegeldavad soojuskiirgust tagasi. Vähendatud soojusülekanne on efektiivne kütteperioodil sooja sees hoidmiseks ja kuumal perioodil sooja sisse mitte laskmiseks, tagades ühtlasema sisekliima. Seetõttu on see väga hea lahendus elumajade soojustamiseks ning sobib hästi ka ärihoonetele — kõikjale, kus sisekliima kvaliteet on tähtis.\n\nSoojusjuhtivus on soojustusmaterjali tähtsaim näitaja: mida väiksem on soojusjuhtivustegur λ, seda paremate isolatsiooniomadustega on toode. RD näitab soojapidavust antud paksusel — suurem number tähendab paremat soojapidavust.\n\nESTplasti „Silver“ märgiga isolatsiooniplaadid vastavad järjest karmistuvatele soojusisolatsiooninõuetele. Finnfoam Groupi kuuluva ESTplasti EPS, XPS, PIR ja avatäidete paigaldustoodetega aitame komplektselt tõsta hoone energiaklassi, toetudes aastakümnete pikkusele teadus- ja kogemusbaasile.",
+    "ru": "Изоляционные свойства EPS 60 Silver на 20% выше, чем у стандартного белого EPS — теплопроводность λD составляет 0,032 против 0,039 Вт/(м·К).\n\nEPS 60 Silver подходит для утепления наружных стен зданий, а также плоских кровель.\n\nПри производстве плит ESTplast серии Silver используются гранулы с графитом, которые отражают тепловое излучение. Сниженная теплопередача сохраняет тепло в помещениях в отопительный период и защищает от жары летом, обеспечивая стабильный микроклимат. Поэтому это отличное решение как для жилых домов, так и для коммерческих зданий — везде, где важен комфортный микроклимат.\n\nТеплопроводность — важнейший показатель утеплителя: чем ниже коэффициент λ, тем эффективнее теплоизоляция. Показатель RD отражает термическое сопротивление при конкретной толщине — чем выше значение, тем лучше теплозащита.\n\nПлиты ESTplast Silver отвечают всё более строгим требованиям к теплоизоляции. С продукцией компании ESTplast, входящей в Finnfoam Group, — EPS, XPS, PIR и монтажными изделиями для оконных и дверных проёмов — мы помогаем комплексно повысить класс энергоэффективности здания, опираясь на десятилетия научного и практического опыта.",
+    "vs": [
+      {
+        "slug": "eps-60",
+        "et": "sama survepinge, kõrgem λD (≤0,039), lisaks paksus 25 mm.",
+        "ru": "та же прочность, выше λD (≤0,039), есть толщина 25 мм.",
+        "en": "same compressive stress, higher λD (≤0,039), also available in 25 mm thickness.",
+        "lv": "tāds pats spiedes spriegums, augstāks λD (≤0,039), pieejams arī 25 mm biezums."
+      },
+      {
+        "slug": "eps-60-silver-fassaad",
+        "et": "sama λD ja survepinge, aga fassaadi formaat 600×1000 mm ja paksus ka 200 mm.",
+        "ru": "те же λD и прочность, но фасадный формат 600×1000 мм и есть толщина 200 мм.",
+        "en": "same λD and compressive stress, but façade board size 600×1000 mm and also available in 200 mm thickness.",
+        "lv": "tāds pats λD un spiedes spriegums, bet fasādes plāksnes izmērs 600×1000 mm un pieejams arī 200 mm biezums."
+      }
+    ],
+    "en": "EPS 60 Silver insulates 20% better than standard white EPS — thermal conductivity λD 0.032 vs 0.039 W/(m·K).\n\nEPS 60 Silver is suitable for insulating external walls and flat roofs.\n\nESTplast \"Silver\" EPS boards are made from graphite-containing beads that reflect thermal radiation back. Reduced heat transfer is effective at keeping warmth inside during the heating season and preventing heat from entering in hot weather, giving a more even indoor climate. This makes it an excellent choice for homes and well suited to commercial buildings — anywhere indoor climate quality matters.\n\nThermal conductivity is the most important property of an insulation material: the lower the conductivity λ, the better the board insulates. RD shows the thermal resistance at a given thickness — a higher number means better insulation.\n\nESTplast \"Silver\" boards meet increasingly strict thermal insulation requirements. With EPS, XPS, PIR and window and door installation products from ESTplast, part of Finnfoam Group, we help raise a building's energy class as a complete package, backed by decades of research and experience.",
+    "lv": "EPS 60 Silver izolācijas īpašības ir par 20% labākas nekā standarta baltajam EPS — siltumvadītspēja λD 0,032 pret 0,039 W/(m·K).\n\nEPS 60 Silver ir piemērots ēku ārsienu, kā arī plakano jumtu siltināšanai.\n\nESTplast „Silver“ EPS plāksnes ražo no granulām ar grafītu, kas atstaro siltuma starojumu atpakaļ. Samazināta siltuma pārnese apkures sezonā notur siltumu iekšā, bet karstā laikā neļauj karstumam iekļūt, nodrošinot vienmērīgāku iekštelpu klimatu. Tāpēc tas ir ļoti labs risinājums dzīvojamām mājām un labi piemērots arī komercēkām — visur, kur svarīga iekštelpu klimata kvalitāte.\n\nSiltumvadītspēja ir siltumizolācijas materiāla svarīgākais rādītājs: jo zemāka siltumvadītspēja λ, jo labāk plāksne izolē. RD parāda siltumpretestību konkrētā biezumā — lielāks skaitlis nozīmē labāku siltumizolāciju.\n\nESTplast „Silver“ plāksnes atbilst arvien stingrākām siltumizolācijas prasībām. Ar Finnfoam Group sastāvā esošā ESTplast EPS, XPS, PIR un logu un durvju montāžas produktiem mēs kompleksi palīdzam paaugstināt ēkas energoklasi, balstoties uz gadu desmitiem ilgu pētniecības un pieredzes bāzi."
+  },
+  "eps-60-fassaad": {
+    "et": "EPS 60 Fassaad on valge fassaadiplaat uue hoone või fassaadi renoveerimise soojustamiseks (sh karkassis). λD on sama mis tavalisel EPS 60-l (≤0,039 W/(m·K)), survepinge ≥60 kPa; vahe on formaadis: 600×1000 mm ja paksused 50, 100, 150 ja 200 mm, et plaati oleks seinal lihtsam tõsta ja paigaldada. Veeauru läbilaskvus on µ 20–40. Paksuse ja SILS-süsteemi (liimimine, krohv) kinnita projekteerija või fassaaditööde juhendiga; soklile ja vundamendile võta perimeeterplaat, mitte see klass.",
+    "ru": "EPS 60 Fassaad — белая фасадная плита для утепления нового дома или ремонта фасада (в том числе в каркасе). λD такая же, как у обычного EPS 60 (≤0,039 Вт/(м·К)), прочность на сжатие ≥60 кПа; отличие — формат 600×1000 мм и толщины 50, 100, 150 и 200 мм, чтобы плиту было удобнее поднимать и крепить на стену. Паропроницаемость µ 20–40. Толщину и систему SILS (клей, штукатурка) подтвердите с проектировщиком или по инструкции фасадных работ; для цоколя и фундамента берите периметральную плиту, не этот класс.",
+    "vs": [
+      {
+        "slug": "eps-60-silver-fassaad",
+        "et": "sama formaat, survepinge ja µ, aga grafiitplaat, λD ≤0,032 W/(m·K).",
+        "ru": "тот же формат, прочность и µ, но графитовая плита, λD ≤0,032 Вт/(м·К).",
+        "en": "same board size, compressive stress and µ, but a graphite board, λD ≤0,032 W/(m·K).",
+        "lv": "tāds pats izmērs, spiedes spriegums un µ, bet grafīta plāksne, λD ≤0,032 W/(m·K)."
+      },
+      {
+        "slug": "eps-60",
+        "et": "sama λD ja survepinge, aga katuse/karkassi formaat 1000×1200 mm; fassaadilehele seda ei ole määratud.",
+        "ru": "те же λD и прочность, но формат 1000×1200 мм для кровли/каркаса; на фасад эту марку не относят.",
+        "en": "same λD and compressive stress, but roof/frame board size 1000×1200 mm; not designated for façade use.",
+        "lv": "tāds pats λD un spiedes spriegums, bet jumta/karkasa plāksnes izmērs 1000×1200 mm; fasādēm tā nav paredzēta."
+      }
+    ],
+    "en": "EPS 60 Fassaad is a white façade board for insulating new buildings or renovating façades (including framed construction). Its λD is the same as standard EPS 60 (≤0,039 W/(m·K)), with compressive stress ≥60 kPa; the difference is the board size: 600×1000 mm and thicknesses 50, 100, 150 and 200 mm, making it easier to lift and install on walls. Water vapour permeability is µ 20–40. Confirm the thickness and SILS external thermal insulation composite system (adhesive, render) with the designer or the façade installation instructions; for plinths and foundations, use a perimeter board, not this class.",
+    "lv": "EPS 60 Fassaad ir balta fasādes plāksne jaunbūves siltināšanai vai fasādes atjaunošanai (arī karkasā). λD ir tāds pats kā parastajam EPS 60 (≤0,039 W/(m·K)), spiedes spriegums ≥60 kPa; atšķirība ir izmērā: 600×1000 mm un biezumi 50, 100, 150 un 200 mm, lai plāksni būtu vieglāk pacelt un uzstādīt uz sienas. Ūdens tvaika caurlaidība ir µ 20–40. Biezumu un SILS sistēmu (līmēšana, apmetums) saskaņojiet ar projektētāju vai pārbaudiet fasādes darbu instrukcijā; cokoliem un pamatiem izvēlieties perimetra plāksni, nevis šo klasi."
+  },
+  "eps-60-silver-fassaad": {
+    "et": "EPS 60 Silver Fassaad isolatsiooniomadused on võrreldes standardse valge EPS 60 Fassaad plaadiga 20% kõrgemad — soojusjuhtivustegur λD 0,032 vs 0,039 W/(m·K).\n\nEPS 60 Silver Fassaad sobib hoonete välisseinte soojustamiseks nii uusehitistel kui ka renoveerimisel koos õhekrohv-viimistlussüsteemiga. Plaadi formaat on 600×1000 mm, paksused 50, 100, 150 ja 200 mm ning survepinge 10% deformatsioonil ≥60 kPa. See on fassaadiplaat, mitte sokli, vundamendi või koormatud põranda soojustusplaat.\n\nESTplasti „Silver“ märgiga EPS plaatide valmistamisel kasutatakse grafiiti sisaldavaid graanuleid, mis peegeldavad soojuskiirgust tagasi. Vähendatud soojusülekanne on efektiivne kütteperioodil sooja sees hoidmiseks ja kuumal perioodil sooja sisse mitte laskmiseks, tagades ühtlasema sisekliima. Seetõttu on see väga hea lahendus elumajade soojustamiseks ning sobib hästi ka ärihoonetele — kõikjale, kus sisekliima kvaliteet on tähtis.\n\nSoojusjuhtivus on soojustusmaterjali tähtsaim näitaja: mida väiksem on soojusjuhtivustegur λ, seda paremate isolatsiooniomadustega on toode. RD näitab soojapidavust antud paksusel — suurem number tähendab paremat soojapidavust.\n\nESTplasti „Silver“ märgiga isolatsiooniplaadid vastavad järjest karmistuvatele soojusisolatsiooninõuetele. Finnfoam Groupi kuuluva ESTplasti EPS, XPS, PIR ja avatäidete paigaldustoodetega aitame komplektselt tõsta hoone energiaklassi, toetudes aastakümnete pikkusele teadus- ja kogemusbaasile.",
+    "ru": "Изоляционные свойства EPS 60 Silver Fassaad на 20% выше, чем у стандартной белой плиты EPS 60 Fassaad — теплопроводность λD составляет 0,032 против 0,039 Вт/(м·К).\n\nEPS 60 Silver Fassaad подходит для утепления наружных стен новых и реконструируемых зданий с тонкослойной штукатурной отделкой. Размер плиты — 600×1000 мм, толщины — 50, 100, 150 и 200 мм, напряжение сжатия при 10% деформации — ≥60 кПа. Это фасадная плита, а не утеплитель для цоколя, фундамента или нагруженного пола.\n\nПри производстве плит ESTplast серии Silver используются гранулы с графитом, которые отражают тепловое излучение. Сниженная теплопередача сохраняет тепло в помещениях в отопительный период и защищает от жары летом, обеспечивая стабильный микроклимат. Поэтому это отличное решение как для жилых домов, так и для коммерческих зданий — везде, где важен комфортный микроклимат.\n\nТеплопроводность — важнейший показатель утеплителя: чем ниже коэффициент λ, тем эффективнее теплоизоляция. Показатель RD отражает термическое сопротивление при конкретной толщине — чем выше значение, тем лучше теплозащита.\n\nПлиты ESTplast Silver отвечают всё более строгим требованиям к теплоизоляции. С продукцией компании ESTplast, входящей в Finnfoam Group, — EPS, XPS, PIR и монтажными изделиями для оконных и дверных проёмов — мы помогаем комплексно повысить класс энергоэффективности здания, опираясь на десятилетия научного и практического опыта.",
+    "vs": [
+      {
+        "slug": "eps-60-fassaad",
+        "et": "sama formaat, survepinge ja µ, kõrgem λD (≤0,039).",
+        "ru": "тот же формат, прочность и µ, выше λD (≤0,039).",
+        "en": "same board size, compressive stress and µ, higher λD (≤0,039).",
+        "lv": "tāds pats izmērs, spiedes spriegums un µ, augstāks λD (≤0,039)."
+      },
+      {
+        "slug": "eps-60-silver",
+        "et": "sama λD ja survepinge, aga 1000×1200 mm katuse/karkassi plaat, ilma 200 mm paksuseta.",
+        "ru": "те же λD и прочность, но плита 1000×1200 мм для кровли/каркаса, без толщины 200 мм.",
+        "en": "same λD and compressive stress, but a 1000×1200 mm roof/frame board, without 200 mm thickness.",
+        "lv": "tāds pats λD un spiedes spriegums, bet 1000×1200 mm jumta/karkasa plāksne bez 200 mm biezuma."
+      }
+    ],
+    "en": "EPS 60 Silver Fassaad insulates 20% better than standard white EPS 60 Fassaad — thermal conductivity λD 0.032 vs 0.039 W/(m·K).\n\nEPS 60 Silver Fassaad is suitable for insulating external walls in new buildings and renovations with a thin-coat render system. Board size is 600×1000 mm, thicknesses are 50, 100, 150 and 200 mm, and compressive stress at 10% deformation is ≥60 kPa. This is a façade board, not an insulation board for plinths, foundations or loaded floors.\n\nESTplast \"Silver\" EPS boards are made from graphite-containing beads that reflect thermal radiation back. Reduced heat transfer is effective at keeping warmth inside during the heating season and preventing heat from entering in hot weather, giving a more even indoor climate. This makes it an excellent choice for homes and well suited to commercial buildings — anywhere indoor climate quality matters.\n\nThermal conductivity is the most important property of an insulation material: the lower the conductivity λ, the better the board insulates. RD shows the thermal resistance at a given thickness — a higher number means better insulation.\n\nESTplast \"Silver\" boards meet increasingly strict thermal insulation requirements. With EPS, XPS, PIR and window and door installation products from ESTplast, part of Finnfoam Group, we help raise a building's energy class as a complete package, backed by decades of research and experience.",
+    "lv": "EPS 60 Silver Fassaad izolācijas īpašības ir par 20% labākas nekā standarta baltajai EPS 60 Fassaad plāksnei — siltumvadītspēja λD 0,032 pret 0,039 W/(m·K).\n\nEPS 60 Silver Fassaad ir piemērots jaunu un renovējamu ēku ārsienu siltināšanai ar plānkārtas apmetuma sistēmu. Plāksnes izmērs ir 600×1000 mm, biezumi — 50, 100, 150 un 200 mm, spiedes spriegums pie 10% deformācijas — ≥60 kPa. Tā ir fasādes plāksne, nevis siltumizolācija cokoliem, pamatiem vai noslogotām grīdām.\n\nESTplast „Silver“ EPS plāksnes ražo no granulām ar grafītu, kas atstaro siltuma starojumu atpakaļ. Samazināta siltuma pārnese apkures sezonā notur siltumu iekšā, bet karstā laikā neļauj karstumam iekļūt, nodrošinot vienmērīgāku iekštelpu klimatu. Tāpēc tas ir ļoti labs risinājums dzīvojamām mājām un labi piemērots arī komercēkām — visur, kur svarīga iekštelpu klimata kvalitāte.\n\nSiltumvadītspēja ir siltumizolācijas materiāla svarīgākais rādītājs: jo zemāka siltumvadītspēja λ, jo labāk plāksne izolē. RD parāda siltumpretestību konkrētā biezumā — lielāks skaitlis nozīmē labāku siltumizolāciju.\n\nESTplast „Silver“ plāksnes atbilst arvien stingrākām siltumizolācijas prasībām. Ar Finnfoam Group sastāvā esošā ESTplast EPS, XPS, PIR un logu un durvju montāžas produktiem mēs kompleksi palīdzam paaugstināt ēkas energoklasi, balstoties uz gadu desmitiem ilgu pētniecības un pieredzes bāzi."
+  },
+  "eps-80": {
+    "et": "EPS 80 on plokkplaat põrandale ja tehnovõrkudele, kui ≥60 kPa jääb väheks, aga ≥100 kPa ei ole veel vajalik. Tehnilised näitajad: survepinge ≥80 kPa ja λD ≤0,038 W/(m·K); veeimavus ‹3 %; formaat 1000×1200 mm, paksused 25, 50, 100 ja 150 mm. Tehnovõrkude juhend soovitab Estplasti EPS 80 või EPS 100 plaate ja valida pinna koormuse järgi; need sobivad ka pinnasesse paigalduseks. Paksuse ja tegeliku koormuse kinnita projekteerijaga; fassaadile või soklile see plaat ei ole määratud.",
+    "ru": "EPS 80 — блочная плита для пола и инженерных сетей, если ≥60 кПа уже мало, а ≥100 кПа ещё не требуется. Технические показатели: прочность на сжатие ≥80 кПа и λD ≤0,038 Вт/(м·К); водопоглощение ‹3 %; формат 1000×1200 мм, толщины 25, 50, 100 и 150 мм. Руководство по инженерным сетям рекомендует плиты Estplast EPS 80 или EPS 100 и выбирать их по нагрузке на поверхность; их также можно укладывать в грунт. Толщину и фактическую нагрузку подтвердите у проектировщика; на фасад или цоколь эта плита не отнесена.",
+    "vs": [
+      {
+        "slug": "eps-100",
+        "et": "kõrgem survepinge (≥100 kPa) ja veidi madalam λD (≤0,037); sama formaat ja veeimavus.",
+        "ru": "выше прочность (≥100 кПа) и чуть ниже λD (≤0,037); тот же формат и водопоглощение.",
+        "en": "higher compressive stress (≥100 kPa) and slightly lower λD (≤0,037); same board size and water absorption.",
+        "lv": "augstāks spiedes spriegums (≥100 kPa) un nedaudz zemāks λD (≤0,037); tāds pats izmērs un ūdensuzsūce."
+      }
+    ],
+    "en": "EPS 80 is a block-cut board for floors and utility networks when ≥60 kPa is insufficient but ≥100 kPa is not yet required. Key figures: compressive stress is ≥80 kPa and λD ≤0,038 W/(m·K); water absorption ‹3 %; board size 1000×1200 mm, thicknesses 25, 50, 100 and 150 mm. The utility network guide recommends Estplast EPS 80 or EPS 100 boards, selected according to the surface load; they are also suitable for installation in the ground. Confirm the thickness and actual load with the designer; this board is not designated for façades or plinths.",
+    "lv": "EPS 80 ir no bloka griezta plāksne grīdām un inženiertīkliem, ja ar ≥60 kPa nepietiek, bet ≥100 kPa vēl nav vajadzīgi. Tehniskie rādītāji: spiedes spriegums ir ≥80 kPa un λD ≤0,038 W/(m·K); ūdensuzsūce ‹3 %; izmērs 1000×1200 mm, biezumi 25, 50, 100 un 150 mm. Inženiertīklu rokasgrāmata iesaka Estplast EPS 80 vai EPS 100 plāksnes, izvēloties tās pēc virsmas slodzes; tās piemērotas arī iestrādei gruntī. Biezumu un faktisko slodzi saskaņojiet ar projektētāju; šī plāksne nav paredzēta fasādēm vai cokoliem."
+  },
+  "eps-100": {
+    "et": "EPS 100 on plokkplaat põrandale ja tehnovõrkudele, kui vaja on kõrgemat survepinget kui EPS 80-l. Tehnilised näitajad: survepinge ≥100 kPa, λD ≤0,037 W/(m·K) ja veeimavus ‹3 %; formaat 1000×1200 mm, paksused 25, 50, 100 ja 150 mm. Tehnovõrkude juhend paneb EPS 80 ja EPS 100 kõrvuti ning käsib valida pinna koormuse järgi; põranda paksuse ja koormuse kinnita projekteerijaga. Sokli või vundamendi perimeetrile eelistatakse vormitud Perimeeter-plaate, mitte seda plokkplaati.",
+    "ru": "EPS 100 — блочная плита для пола и инженерных сетей, когда нужна более высокая прочность, чем у EPS 80. Технические показатели: прочность на сжатие ≥100 кПа, λD ≤0,037 Вт/(м·К) и водопоглощение ‹3 %; формат 1000×1200 мм, толщины 25, 50, 100 и 150 мм. Руководство по сетям ставит EPS 80 и EPS 100 рядом и велит выбирать по нагрузке на поверхность; толщину и нагрузку пола подтвердите у проектировщика. Для цоколя или периметра фундамента предпочтительнее формованные плиты Perimeeter, а не эта блочная плита.",
+    "vs": [
+      {
+        "slug": "eps-80",
+        "et": "madalam survepinge (≥80 kPa) ja kõrgem λD (≤0,038).",
+        "ru": "ниже прочность (≥80 кПа) и выше λD (≤0,038).",
+        "en": "lower compressive stress (≥80 kPa) and higher λD (≤0,038).",
+        "lv": "zemāks spiedes spriegums (≥80 kPa) un augstāks λD (≤0,038)."
+      },
+      {
+        "slug": "eps-100-silver",
+        "et": "sama survepinge (≥100 kPa), grafiitplaat, λD ≤0,031 W/(m·K).",
+        "ru": "та же прочность (≥100 кПа), графитовая плита, λD ≤0,031 Вт/(м·К).",
+        "en": "same compressive stress (≥100 kPa), graphite board, λD ≤0,031 W/(m·K).",
+        "lv": "tāds pats spiedes spriegums (≥100 kPa), grafīta plāksne, λD ≤0,031 W/(m·K)."
+      }
+    ],
+    "en": "EPS 100 is a block-cut board for floors and utility networks when higher compressive stress than EPS 80 is needed. Key figures: compressive stress is ≥100 kPa, λD ≤0,037 W/(m·K) and water absorption ‹3 %; board size 1000×1200 mm, thicknesses 25, 50, 100 and 150 mm. The utility network guide lists EPS 80 and EPS 100 side by side and specifies selection according to the surface load; confirm the floor insulation thickness and load with the designer. For plinths or foundation perimeters, moulded Perimeeter boards are preferred over this block-cut board.",
+    "lv": "EPS 100 ir no bloka griezta plāksne grīdām un inženiertīkliem, ja vajadzīgs augstāks spiedes spriegums nekā EPS 80. Tehniskie rādītāji: spiedes spriegums ir ≥100 kPa, λD ≤0,037 W/(m·K) un ūdensuzsūce ‹3 %; izmērs 1000×1200 mm, biezumi 25, 50, 100 un 150 mm. Inženiertīklu rokasgrāmatā EPS 80 un EPS 100 minēti līdzās, norādot izvēlēties pēc virsmas slodzes; grīdas siltumizolācijas biezumu un slodzi saskaņojiet ar projektētāju. Cokoliem vai pamatu perimetram priekšroka dodama formētām Perimeeter plāksnēm, nevis šai no bloka grieztajai plāksnei."
+  },
+  "eps-100-silver": {
+    "et": "EPS 100 Silver tagab sama paksuse juures parema soojapidavuse kui valge EPS 100 — soojusjuhtivustegur λD 0,031 vs 0,037 W/(m·K).\n\nEPS 100 Silver sobib hoonete põrandate soojustamiseks, kui projekt nõuab 100 kPa tugevusklassi. Survepinge 10% deformatsioonil on ≥100 kPa, plaadi formaat 1000×1200 mm ning paksused 25, 50, 100 ja 150 mm. Sobiv koormus ja soojustuse paksus valitakse vastavalt põranda konstruktsioonile.\n\nESTplasti „Silver“ märgiga EPS plaatide valmistamisel kasutatakse grafiiti sisaldavaid graanuleid, mis peegeldavad soojuskiirgust tagasi. Vähendatud soojusülekanne on efektiivne kütteperioodil sooja sees hoidmiseks ja kuumal perioodil sooja sisse mitte laskmiseks, tagades ühtlasema sisekliima. Seetõttu on see väga hea lahendus elumajade soojustamiseks ning sobib hästi ka ärihoonetele — kõikjale, kus sisekliima kvaliteet on tähtis.\n\nSoojusjuhtivus on soojustusmaterjali tähtsaim näitaja: mida väiksem on soojusjuhtivustegur λ, seda paremate isolatsiooniomadustega on toode. RD näitab soojapidavust antud paksusel — suurem number tähendab paremat soojapidavust.\n\nESTplasti „Silver“ märgiga isolatsiooniplaadid vastavad järjest karmistuvatele soojusisolatsiooninõuetele. Finnfoam Groupi kuuluva ESTplasti EPS, XPS, PIR ja avatäidete paigaldustoodetega aitame komplektselt tõsta hoone energiaklassi, toetudes aastakümnete pikkusele teadus- ja kogemusbaasile.",
+    "ru": "EPS 100 Silver обеспечивает лучшую теплоизоляцию при той же толщине, чем белый EPS 100 — теплопроводность λD составляет 0,031 против 0,037 Вт/(м·К).\n\nEPS 100 Silver подходит для утепления полов зданий, когда проект требует класса прочности 100 кПа. Напряжение сжатия при 10% деформации — ≥100 кПа, размер плиты — 1000×1200 мм, толщины — 25, 50, 100 и 150 мм. Допустимую нагрузку и толщину утеплителя выбирают в соответствии с конструкцией пола.\n\nПри производстве плит ESTplast серии Silver используются гранулы с графитом, которые отражают тепловое излучение. Сниженная теплопередача сохраняет тепло в помещениях в отопительный период и защищает от жары летом, обеспечивая стабильный микроклимат. Поэтому это отличное решение как для жилых домов, так и для коммерческих зданий — везде, где важен комфортный микроклимат.\n\nТеплопроводность — важнейший показатель утеплителя: чем ниже коэффициент λ, тем эффективнее теплоизоляция. Показатель RD отражает термическое сопротивление при конкретной толщине — чем выше значение, тем лучше теплозащита.\n\nПлиты ESTplast Silver отвечают всё более строгим требованиям к теплоизоляции. С продукцией компании ESTplast, входящей в Finnfoam Group, — EPS, XPS, PIR и монтажными изделиями для оконных и дверных проёмов — мы помогаем комплексно повысить класс энергоэффективности здания, опираясь на десятилетия научного и практического опыта.",
+    "vs": [
+      {
+        "slug": "eps-100",
+        "et": "sama survepinge, kõrgem λD (≤0,037); veeimavus ‹3 %.",
+        "ru": "та же прочность, выше λD (≤0,037); водопоглощение ‹3 %.",
+        "en": "same compressive stress, higher λD (≤0,037); water absorption ‹3 %.",
+        "lv": "tāds pats spiedes spriegums, augstāks λD (≤0,037); ūdensuzsūce ‹3 %."
+      }
+    ],
+    "en": "EPS 100 Silver provides better thermal insulation at the same thickness than white EPS 100 — thermal conductivity λD 0.031 vs 0.037 W/(m·K).\n\nEPS 100 Silver is suitable for insulating building floors where the design requires the 100 kPa strength class. Compressive stress at 10% deformation is ≥100 kPa, board size is 1000×1200 mm, and thicknesses are 25, 50, 100 and 150 mm. The appropriate load and insulation thickness are selected to suit the floor construction.\n\nESTplast \"Silver\" EPS boards are made from graphite-containing beads that reflect thermal radiation back. Reduced heat transfer is effective at keeping warmth inside during the heating season and preventing heat from entering in hot weather, giving a more even indoor climate. This makes it an excellent choice for homes and well suited to commercial buildings — anywhere indoor climate quality matters.\n\nThermal conductivity is the most important property of an insulation material: the lower the conductivity λ, the better the board insulates. RD shows the thermal resistance at a given thickness — a higher number means better insulation.\n\nESTplast \"Silver\" boards meet increasingly strict thermal insulation requirements. With EPS, XPS, PIR and window and door installation products from ESTplast, part of Finnfoam Group, we help raise a building's energy class as a complete package, backed by decades of research and experience.",
+    "lv": "EPS 100 Silver nodrošina labāku siltumizolāciju tādā pašā biezumā nekā baltais EPS 100 — siltumvadītspēja λD 0,031 pret 0,037 W/(m·K).\n\nEPS 100 Silver ir piemērots ēku grīdu siltināšanai, ja projektā nepieciešama 100 kPa stiprības klase. Spiedes spriegums pie 10% deformācijas ir ≥100 kPa, plāksnes izmērs — 1000×1200 mm, biezumi — 25, 50, 100 un 150 mm. Pieļaujamo slodzi un siltumizolācijas biezumu izvēlas atbilstoši grīdas konstrukcijai.\n\nESTplast „Silver“ EPS plāksnes ražo no granulām ar grafītu, kas atstaro siltuma starojumu atpakaļ. Samazināta siltuma pārnese apkures sezonā notur siltumu iekšā, bet karstā laikā neļauj karstumam iekļūt, nodrošinot vienmērīgāku iekštelpu klimatu. Tāpēc tas ir ļoti labs risinājums dzīvojamām mājām un labi piemērots arī komercēkām — visur, kur svarīga iekštelpu klimata kvalitāte.\n\nSiltumvadītspēja ir siltumizolācijas materiāla svarīgākais rādītājs: jo zemāka siltumvadītspēja λ, jo labāk plāksne izolē. RD parāda siltumpretestību konkrētā biezumā — lielāks skaitlis nozīmē labāku siltumizolāciju.\n\nESTplast „Silver“ plāksnes atbilst arvien stingrākām siltumizolācijas prasībām. Ar Finnfoam Group sastāvā esošā ESTplast EPS, XPS, PIR un logu un durvju montāžas produktiem mēs kompleksi palīdzam paaugstināt ēkas energoklasi, balstoties uz gadu desmitiem ilgu pētniecības un pieredzes bāzi."
+  },
+  "eps-120-perimeeter-pluss": {
+    "et": "Vali EPS 120 Perimeeter Pluss, kui soojustad tavalise eramu soklit, perimeetrit või vundamenti (sh vundamendi reno) ja projekt ei nõua kõrgemat survetugevust. Plaat on vormitud ja poolsunsoonega; tehnilised näitajad: survepinge ≥120 kPa ja λD ≤0,035 W/(m·K); paksused 50, 100 ja 150 mm, formaat 1015×1215 mm. Koormuse, paksuse ja märja pinnase korral küsi kinnitus projekteerijalt või konstruktorilt.",
+    "ru": "Выбирайте EPS 120 Perimeeter Pluss, если утепляете цоколь, периметр или фундамент обычного частного дома (в том числе при ремонте фундамента) и проект не требует более высокой прочности на сжатие. Это формованная плита с полушпунтом: технические показатели: прочность на сжатие ≥120 кПа и λD ≤0,035 Вт/(м·К); толщины 50, 100 и 150 мм, формат 1015×1215 мм. Нагрузку, толщину и работу во влажном грунте подтвердите у проектировщика или конструктора.",
+    "vs": [
+      {
+        "slug": "eps-150-perimeeter-pluss",
+        "et": "sama formaat ja poolsunsoon, aga survepinge ≥150 kPa ja λD ≤0,034 W/(m·K); veeimavus ‹1,5 %.",
+        "ru": "тот же формат и полушпунт, но прочность ≥150 кПа и λD ≤0,034 Вт/(м·К); водопоглощение ‹1,5 %.",
+        "en": "same board size and shiplap edges, but compressive stress ≥150 kPa and λD ≤0,034 W/(m·K); water absorption ‹1,5 %.",
+        "lv": "tāds pats izmērs un pusspundes malas, bet spiedes spriegums ≥150 kPa un λD ≤0,034 W/(m·K); ūdensuzsūce ‹1,5 %."
+      },
+      {
+        "slug": "eps-120-perimeeter-w",
+        "et": "sama survepinge ja λD, aga sirge serv, formaat 1000×1200 mm ja paksused ainult 50 ja 100 mm; veeimavus ‹1,5 %.",
+        "ru": "та же прочность и λD, но прямая кромка, формат 1000×1200 мм и толщины только 50 и 100 мм; водопоглощение ‹1,5 %.",
+        "en": "same compressive stress and λD, but straight edges, board size 1000×1200 mm and thicknesses only 50 and 100 mm; water absorption ‹1,5 %.",
+        "lv": "tāds pats spiedes spriegums un λD, bet taisnas malas, izmērs 1000×1200 mm un biezumi tikai 50 un 100 mm; ūdensuzsūce ‹1,5 %."
+      }
+    ],
+    "en": "Choose EPS 120 Perimeeter Pluss for insulating the plinth, perimeter or foundation of a typical detached house (including foundation renovation) when the design does not require higher compressive strength. The board is moulded with shiplap edges; key figures: compressive stress is ≥120 kPa and λD ≤0,035 W/(m·K); thicknesses 50, 100 and 150 mm, board size 1015×1215 mm. Ask the designer or structural engineer to confirm the load and thickness, and suitability in wet ground.",
+    "lv": "Izvēlieties EPS 120 Perimeeter Pluss parastas privātmājas cokola, perimetra vai pamatu siltināšanai (arī pamatu atjaunošanai), ja projekts neprasa augstāku spiedes stiprību. Plāksne ir formēta, ar pusspundes malām; tehniskie rādītāji: spiedes spriegums ir ≥120 kPa un λD ≤0,035 W/(m·K); biezumi 50, 100 un 150 mm, izmērs 1015×1215 mm. Slodzi, biezumu un piemērotību mitrā gruntī lūdziet apstiprināt projektētājam vai būvkonstruktoram."
+  },
+  "eps-120-perimeeter-w": {
+    "et": "EPS 120 Perimeeter W on sama tugevusklass ja sama λD kui 120 Pluss (≥120 kPa, λD ≤0,035 W/(m·K)), aga sirge servaga ja formaadis 1000×1200 mm. Paksused on ainult 50 ja 100 mm — 150 mm sellel real ei ole. Veeimavus on ‹1,5 %. Vali W, kui vajad sirget serva või tavalist 1000×1200 formaati; kui tahad 150 mm või poolsunsoont, võta 120 Pluss. Koormuse ja vundamendi/sokli sõlme kinnita projekteerijaga.",
+    "ru": "EPS 120 Perimeeter W — тот же класс прочности и тот же λD, что у 120 Pluss (≥120 кПа, λD ≤0,035 Вт/(м·К)), но с прямой кромкой и форматом 1000×1200 мм. Толщины только 50 и 100 мм — 150 мм в этой линейке нет. Водопоглощение ‹1,5 %. Берите W, если нужна прямая кромка или обычный формат 1000×1200; если нужна толщина 150 мм или полушпунт, берите 120 Pluss. Нагрузку и узел фундамента/цоколя подтвердите у проектировщика.",
+    "vs": [
+      {
+        "slug": "eps-120-perimeeter-pluss",
+        "et": "sama survepinge ja λD, poolsunsoon, 1015×1215 mm, ka 150 mm.",
+        "ru": "та же прочность и λD, полушпунт, 1015×1215 мм, есть и 150 мм.",
+        "en": "same compressive stress and λD, shiplap edges, 1015×1215 mm, also available in 150 mm.",
+        "lv": "tāds pats spiedes spriegums un λD, pusspundes malas, 1015×1215 mm, pieejams arī 150 mm."
+      },
+      {
+        "slug": "eps-150-perimeeter-pluss",
+        "et": "kõrgem survepinge (≥150 kPa) ja λD ≤0,034; poolsunsoon ja 150 mm paksus olemas.",
+        "ru": "выше прочность (≥150 кПа) и λD ≤0,034; есть полушпунт и толщина 150 мм.",
+        "en": "higher compressive stress (≥150 kPa) and λD ≤0,034; shiplap edges and 150 mm thickness available.",
+        "lv": "augstāks spiedes spriegums (≥150 kPa) un λD ≤0,034; pieejamas pusspundes malas un 150 mm biezums."
+      }
+    ],
+    "en": "EPS 120 Perimeeter W has the same strength class and λD as 120 Pluss (≥120 kPa, λD ≤0,035 W/(m·K)), but straight edges and a 1000×1200 mm board size. Thicknesses are only 50 and 100 mm — 150 mm is not available in this range. Water absorption is ‹1,5 %. Choose W if you need straight edges or the standard 1000×1200 size; for 150 mm or shiplap edges, choose 120 Pluss. Confirm the load and the foundation/plinth detail with the designer.",
+    "lv": "EPS 120 Perimeeter W ir tāda pati stiprības klase un λD kā 120 Pluss (≥120 kPa, λD ≤0,035 W/(m·K)), bet taisnas malas un izmērs 1000×1200 mm. Biezumi ir tikai 50 un 100 mm — 150 mm šajā klāstā nav. Ūdensuzsūce ir ‹1,5 %. Izvēlieties W, ja vajadzīgas taisnas malas vai parastais 1000×1200 izmērs; ja vajag 150 mm vai pusspundes malas, izvēlieties 120 Pluss. Slodzi un pamatu/cokola mezglu saskaņojiet ar projektētāju."
+  },
+  "eps-150-perimeeter-pluss": {
+    "et": "Vali EPS 150 Perimeeter Pluss, kui vundamendi, sokli või perimeetri soojustusel (sh vundamendi reno) on vaja rohkem survetugevuse varu kui 120 klassil. Tehnilised näitajad: survepinge ≥150 kPa, λD ≤0,034 W/(m·K) ja veeimavus ‹1,5 %; plaat on vormitud, poolsunsoonega, formaat 1015×1215 mm, paksused 50, 100 ja 150 mm. Tavalise eramu soklil piisab meie koormuste ostujuhise järgi sageli juba EPS 120–200 vahemikust; 150 on mõistlik vaheaste, kui koormus või projekt küsib rohkem kui 120 kPa, aga 200 kPa ei ole ette nähtud. Täpse klassi ja paksuse kinnita projekteerijaga.",
+    "ru": "Выбирайте EPS 150 Perimeeter Pluss, если при утеплении фундамента, цоколя или периметра (в том числе при ремонте фундамента) нужен больший запас по прочности, чем у класса 120. Технические показатели: прочность на сжатие ≥150 кПа, λD ≤0,034 Вт/(м·К) и водопоглощение ‹1,5 %; плита формованная, с полушпунтом, формат 1015×1215 мм, толщины 50, 100 и 150 мм. Для цоколя обычного дома руководство часто считает достаточным диапазон EPS 120–200; 150 — разумная ступень, если нагрузка или проект просят больше, чем 120 кПа, но 200 кПа не заданы. Точный класс и толщину подтвердите у проектировщика.",
+    "vs": [
+      {
+        "slug": "eps-120-perimeeter-pluss",
+        "et": "madalam survepinge (≥120 kPa) ja kõrgem λD (≤0,035).",
+        "ru": "ниже прочность (≥120 кПа) и выше λD (≤0,035).",
+        "en": "lower compressive stress (≥120 kPa) and higher λD (≤0,035).",
+        "lv": "zemāks spiedes spriegums (≥120 kPa) un augstāks λD (≤0,035)."
+      },
+      {
+        "slug": "eps-200-perimeeter-pluss",
+        "et": "kõrgem survepinge (≥200 kPa) ja λD ≤0,033; sama formaat, serv ja veeimavus ‹1,5 %.",
+        "ru": "выше прочность (≥200 кПа) и λD ≤0,033; тот же формат, кромка и водопоглощение ‹1,5 %.",
+        "en": "higher compressive stress (≥200 kPa) and λD ≤0,033; same board size, edges and water absorption ‹1,5 %.",
+        "lv": "augstāks spiedes spriegums (≥200 kPa) un λD ≤0,033; tāds pats izmērs, malas un ūdensuzsūce ‹1,5 %."
+      }
+    ],
+    "en": "Choose EPS 150 Perimeeter Pluss when foundation, plinth or perimeter insulation (including foundation renovation) needs a greater compressive strength margin than the 120 class. Key figures: compressive stress is ≥150 kPa, λD ≤0,034 W/(m·K) and water absorption ‹1,5 %; the board is moulded with shiplap edges, board size 1015×1215 mm, thicknesses 50, 100 and 150 mm. According to our load selection buying guide, the EPS 120–200 range is often sufficient for the plinth of a typical detached house; 150 is a sensible intermediate option when the load or design requires more than 120 kPa but 200 kPa is not specified. Confirm the exact class and thickness with the designer.",
+    "lv": "Izvēlieties EPS 150 Perimeeter Pluss, ja pamatu, cokola vai perimetra siltumizolācijai (arī pamatu atjaunošanai) vajadzīga lielāka spiedes stiprības rezerve nekā 120 klasei. Tehniskie rādītāji: spiedes spriegums ir ≥150 kPa, λD ≤0,034 W/(m·K) un ūdensuzsūce ‹1,5 %; plāksne ir formēta, ar pusspundes malām, izmērs 1015×1215 mm, biezumi 50, 100 un 150 mm. Saskaņā ar mūsu pirkšanas ceļvedi izvēlei pēc slodzes parastas privātmājas cokolam bieži pietiek ar EPS 120–200 diapazonu; 150 ir saprātīga starppakāpe, ja slodze vai projekts prasa vairāk par 120 kPa, bet 200 kPa nav paredzēti. Precīzu klasi un biezumu saskaņojiet ar projektētāju."
+  },
+  "eps-200-perimeeter-pluss": {
+    "et": "EPS 200 Perimeeter Pluss on perimeetri ja vundamendi joone tugevam aste, kui 120 või 150 kPa jääb väheks või projekt küsib rohkem varu. Tehnilised näitajad: survepinge ≥200 kPa, λD ≤0,033 W/(m·K) ja veeimavus ‹1,5 %; poolsunsoon, formaat 1015×1215 mm, paksused 50, 100 ja 150 mm. Meie koormuste ostujuhis ütleb, et tavalise eramu sokli, külmatõkke, lint- ja plaatvundamendi ning tavalise põrandaplaadi jaoks on EPS 200 varuga piisav; kui projekt küsib kõrgemat klassi või veeimavust ‹1 %, vaata EPS 250 ja kinnita koormus konstruktoriga. Paksuse otsusta projektiga.",
+    "ru": "EPS 200 Perimeeter Pluss — более прочная ступень линейки периметра и фундамента, если 120 или 150 кПа уже мало или проект просит больший запас. Технические показатели: прочность на сжатие ≥200 кПа, λD ≤0,033 Вт/(м·К) и водопоглощение ‹1,5 %; полушпунт, формат 1015×1215 мм, толщины 50, 100 и 150 мм. Руководство говорит, что для цоколя обычного дома, противоморозной отмостки, ленточного и плитного фундамента и обычной плиты пола EPS 200 достаточен с запасом; если проект требует более высокий класс или водопоглощение ‹1 %, смотрите EPS 250 и подтвердите нагрузку у конструктора. Толщину задайте по проекту.",
+    "vs": [
+      {
+        "slug": "eps-150-perimeeter-pluss",
+        "et": "madalam survepinge (≥150 kPa) ja kõrgem λD (≤0,034); sama veeimavus ‹1,5 %.",
+        "ru": "ниже прочность (≥150 кПа) и выше λD (≤0,034); то же водопоглощение ‹1,5 %.",
+        "en": "lower compressive stress (≥150 kPa) and higher λD (≤0,034); same water absorption ‹1,5 %.",
+        "lv": "zemāks spiedes spriegums (≥150 kPa) un augstāks λD (≤0,034); tāda pati ūdensuzsūce ‹1,5 %."
+      },
+      {
+        "slug": "eps-200-perimeeter-w",
+        "et": "sama λD, survepinge ja veeimavus, aga sirge serv, 1000×1200 mm ja paksused ainult 50 / 100 mm.",
+        "ru": "те же λD, прочность и водопоглощение, но прямая кромка, 1000×1200 мм и толщины только 50 / 100 мм.",
+        "en": "same λD, compressive stress and water absorption, but straight edges, 1000×1200 mm and thicknesses only 50 / 100 mm.",
+        "lv": "tāds pats λD, spiedes spriegums un ūdensuzsūce, bet taisnas malas, 1000×1200 mm un biezumi tikai 50 / 100 mm."
+      },
+      {
+        "slug": "eps-250-perimeeter-pluss",
+        "et": "survepinge ≥250 kPa, λD ≤0,032, veeimavus ‹1 %.",
+        "ru": "прочность ≥250 кПа, λD ≤0,032, водопоглощение ‹1 %.",
+        "en": "compressive stress ≥250 kPa, λD ≤0,032, water absorption ‹1 %.",
+        "lv": "spiedes spriegums ≥250 kPa, λD ≤0,032, ūdensuzsūce ‹1 %."
+      }
+    ],
+    "en": "EPS 200 Perimeeter Pluss is the stronger option in the perimeter and foundation range when 120 or 150 kPa is insufficient or the design requires a greater margin. Key figures: compressive stress is ≥200 kPa, λD ≤0,033 W/(m·K) and water absorption ‹1,5 %; shiplap edges, board size 1015×1215 mm, thicknesses 50, 100 and 150 mm. Our load selection buying guide states that EPS 200 is sufficient with a margin for the plinth, frost insulation, strip and raft foundations and a standard floor slab of a typical detached house; if the design requires a higher class or water absorption ‹1 %, see EPS 250 and confirm the load with a structural engineer. Select the thickness according to the design.",
+    "lv": "EPS 200 Perimeeter Pluss ir perimetra un pamatu klāsta izturīgākā pakāpe, ja ar 120 vai 150 kPa nepietiek vai projekts prasa lielāku rezervi. Tehniskie rādītāji: spiedes spriegums ir ≥200 kPa, λD ≤0,033 W/(m·K) un ūdensuzsūce ‹1,5 %; pusspundes malas, izmērs 1015×1215 mm, biezumi 50, 100 un 150 mm. Mūsu pirkšanas ceļvedī izvēlei pēc slodzes norādīts, ka EPS 200 ar rezervi pietiek parastas privātmājas cokolam, pretsala izolācijai, lentveida un plātņveida pamatiem un parastai grīdas plātnei; ja projekts prasa augstāku klasi vai ūdensuzsūci ‹1 %, skatiet EPS 250 un slodzi saskaņojiet ar būvkonstruktoru. Biezumu izvēlieties atbilstoši projektam."
+  },
+  "eps-200-perimeeter-w": {
+    "et": "EPS 200 Perimeeter W on sama klass mis 200 Pluss (≥200 kPa, λD ≤0,033 W/(m·K), veeimavus ‹1,5 %), aga sirge servaga ja formaadis 1000×1200 mm. Paksused on ainult 50 ja 100 mm. Vali W, kui vajad sirget serva või tavalist formaati; 150 mm või poolsunsoone jaoks võta 200 Pluss. Tavalise eramu soklil on 200 klass meie koormuste ostujuhise järgi varuga piisav; veel kõrgema survepinge või ‹1 % veeimavuse korral vaata EPS 250 Perimeeter Pluss ja kinnita sõlm projekteerijaga.",
+    "ru": "EPS 200 Perimeeter W — тот же класс, что и 200 Pluss (≥200 кПа, λD ≤0,033 Вт/(м·К), водопоглощение ‹1,5 %), но с прямой кромкой и форматом 1000×1200 мм. Толщины только 50 и 100 мм. Берите W, если нужна прямая кромка или обычный формат; для 150 мм или полушпунта берите 200 Pluss. Для цоколя обычного дома класс 200, по руководству, достаточен с запасом; при ещё большей прочности или водопоглощении ‹1 % смотрите EPS 250 Perimeeter Pluss и подтвердите узел у проектировщика.",
+    "vs": [
+      {
+        "slug": "eps-200-perimeeter-pluss",
+        "et": "sama λD, survepinge ja veeimavus; poolsunsoon, 1015×1215 mm, ka 150 mm.",
+        "ru": "те же λD, прочность и водопоглощение; полушпунт, 1015×1215 мм, есть и 150 мм.",
+        "en": "same λD, compressive stress and water absorption; shiplap edges, 1015×1215 mm, also available in 150 mm.",
+        "lv": "tāds pats λD, spiedes spriegums un ūdensuzsūce; pusspundes malas, 1015×1215 mm, pieejams arī 150 mm."
+      },
+      {
+        "slug": "eps-120-perimeeter-w",
+        "et": "sama W-formaat ja sirge serv, aga survepinge ≥120 kPa ja λD ≤0,035.",
+        "ru": "тот же формат W и прямая кромка, но прочность ≥120 кПа и λD ≤0,035.",
+        "en": "same W board size and straight edges, but compressive stress ≥120 kPa and λD ≤0,035.",
+        "lv": "tāds pats W izmērs un taisnas malas, bet spiedes spriegums ≥120 kPa un λD ≤0,035."
+      }
+    ],
+    "en": "EPS 200 Perimeeter W is the same class as 200 Pluss (≥200 kPa, λD ≤0,033 W/(m·K), water absorption ‹1,5 %), but has straight edges and a 1000×1200 mm board size. Thicknesses are only 50 and 100 mm. Choose W if you need straight edges or the standard size; for 150 mm or shiplap edges, choose 200 Pluss. According to our load selection buying guide, the 200 class is sufficient with a margin for the plinth of a typical detached house; for even higher compressive stress or water absorption ‹1 %, see EPS 250 Perimeeter Pluss and confirm the detail with the designer.",
+    "lv": "EPS 200 Perimeeter W ir tāda pati klase kā 200 Pluss (≥200 kPa, λD ≤0,033 W/(m·K), ūdensuzsūce ‹1,5 %), bet taisnas malas un izmērs 1000×1200 mm. Biezumi ir tikai 50 un 100 mm. Izvēlieties W, ja vajadzīgas taisnas malas vai parastais izmērs; 150 mm biezumam vai pusspundes malām izvēlieties 200 Pluss. Saskaņā ar mūsu pirkšanas ceļvedi izvēlei pēc slodzes parastas privātmājas cokolam 200 klase ir pietiekama ar rezervi; ja vajadzīgs vēl augstāks spiedes spriegums vai ūdensuzsūce ‹1 %, skatiet EPS 250 Perimeeter Pluss un mezglu saskaņojiet ar projektētāju."
+  },
+  "eps-250-perimeeter-pluss": {
+    "et": "EPS 250 Perimeeter Pluss on Estplasti perimeeterrea kõige kõrgema survepingega plaat: ≥250 kPa, λD ≤0,032 W/(m·K) ja veeimavus ‹1 % (tihedam piir kui 120–200 klasside ‹1,5 %). Formaat 1015×1215 mm, poolsunsoon, paksused 50, 100 ja 150 mm. Vali 250, kui projekt küsib kõrgemat survetugevust või madalamat veeimavust, kui 200 klass annab; tavalise eramu soklile ei ole see automaatselt vajalik — meie koormuste ostujuhis peab EPS 200 juba varuga piisavaks. Klassi ja paksuse kinnita konstruktoriga. Sirge servaga 250 W kataloogis ei ole.",
+    "ru": "EPS 250 Perimeeter Pluss — плита с самой высокой прочностью на сжатие в периметральной линейке Estplast: ≥250 кПа, λD ≤0,032 Вт/(м·К) и водопоглощение ‹1 % (более строгий предел, чем ‹1,5 % у классов 120–200, где это указано). Формат 1015×1215 мм, полушпунт, толщины 50, 100 и 150 мм. Выбирайте 250, если проект требует более высокой прочности или более низкого водопоглощения, чем даёт класс 200; для цоколя обычного дома это не нужно автоматически — руководство уже считает EPS 200 достаточным с запасом. Класс и толщину подтвердите у конструктора. Плиты 250 W с прямой кромкой в каталоге нет.",
+    "vs": [
+      {
+        "slug": "eps-200-perimeeter-pluss",
+        "et": "survepinge ≥200 kPa, λD ≤0,033, veeimavus ‹1,5 %;\nsama formaat ja serv.",
+        "ru": "прочность ≥200 кПа, λD ≤0,033, водопоглощение ‹1,5 %;\nтот же формат и кромка.",
+        "en": "compressive stress ≥200 kPa, λD ≤0,033, water absorption ‹1,5 %;\nsame board size and edges.",
+        "lv": "spiedes spriegums ≥200 kPa, λD ≤0,033, ūdensuzsūce ‹1,5 %;\ntāds pats izmērs un malas."
+      }
+    ],
+    "en": "EPS 250 Perimeeter Pluss is the board with the highest compressive stress in Estplast’s perimeter range: ≥250 kPa, λD ≤0,032 W/(m·K) and water absorption ‹1 % (a stricter limit than the ‹1,5 % of the 120–200 classes where this is printed). Board size 1015×1215 mm, shiplap edges, thicknesses 50, 100 and 150 mm. Choose 250 when the design requires higher compressive strength or lower water absorption than the 200 class provides; it is not automatically necessary for the plinth of a typical detached house — our load selection buying guide considers EPS 200 sufficient with a margin already. Confirm the class and thickness with a structural engineer. There is no straight-edged 250 W in the catalogue.",
+    "lv": "EPS 250 Perimeeter Pluss ir plāksne ar augstāko spiedes spriegumu Estplast perimetra klāstā: ≥250 kPa, λD ≤0,032 W/(m·K) un ūdensuzsūce ‹1 % (stingrāka robeža nekā 120–200 klašu ‹1,5 %, kur tas ir norādīts). Izmērs 1015×1215 mm, pusspundes malas, biezumi 50, 100 un 150 mm. Izvēlieties 250, ja projekts prasa augstāku spiedes stiprību vai zemāku ūdensuzsūci, nekā nodrošina 200 klase; parastas privātmājas cokolam tā nav automātiski nepieciešama — mūsu pirkšanas ceļvedī izvēlei pēc slodzes jau EPS 200 uzskatīts par pietiekamu ar rezervi. Klasi un biezumu saskaņojiet ar būvkonstruktoru. Katalogā nav 250 W ar taisnām malām."
+  },
+  "ff-floor-eps-100s": {
+    "et": "FF-FLOOR on pinnasele rajatava aluspõranda lahendus, mis tänu ainulaadsele 3D struktuurile kasutab 30 protsenti vähem betooni kui traditsioonilised lahendused, lisades samal ajal aluspõrandatarindile 20 protsenti tugevust.\nSurvevormimistehnoloogia abil valmistatud isolatsiooniplaatidesse on tehtud ristsooned. Pressitud isolatsiooniplaatide peal olev betoonivalu täidab sooned ja moodustab samal ajal allosas võresarnase tugistruktuuri. Tarnekomplekti kuulub ka süsteemi jaoks individuaalsete mõõtmete järgi valmistatud sarrusvõrk, mis paigaldatakse plaatides olevatesse soontesse. Siis pole nende peal vaja ehitamise ajal kõndida, kui kasutatakse valamiseks kiudbetooni, mis on vastavalt soovitustele ka lahendus.",
+    "ru": "FF-Floor EPS 100S — формованная плита Finnfoam для плитного фундамента и пола; это не продукция Estplast. Технические показатели: λD 0,031 Вт/(м·К), прочность на сжатие 100 кПа и водопоглощение 3 %; формат 600×1200 мм, толщины 100 и 200 мм, кромки с замком по всем четырём сторонам. Верхняя часть формованная: в канавки глубиной 50 мм укладывается арматурная сетка (сетка входит в комплект). Это плита фундаментной системы; для обычного ремонта цоколя или периметра берите серию Perimeeter Estplast, а не FF-Floor. Узел и толщину подтвердите у проектировщика; рядом применяется L-блок LBS компании Finnfoam.",
+    "en": "FF-Floor EPS 100S is a moulded Finnfoam board for raft foundations and floors, not a product manufactured by Estplast. Key figures: λD is 0,031 W/(m·K), compressive stress 100 kPa and water absorption 3 %; board size 600×1200 mm, thicknesses 100 and 200 mm, with interlocking joints on all four sides. The upper section is moulded: 50 mm deep grooves accommodate reinforcing mesh (mesh supplied). This is a foundation system board; for ordinary plinth or perimeter renovation, choose Estplast’s Perimeeter series, not FF-Floor. Confirm the detail and thickness with the designer; it is used alongside Finnfoam L-plokk LBS.",
+    "lv": "FF-Floor EPS 100S ir Finnfoam formēta plāksne plātņveida pamatiem un grīdām, nevis Estplast ražojums. Tehniskie rādītāji: λD ir 0,031 W/(m·K), spiedes spriegums 100 kPa un ūdensuzsūce 3 %; izmērs 600×1200 mm, biezumi 100 un 200 mm, savienojamas malas visās četrās pusēs. Augšējā daļa ir formēta: 50 mm dziļās rievās var ievietot armatūras sietu (siets iekļauts komplektā). Tā ir pamatu sistēmas plāksne; parastai cokola vai perimetra atjaunošanai izvēlieties Estplast Perimeeter sēriju, nevis FF-Floor. Mezglu un biezumu saskaņojiet ar projektētāju; līdzās izmanto Finnfoam L-plokk LBS.",
+    "vs": []
+  },
+  "l-plokk-lbs": {
+    "et": "Finnfoam L-plokk LBS on Finnfoam Groupi valmisdetail plaatvundamendi serva soojustamiseks. Koos FF-Floor EPS 100S plaatidega moodustab see tervikliku vundamendisõlme, kus serv ja põrandaplaat on soojustatud ühtlaselt ning sokli külmasild jääb ära. Sobiva ploki ja mõõdud valib projekteerija vundamendi projekti järgi; tavalise sokli või perimeetri soojustamiseks kasuta Estplasti Perimeeter-seeria plaate.",
+    "ru": "Finnfoam L-plokk LBS — готовый элемент Finnfoam Group для утепления края плитного фундамента. Вместе с плитами FF-Floor EPS 100S он образует цельный узел фундамента: край и плита пола утеплены равномерно, мостик холода у цоколя исключён. Подходящий блок и размеры выбирает проектировщик по проекту фундамента; для обычного утепления цоколя или периметра используйте плиты серии Perimeeter Estplast.",
+    "en": "Finnfoam L-plokk LBS is a Finnfoam Group ready-made element for insulating the edge of a raft foundation. Together with FF-Floor EPS 100S boards it forms a complete foundation detail in which the edge and the floor slab are insulated evenly and the plinth thermal bridge is eliminated. The designer selects the block and dimensions according to the foundation design; for ordinary plinth or perimeter insulation, use Estplast Perimeeter series boards.",
+    "lv": "Finnfoam L-plokk LBS ir Finnfoam Group gatavs elements plātņveida pamatu malas siltināšanai. Kopā ar FF-Floor EPS 100S plāksnēm tas veido pilnīgu pamatu mezglu, kurā mala un grīdas plātne ir siltinātas vienmērīgi un cokola aukstuma tilts ir novērsts. Piemērotu bloku un izmērus izvēlas projektētājs atbilstoši pamatu projektam; parastai cokola vai perimetra siltināšanai izmantojiet Estplast Perimeeter sērijas plāksnes.",
+    "vs": []
+  }
+}

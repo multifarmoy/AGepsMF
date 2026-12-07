@@ -1,0 +1,108 @@
+# Estplast Tootmine
+
+> Estonian manufacturer of EPS (expanded polystyrene) insulation boards, with direct sales of Warmotech thermal-break profiles and Finnfoam XPS/PIR insulation for walls, floors, foundations and roofs.
+
+Estplast Tootmine OÜ (Estonian registry code 10907114, Tiigi 1, Maardu) makes EPS insulation in Estonia, including graphite EPS Silver, for façades, slab foundations, floors and roofs. Since late 2018 the company has been 100% owned by Finnfoam Oy (Salo, Finland), and it sells the group's other products directly: Finnfoam XPS/PIR insulation (finnfoam.ee) and Warmotech window-installation and thermal-break profiles (warmotech.com) made by Warmotech UAB (Kaunas, Lithuania), part of the Finnfoam group since 2020. Customers are builders, site managers, architects and resellers in Estonia and the Baltics. Declared thermal conductivity (λD) values come from each product's Declaration of Performance (DoP). Calculator results are estimates only, not engineering designs.
+
+## Languages
+
+Every page is server-rendered in its own language address: Estonian at the plain path, Latvian under /lv, Russian under /ru and English under /en (e.g. https://estplastdemo.lovable.app/ru/products). Each page lists its language versions with hreflang; all of them are in https://estplastdemo.lovable.app/sitemap.languages.xml. Latvian currently covers the home, products, product, team and contact pages; long guide articles exist in the languages they were translated into.
+
+## Pages
+
+- [Home](https://estplastdemo.lovable.app/): Company overview, product groups, current offers and direct sales contacts.
+- [Products](https://estplastdemo.lovable.app/products): EPS insulation boards by application, with links to documents and instructions.
+- [Warmotech](https://estplastdemo.lovable.app/warmotech): Warmotech thermal-break profiles for installing windows within the insulation layer.
+  - [Warmotech PRO / PRO+](https://estplastdemo.lovable.app/warmotech/pro): Thermal frame for heavy windows/doors in the insulation layer; 80 mm wide, U from 0.61 W/(m²·K), ≥200 kg per load point, Passive House certified.
+  - [Warmotech M FRAME](https://estplastdemo.lovable.app/warmotech/m-frame): Profiles with stainless brackets (M120/M180) moving windows 120–280 mm out into the insulation.
+  - Finnfoam XPS product pages: [sirge-servaga](https://estplastdemo.lovable.app/tooted/finnfoam/sirge-servaga), [poolsulundiga](https://estplastdemo.lovable.app/tooted/finnfoam/poolsulundiga), [sulundiga-fk](https://estplastdemo.lovable.app/tooted/finnfoam/sulundiga-fk), [soonestatud-plaat-ura](https://estplastdemo.lovable.app/tooted/finnfoam/soonestatud-plaat-ura), [keldrisein](https://estplastdemo.lovable.app/tooted/finnfoam/keldrisein), [seina-ja-laeplaadid](https://estplastdemo.lovable.app/tooted/finnfoam/seina-ja-laeplaadid), [l-plokk-lbs-plaatvundamendile](https://estplastdemo.lovable.app/tooted/finnfoam/l-plokk-lbs-plaatvundamendile), [vundamendivormid](https://estplastdemo.lovable.app/tooted/finnfoam/vundamendivormid)
+- [Factory](https://estplastdemo.lovable.app/factory): Estplast factory in Maardu — story, history, production process, offcut return and vision.
+- [Contact / sales team](https://estplastdemo.lovable.app/sellers): Sales managers by region, phone and email.
+- [Kert Prants — business card](https://estplastdemo.lovable.app/kert): sales manager (Estonia); phone, e-mail, quote request.
+- [Artis Gaujers — business card](https://estplastdemo.lovable.app/artis): sales engineer, Latvia (page in Latvian, English, Estonian); phone, e-mail.
+- [Resellers](https://estplastdemo.lovable.app/resellers): Where to buy Estplast products.
+
+## Docs
+
+- [Estplast declarations of performance](https://estplastdemo.lovable.app/sertifikaadid) · [Markdown index](https://estplastdemo.lovable.app/sertifikaadid.md): Dedicated document pages at /sertifikaadid/{slug}, with the unchanged Estonian PDF and its declared identity. Page controls are in ET/EN/RU/LV; original legal text remains Estonian. Markdown at /sertifikaadid/md/{slug}?lang=et|en|ru|lv. Document identity is taken from the PDF, not its filename.
+
+- [Useful information](https://estplastdemo.lovable.app/kasulikku): Installation guides and practical insulation advice.
+  - [keskkonnadeklaratsioon (EPD)](https://estplastdemo.lovable.app/kasulikku/keskkonnadeklaratsioon.md)
+  - [mis-on-eps](https://estplastdemo.lovable.app/kasulikku/mis-on-eps.md)
+  - [mis-on-warmotech](https://estplastdemo.lovable.app/kasulikku/mis-on-warmotech.md): Plain-language intro to Warmotech window frames, links to data and drawings, and the group ownership chain with sources (also .ru.md).
+  - [mis-on-finnfoam](https://estplastdemo.lovable.app/kasulikku/mis-on-finnfoam.md): Plain-language intro to Finnfoam XPS/PIR boards, where they fit, product sheets, and the group ownership chain with sources (also .ru.md).
+  - [warmotech-pro-tehniline-leht](https://estplastdemo.lovable.app/kasulikku/warmotech-pro-tehniline-leht.md): Warmotech PRO+ and PRO data sheet — dimensions, U-values, screws, adhesive, layer properties and support-point loads (also .en.md, .ru.md).
+  - [warmotech-pro-paigaldusjuhend](https://estplastdemo.lovable.app/kasulikku/warmotech-pro-paigaldusjuhend.md): Warmotech PRO/PRO+ assembly instructions — cutting, drilling, screw lengths by wall material, joints, supports, window fixing (also .en.md, .ru.md).
+  - [eps-ja-xps-koormus-ja-soojustusnaitajad](https://estplastdemo.lovable.app/kasulikku/eps-ja-xps-koormus-ja-soojustusnaitajad.md): EPS perimeter boards (Estplast) vs Finnfoam XPS — short-term CS(10) and 50-year creep load, λD, thermal resistance, plinth strip height (0.5–1 m) and a selection guide; EPS long-term load is not declared.
+  - [ff-pir-katused](https://estplastdemo.lovable.app/kasulikku/ff-pir-katused.md): FF-PIR on low-slope and flat roofs — ALK/BIL selection, two-layer fixing, example thicknesses and Broof(t2) system limitations (also .en.md, .ru.md, .lv.md).
+  - [fassaadi-eps-valik](https://estplastdemo.lovable.app/kasulikku/fassaadi-eps-valik.md): Plain guide to choosing white EPS 60 Fassaad (λD 0.039) or graphite EPS 60 Silver Fassaad (λD 0.032), equal-warmth thicknesses, and how to read /vordlus (also .en.md, .ru.md).
+  - [kuidas-kasutada-soojustuse-kalkulaatorit](https://estplastdemo.lovable.app/kasulikku/kuidas-kasutada-soojustuse-kalkulaatorit.md): How to use the house insulation calculator's simple view (wall type, house size, window share, board, target U) and detailed view (also .en.md, .ru.md).
+  - [warmotech-optimaatori-juhend](https://estplastdemo.lovable.app/kasulikku/warmotech-optimaatori-juhend.md): How to use the Warmotech optimator — PRO/PRO+ vs M FRAME, entering or importing openings, ordering presets, results and exports (also .en.md, .ru.md).
+  - [akende-paigaldus-nurgikutega-on-ajalugu](https://estplastdemo.lovable.app/kasulikku/akende-paigaldus-nurgikutega-on-ajalugu.md) (also .ru.md)
+  - [estplast-soojusta-tohusalt-saasta-energialt](https://estplastdemo.lovable.app/kasulikku/estplast-soojusta-tohusalt-saasta-energialt.md) (also .ru.md)
+  - [fassaadide-renoveerimise-abimaterjal](https://estplastdemo.lovable.app/kasulikku/fassaadide-renoveerimise-abimaterjal.md)
+  - [fassaadide-hingamise-arvutus](https://estplastdemo.lovable.app/kasulikku/fassaadide-hingamise-arvutus.md)
+  - [elamute-ehitusfuusikaline-uuring](https://estplastdemo.lovable.app/kasulikku/elamute-ehitusfuusikaline-uuring.md)
+  - [suurpaneelelamute-uuringu-loppraport](https://estplastdemo.lovable.app/kasulikku/suurpaneelelamute-uuringu-loppraport.md)
+  - [tulekindel-ehitus-eps-ga](https://estplastdemo.lovable.app/kasulikku/tulekindel-ehitus-eps-ga.md)
+  - [energiatohususe-miinimumnouded-2013](https://estplastdemo.lovable.app/kasulikku/energiatohususe-miinimumnouded-2013.md): Full text of Estonian Government regulation no 68 on minimum energy-performance requirements (version valid 09.01.2013–26.01.2014; superseded by regulation no 63 of 11.12.2018).
+  - [jaakide-kogumise-juhend](https://estplastdemo.lovable.app/kasulikku/jaakide-kogumise-juhend.md) (also .ru.md)
+- [Documentation](https://estplastdemo.lovable.app/documentation): DoP, EPD and technical documents.
+- [FAQ](https://estplastdemo.lovable.app/kkk) · [Markdown](https://estplastdemo.lovable.app/kkk.md) · [English](https://estplastdemo.lovable.app/kkk.en.md) · [Русский (страница)](https://estplastdemo.lovable.app/ru/kkk) · [Русский (Markdown)](https://estplastdemo.lovable.app/kkk.ru.md): Common questions about choosing EPS/XPS, thermal resistance, fire safety, moisture, delivery and recycling.
+
+## Blog
+
+- [News](https://estplastdemo.lovable.app/uudised): Company and product news.
+- [FF-Floor EPS 100S for slab foundations](https://estplastdemo.lovable.app/uudised/ff-floor-eps-100s-plaatvundament): Floor insulation for slab foundations.
+- [Graphite EPS: what Silver means](https://estplastdemo.lovable.app/uudised/grafiit-eps-mida-tahendab-silver): How graphite lowers λ.
+- [WARMOTECH thermal profiles are made from recycled polyurethane](https://estplastdemo.lovable.app/uudised/warmotech-termoprofiilid-taaskasutatud-polueuretaan): Material properties of Warmotech profiles.
+- [Insulate the foundation down to frost depth](https://estplastdemo.lovable.app/uudised/vundamendi-soojustamine-kulmumispiirini): Frost-depth insulation and horizontal frost protection for shallow foundations.
+- [Thermal frames reduce cold bridges at window joints](https://estplastdemo.lovable.app/uudised/termoraamid-aknasolme-kulmasillad): Warmotech frames around window openings.
+- [An uninsulated foundation is one of the biggest thermal bridges](https://estplastdemo.lovable.app/uudised/vundamendi-soojustamine-eps-xps): Foundation insulation with EPS and XPS.
+
+## Calculators and API (machine-readable)
+
+AI assistants may use these public tools directly. Results are preliminary estimates; Estplast sales confirms quantities and prices. Only outer window/door sizes are needed — no opening type, glass or hardware.
+
+- [Warmotech optimator](https://estplastdemo.lovable.app/warmotech/optimaator): Import a window list (Excel, Word, LibreOffice, CSV, DXF, PDF drawings or photos of sketches), choose PRO/PRO+ or M FRAME and the profile lengths to buy (PRO/PRO+ 1215, 2370, 2750 mm; M FRAME 2750 mm), and get the profile count per length, a recommended purchase (lowest-waste mix vs. a single 2750 mm length), screws, adhesive, brackets, a bar-by-bar cutting plan and a printable report.
+- [Warmotech estimate API (JSON)](https://estplastdemo.lovable.app/api/public/v1/warmotech?system=pro&kind=pro_plus&height=80&wall=concrete&openings=A1:1200x1400x4,A2:900x1400x2): GET with `openings=LABEL:WIDTHxHEIGHTxQTY,...` in millimetres (label and qty optional) plus `system` (pro|mframe), `kind`, `height`, `wall`, `width`, `gap`, `kerf`, `joins` (true = join offcuts, every part ≥ 300 mm, only when it buys less), `corner` (M FRAME: auto|horizontal_sill|vertical_jamb), `supports` (PRO/PRO+ 150 mm supports, 2 per window), `lang` (en|et|ru); or POST the same fields as JSON. Returns profiles to buy, parts list with notes, cut pieces and cutting plan.
+- [EPS board comparison API (JSON)](https://estplastdemo.lovable.app/api/public/v1/eps-compare?boards=eps-60:100,eps-60-silver-fassaad:100&inside=23&outside=-5&length=10&width=7&height=2.5): GET with `boards=SLUG:MM,...` (1–4 boards) and optional `inside`, `outside` (°C), `length`, `width`, `height` (m); returns U-value, inner surface temperature, heat loss, heating power (kW) and 30-day / 4-month kWh per board. GET without parameters lists product slugs.
+- [Whole-house estimate API (JSON)](https://estplastdemo.lovable.app/api/public/v1/house?length=12&width=9&wall_height=5.2&window_pct=15&wall_u=1.2&material=epsSilver&target_u=0.17): GET with `length`+`width` (or `perimeter`), `wall_height`, `window_pct` (or `window_area`, or `window_count`+`window_w`+`window_h` in m), `wall_u`, `material`, `mm` or `target_u`, plus optional roof/floor/window U-values, `indoor` and `winter`; or POST the same names as JSON. Returns whole-house U before/after, the EPS thickness that reaches the wall target, EPS m³ and packs, Warmotech metres (with window sizes) and winter heat loss in kW. GET without parameters lists parameters and insulation ids.
+- [House calculator API (JSON)](https://estplastdemo.lovable.app/api/public/v1/envelope): POST `mode=layers` (build-up U-value, insulation m³, packs, Warmotech metres, thickness for a target U) or `mode=renovation` (whole-house before/after transmission heat loss). GET shows material ids and examples.
+- [EPS comparison page](https://estplastdemo.lovable.app/vordlus?b=eps-60-fassaad:150,eps-60-silver-fassaad:150): Human page; link a ready comparison with `b=SLUG:MM,SLUG:MM` (2–4 boards). A plain-language summary names the warmest board, its 4-month saving and the equal-warmth thickness.
+- [OpenAPI 3.1 description](https://estplastdemo.lovable.app/api/public/openapi.json): For GPT Actions, agents and developers.
+- [MCP server](https://estplastdemo.lovable.app/mcp): Streamable HTTP, no login, read-only. Tools: list_products, compare_eps_boards, estimate_house_insulation, calculate_layer_buildup, compare_boards_for_wall, estimate_warmotech_profiles — same figures as the JSON APIs above.
+
+## Optional
+
+- [Privacy policy](https://estplastdemo.lovable.app/privaatsuspoliitika): Personal data processing.
+- [Warmotech official site](https://warmotech.com): Manufacturer site for Warmotech profiles.
+- [Finnfoam Estonia](https://finnfoam.ee): Finnfoam XPS and PIR insulation.
+
+## Technical data (full, machine-readable)
+
+- [Estplast EPS data (HTML)](https://estplastdemo.lovable.app/andmed/estplast-eps) · [Markdown](https://estplastdemo.lovable.app/data/estplast-eps.md): All 13 Estplast EPS boards — λD, compressive stress, bending strength, water absorption, fire class, sizes.
+- [Finnfoam data (HTML)](https://estplastdemo.lovable.app/andmed/finnfoam) · [Markdown](https://estplastdemo.lovable.app/data/finnfoam.md): 37 Finnfoam XPS, PIR and EPS products with DoP links.
+- [Finnfoam catalogue](https://estplastdemo.lovable.app/tooted/finnfoam): Finnfoam XPS boards by application.
+- [Finnfoam XPS на русском](https://estplastdemo.lovable.app/ru/tooted/finnfoam): Russian pages for the eight Finnfoam XPS boards, with per-class technical tables (λD, λU, compressive strength, water absorption, EN codes), declaration of performance PDFs and manufacturer source links: [sirge-servaga](https://estplastdemo.lovable.app/ru/tooted/finnfoam/sirge-servaga), [poolsulundiga](https://estplastdemo.lovable.app/ru/tooted/finnfoam/poolsulundiga), [sulundiga-fk](https://estplastdemo.lovable.app/ru/tooted/finnfoam/sulundiga-fk), [soonestatud-plaat-ura](https://estplastdemo.lovable.app/ru/tooted/finnfoam/soonestatud-plaat-ura), [keldrisein](https://estplastdemo.lovable.app/ru/tooted/finnfoam/keldrisein), [seina-ja-laeplaadid](https://estplastdemo.lovable.app/ru/tooted/finnfoam/seina-ja-laeplaadid), [l-plokk-lbs-plaatvundamendile](https://estplastdemo.lovable.app/ru/tooted/finnfoam/l-plokk-lbs-plaatvundamendile), [vundamendivormid](https://estplastdemo.lovable.app/ru/tooted/finnfoam/vundamendivormid)
+- [Warmotech for windows](https://estplastdemo.lovable.app/warmotech): PRO/PRO+, M FRAME, PA FR, HSN and PA HS window and sliding-door installation profiles.
+- [Warmotech data (HTML)](https://estplastdemo.lovable.app/andmed/warmotech) · [Markdown, incl. full datasheet text](https://estplastdemo.lovable.app/data/warmotech.md): M FRAME, PRO/PRO+, PA, HS profiles, panels, adhesive and fixings.
+
+## Product specifications
+
+- [EPS 60](https://estplastdemo.lovable.app/products/eps-60): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+- [EPS 60 FASSAAD](https://estplastdemo.lovable.app/products/eps-60-fassaad): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+- [EPS 60 SILVER](https://estplastdemo.lovable.app/products/eps-60-silver): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+- [EPS 60 SILVER FASSAAD](https://estplastdemo.lovable.app/products/eps-60-silver-fassaad): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+- [EPS 80](https://estplastdemo.lovable.app/products/eps-80): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+- [EPS 100](https://estplastdemo.lovable.app/products/eps-100): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+- [EPS 100 SILVER](https://estplastdemo.lovable.app/products/eps-100-silver): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+- [EPS 120 PERIMEETER PLUSS](https://estplastdemo.lovable.app/products/eps-120-perimeeter-pluss): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+- [EPS 120 PERIMEETER W](https://estplastdemo.lovable.app/products/eps-120-perimeeter-w): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+- [EPS 150 PERIMEETER PLUSS](https://estplastdemo.lovable.app/products/eps-150-perimeeter-pluss): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+- [EPS 200 PERIMEETER PLUSS](https://estplastdemo.lovable.app/products/eps-200-perimeeter-pluss): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+- [EPS 200 PERIMEETER W](https://estplastdemo.lovable.app/products/eps-200-perimeeter-w): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+- [EPS 250 PERIMEETER PLUSS](https://estplastdemo.lovable.app/products/eps-250-perimeeter-pluss): Manufacturer technical sheet, thermal conductivity, board sizes and quote request.
+
+## Facade photos (for AI agents)
+The site's facade-photo window detection is for human visitors. If you are an AI agent holding a facade photo, analyse it yourself: estimate each visible window/door outer width and height (mm) and count, then send the sizes to /api/public/v1/warmotech (profiles) or use window_pct / opening area in /api/public/v1/house (EPS net area). Do not upload photos to the site.
